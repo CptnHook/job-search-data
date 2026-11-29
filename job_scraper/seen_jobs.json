@@ -64144,6 +64144,344 @@
       "portal": "websearch",
       "source": "websearch",
       "location": null
+    },
+    "town-school-for-boys_chief-technology-officer": {
+      "title": "Chief Technology Officer",
+      "company": "Town School for Boys",
+      "url": "https://www.linkedin.com/jobs/view/chief-technology-officer-at-town-school-for-boys-4496067440",
+      "first_seen": "2026-11-29",
+      "posted_date": "2026-11-29",
+      "deadline": null,
+      "fit": "low",
+      "status": "skipped",
+      "portal": "linkedin-search",
+      "source": "cli",
+      "location": "San Francisco, CA"
+    },
+    "rodell-search_chief-information-officer": {
+      "title": "Chief Information Officer",
+      "company": "RODELL SEARCH",
+      "url": "https://www.linkedin.com/jobs/view/chief-information-officer-at-rodell-search-4496051771",
+      "first_seen": "2026-11-29",
+      "posted_date": "2026-11-29",
+      "deadline": null,
+      "fit": "low",
+      "status": "skipped",
+      "portal": "linkedin-search",
+      "source": "cli",
+      "location": "Texas, United States"
+    },
+    "productboard_chief-of-staff-to-the-ceo": {
+      "title": "Chief of Staff to the CEO",
+      "company": "Productboard",
+      "url": "https://www.linkedin.com/jobs/view/chief-of-staff-to-the-ceo-at-productboard-4496051373",
+      "first_seen": "2026-11-29",
+      "posted_date": "2026-11-28",
+      "deadline": null,
+      "fit": "high",
+      "status": "ranked",
+      "portal": "linkedin-search",
+      "source": "cli",
+      "location": "San Francisco, CA",
+      "rank_score": 56,
+      "rank_verdict": "Moderate Fit",
+      "rank_date": "2026-11-29",
+      "location_verdict": "PASS",
+      "language_gate": "PASS",
+      "strengths": [
+        "Partners directly with the CEO on company initiatives, M&A analysis and an agentic infrastructure transformation",
+        "SF hybrid (Mon/Tue/Thu in office)"
+      ],
+      "gaps": [
+        "Posted SF base $181,977-209,311: well under the $300K floor",
+        "Framed as leading through influence, not authority; asks for 4-5+ years experience (more junior than his level)"
+      ]
+    },
+    "noda-ai_chief-of-staff-ceo": {
+      "title": "Chief of Staff, CEO",
+      "company": "NODA AI",
+      "url": "https://www.linkedin.com/jobs/view/chief-of-staff-ceo-at-noda-ai-4459546553",
+      "first_seen": "2026-11-29",
+      "posted_date": "2026-11-18",
+      "deadline": null,
+      "fit": "medium",
+      "status": "ranked",
+      "portal": "linkedin-search",
+      "source": "cli",
+      "location": "Austin, TX",
+      "rank_score": 56,
+      "rank_verdict": "Moderate Fit",
+      "rank_date": "2026-11-29",
+      "location_verdict": "FLAG",
+      "language_gate": "PASS",
+      "strengths": [
+        "Right hand to the CEO and ELT: operating cadence, board prep, cross-functional programs"
+      ],
+      "gaps": [
+        "Austin, TX hybrid onsite plus up to 20% travel: relocation",
+        "Requires ability to obtain a DoD security clearance and prefers defense experience he lacks",
+        "Delivers results without direct authority; pay not posted"
+      ]
+    },
+    "mozilla_chief-of-staff-to-the-ceo": {
+      "title": "Chief of Staff to the CEO",
+      "company": "Mozilla",
+      "url": "https://www.linkedin.com/jobs/view/chief-of-staff-to-the-ceo-at-mozilla-4487330079",
+      "first_seen": "2026-11-29",
+      "posted_date": "2026-11-18",
+      "deadline": null,
+      "fit": "medium",
+      "status": "ranked",
+      "portal": "linkedin-search",
+      "source": "cli",
+      "location": "Canada, NC",
+      "rank_score": 55,
+      "rank_verdict": "Moderate Fit",
+      "rank_date": "2026-11-29",
+      "location_verdict": "FLAG",
+      "language_gate": "PASS",
+      "strengths": [
+        "Reports directly to the CEO and sits on the Executive Leadership Team"
+      ],
+      "gaps": [
+        "US base posted $264,000-296,999: tops out under the $300K floor",
+        "Posting says it is a role of influence with no direct reports and no operations ownership",
+        "Nonprofit foundation; work location not clearly stated"
+      ]
+    },
+    "parkland-health_vice-president-information-technology": {
+      "title": "Vice President - Information Technology",
+      "company": "Parkland Health",
+      "url": "https://www.linkedin.com/jobs/view/vice-president-information-technology-at-parkland-health-4462751658",
+      "first_seen": "2026-11-29",
+      "posted_date": "2026-11-28",
+      "deadline": null,
+      "fit": "low",
+      "status": "skipped",
+      "portal": "linkedin-search",
+      "source": "cli",
+      "location": "Dallas, TX"
+    },
+    "j-recruiting-services_vice-president-information-technology": {
+      "title": "Vice President Information Technology",
+      "company": "J Recruiting Services",
+      "url": "https://www.linkedin.com/jobs/view/vice-president-information-technology-at-j-recruiting-services-4490958296",
+      "first_seen": "2026-11-29",
+      "posted_date": "2026-11-16",
+      "deadline": null,
+      "fit": "low",
+      "status": "skipped",
+      "portal": "linkedin-search",
+      "source": "cli",
+      "location": "Kansas City Metropolitan Area"
+    },
+    "applica_head-of-process-engineering": {
+      "title": "Head of Process Engineering",
+      "company": "Applica",
+      "url": "https://www.linkedin.com/jobs/view/head-of-process-engineering-at-applica-4494226053",
+      "first_seen": "2026-11-29",
+      "posted_date": "2026-11-27",
+      "deadline": null,
+      "fit": "low",
+      "status": "skipped",
+      "portal": "linkedin-search",
+      "source": "cli",
+      "location": "Windsor, CO"
+    },
+    "resolution-technologies_vp-global-engineering-and-automation-enablement": {
+      "title": "VP, Global Engineering and Automation Enablement",
+      "company": "Resolution Technologies",
+      "url": "https://www.adzuna.com/details/5982241039?utm_medium=api&utm_source=aa2b179f",
+      "first_seen": "2026-11-29",
+      "posted_date": "2026-11-28",
+      "deadline": null,
+      "fit": "medium",
+      "status": "ranked",
+      "portal": "freehire-search",
+      "source": "cli",
+      "location": "Atlanta, Fulton County",
+      "rank_score": 40,
+      "rank_verdict": "Weak Fit",
+      "rank_date": "2026-11-29",
+      "location_verdict": "FLAG",
+      "language_gate": "PASS",
+      "strengths": [
+        "FinTech platform and AI-driven automation of infrastructure operations"
+      ],
+      "gaps": [
+        "Highly technical hands-on architecture role (sharding, Kubernetes, IaC, SRE): a real gap for him",
+        "Onsite in Atlanta: relocation",
+        "Agency listing via Adzuna; employer, reporting line and pay not stated"
+      ]
+    },
+    "trace3_vice-president-total-experience": {
+      "title": "Vice President, Total Experience",
+      "company": "Trace3",
+      "url": "https://www.linkedin.com/jobs/view/vice-president-total-experience-at-trace3-4494740917",
+      "first_seen": "2026-11-29",
+      "posted_date": "2026-11-25",
+      "deadline": null,
+      "fit": "low",
+      "status": "skipped",
+      "portal": "linkedin-search",
+      "source": "cli",
+      "location": "Irvine, CA"
+    },
+    "confie_transformation-integration-vp": {
+      "title": "Transformation & Integration VP",
+      "company": "Confie",
+      "url": "https://www.linkedin.com/jobs/view/transformation-integration-vp-at-confie-4492820210",
+      "first_seen": "2026-11-29",
+      "posted_date": "2026-11-20",
+      "deadline": null,
+      "fit": "medium",
+      "status": "ranked",
+      "portal": "linkedin-search",
+      "source": "cli",
+      "location": "Houston, TX",
+      "rank_score": 54,
+      "rank_verdict": "Moderate Fit",
+      "rank_date": "2026-11-29",
+      "location_verdict": "FLAG",
+      "language_gate": "PASS",
+      "strengths": [
+        "Runs a Salesforce FSC conversion and an acquisition Integration Management Office: matches his M&A integration and CRM transformation work"
+      ],
+      "gaps": [
+        "Pay posted $125,000-150,000: far below the $300K floor",
+        "Reports to the President of the InsureOne unit (a business-unit head), Houston, TX"
+      ]
+    },
+    "morgan-stanley_vice-president-change-the-bank-ctb-client-onboarding": {
+      "title": "Vice President - Change the Bank (CTB), Client Onboarding",
+      "company": "Morgan Stanley",
+      "url": "https://www.linkedin.com/jobs/view/vice-president-change-the-bank-ctb-client-onboarding-at-morgan-stanley-4494321027",
+      "first_seen": "2026-11-29",
+      "posted_date": "2026-11-24",
+      "deadline": null,
+      "fit": "low",
+      "status": "skipped",
+      "portal": "linkedin-search",
+      "source": "cli",
+      "location": "South Jordan, UT"
+    },
+    "cobalt-service-partners_vice-president-integration": {
+      "title": "Vice President, Integration",
+      "company": "Cobalt Service Partners",
+      "url": "https://www.linkedin.com/jobs/view/vice-president-integration-at-cobalt-service-partners-4491559889",
+      "first_seen": "2026-11-29",
+      "posted_date": "2026-11-17",
+      "deadline": null,
+      "fit": "low",
+      "status": "skipped",
+      "portal": "linkedin-search",
+      "source": "cli",
+      "location": "New York, NY"
+    },
+    "bny_vice-president-client-enablement": {
+      "title": "Vice President, Client Enablement",
+      "company": "BNY",
+      "url": "https://www.linkedin.com/jobs/view/vice-president-client-enablement-at-bny-4492714658",
+      "first_seen": "2026-11-29",
+      "posted_date": "2026-11-19",
+      "deadline": null,
+      "fit": "low",
+      "status": "skipped",
+      "portal": "linkedin-search",
+      "source": "cli",
+      "location": "Lake Mary, FL"
+    },
+    "blackrock_etf-product-developer-vice-president-etf-platform": {
+      "title": "ETF Product Developer, Vice President – ETF Platform",
+      "company": "BlackRock",
+      "url": "https://www.linkedin.com/jobs/view/etf-product-developer-vice-president-%E2%80%93-etf-platform-at-blackrock-4488717902",
+      "first_seen": "2026-11-29",
+      "posted_date": "2026-11-29",
+      "deadline": null,
+      "fit": "low",
+      "status": "skipped",
+      "portal": "linkedin-search",
+      "source": "cli",
+      "location": "San Francisco, CA"
+    },
+    "western-union_vice-president-enterprise-portfolio-management-office-pmo": {
+      "title": "Vice President, Enterprise Portfolio Management Office (PMO)",
+      "company": "Western Union",
+      "url": "https://www.linkedin.com/jobs/view/vice-president-enterprise-portfolio-management-office-pmo-at-western-union-4495342194",
+      "first_seen": "2026-11-29",
+      "posted_date": "2026-11-27",
+      "deadline": null,
+      "fit": "high",
+      "status": "ranked",
+      "portal": "linkedin-search",
+      "source": "cli",
+      "location": "Atlanta, GA",
+      "rank_score": 67,
+      "rank_verdict": "Good Fit",
+      "rank_date": "2026-11-29",
+      "location_verdict": "FLAG",
+      "language_gate": "PASS",
+      "strengths": [
+        "Builds and runs a global PMO of about 60 with 8 directs: capacity planning, intake, portfolio governance, mirrors his SingleStore and Ripple work",
+        "Global payments company; PMP and M&A integration listed as preferred, both on his profile"
+      ],
+      "gaps": [
+        "Reports to the SVP, Strategy & Planning (below the C-suite): reporting-line deal-breaker",
+        "Atlanta, GA hybrid 3 days a week in office: would require relocation",
+        "Pay not posted; asks for 5+ years leading a PMO with $100M+ program scope"
+      ]
+    },
+    "insight-global_chief-of-staff": {
+      "title": "Chief of Staff",
+      "company": "Insight Global",
+      "url": "https://www.adzuna.com/details/5982323664?utm_medium=api&utm_source=aa2b179f",
+      "first_seen": "2026-11-29",
+      "posted_date": "2026-11-28",
+      "deadline": null,
+      "fit": "low",
+      "status": "skipped",
+      "portal": "freehire-search",
+      "source": "cli",
+      "location": "US"
+    },
+    "wsp-in-the-u-s_vice-president-civil-project-engineer-manager": {
+      "title": "Vice President, Civil Project Engineer/Manager",
+      "company": "WSP in the U.S.",
+      "url": "https://www.linkedin.com/jobs/view/vice-president-civil-project-engineer-manager-at-wsp-in-the-u-s-4471196200",
+      "first_seen": "2026-11-29",
+      "posted_date": "2026-11-27",
+      "deadline": null,
+      "fit": "low",
+      "status": "skipped",
+      "portal": "linkedin-search",
+      "source": "cli",
+      "location": "San Francisco, CA"
+    },
+    "cirtec-medical_sr-director-of-project-management-office-pmo": {
+      "title": "Sr. Director of Project Management Office (PMO)",
+      "company": "Cirtec Medical",
+      "url": "https://www.linkedin.com/jobs/view/sr-director-of-project-management-office-pmo-at-cirtec-medical-4462023176",
+      "first_seen": "2026-11-29",
+      "posted_date": "2026-11-27",
+      "deadline": null,
+      "fit": "low",
+      "status": "skipped",
+      "portal": "linkedin-search",
+      "source": "cli",
+      "location": "Brooklyn Park, MN"
+    },
+    "ge-aerospace_senior-director-program-projects-portfolio-management-3pm-ed-6bcf80": {
+      "title": "Senior Director – Program, Projects & Portfolio Management (3PM), Edison Works",
+      "company": "GE Aerospace",
+      "url": "https://www.linkedin.com/jobs/view/senior-director-%E2%80%93-program-projects-portfolio-management-3pm-edison-works-at-ge-aerospace-4494462855",
+      "first_seen": "2026-11-29",
+      "posted_date": "2026-11-25",
+      "deadline": null,
+      "fit": "low",
+      "status": "skipped",
+      "portal": "linkedin-search",
+      "source": "cli",
+      "location": "Cincinnati, OH"
     }
   }
 }
