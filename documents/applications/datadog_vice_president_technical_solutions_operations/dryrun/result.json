@@ -1,0 +1,12 @@
+{
+ "status": "blocked",
+ "reasons": [
+  "Required question has no approved answer: 'Which scripting / programming languages do you have experience with?'.",
+  "Required question has no approved answer: 'Have you installed software on Linux or done any configurations?'.",
+  "Required question has no approved answer: 'Specify the number of years of experience you have in Business Systems Engineering or Operations?'.",
+  "Required question has no approved answer: 'Specify the number of years of experience you have with Zendesk Support Administration or a similar ticketing platform?'."
+ ],
+ "url": "https://careers.datadoghq.com/detail/8414502/?gh_jid=8414502",
+ "at": "2026-11-30T15:51:34Z",
+ "screenshot": "blocked.png"
+}

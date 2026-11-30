@@ -1,0 +1,168 @@
+{
+ "url": "https://careers.datadoghq.com/detail/8414502/?gh_jid=8414502",
+ "board": "datadog",
+ "files": {
+  "cv": "fde4c9f6658d22df784c65dc7e9a3e27614271c50f4ff7e9a15f4f87edccf1db",
+  "cover": "56317221bc56918dc150a5eeb7ef5a4721ec7b38830e731bc4894b8616a27e9a"
+ },
+ "cvPath": "documents/applications/datadog_vice_president_technical_solutions_operations/send/Casey_Caster_Resume.pdf",
+ "coverPath": "documents/applications/datadog_vice_president_technical_solutions_operations/send/Casey_Caster_Cover_Letter.pdf",
+ "answers": [
+  {
+   "key": "first_name",
+   "label": "First Name",
+   "type": "text",
+   "value": "Casey",
+   "signature": "851b4898702591e0",
+   "source": "identity.given_name",
+   "required": true
+  },
+  {
+   "key": "last_name",
+   "label": "Last Name",
+   "type": "text",
+   "value": "Caster",
+   "signature": "b8167b4bb96eccc3",
+   "source": "identity.family_name",
+   "required": true
+  },
+  {
+   "key": "preferred_name",
+   "label": "Preferred First Name",
+   "type": "text",
+   "value": "Casey",
+   "signature": "140f85499c03f5d9",
+   "source": "identity.given_name (no other preferred name on file)",
+   "required": true
+  },
+  {
+   "key": "email",
+   "label": "Email",
+   "type": "text",
+   "value": "casey.caster@gmail.com",
+   "signature": "2b8352269f653a27",
+   "source": "contact.email",
+   "required": true
+  },
+  {
+   "key": "country",
+   "label": "Country",
+   "type": "combobox",
+   "value": "United States +1",
+   "signature": "fcb2fc0ca95abaf6",
+   "source": "residence.phone_dialing_country",
+   "required": true
+  },
+  {
+   "key": "phone",
+   "label": "Phone",
+   "type": "tel",
+   "value": "650-799-9926",
+   "signature": "19a6c097b62901d2",
+   "source": "contact.phone",
+   "required": true
+  },
+  {
+   "key": "resume",
+   "label": "Resume/CV",
+   "type": "file",
+   "value": "cv",
+   "signature": "0f73f7284b8e2a50",
+   "source": "standard resume (original format, unchanged)",
+   "required": true
+  },
+  {
+   "key": "question_71084507",
+   "label": "LinkedIn Profile",
+   "type": "text",
+   "value": "https://www.linkedin.com/in/caster/",
+   "signature": "6eeb8dc3d3e9d814",
+   "source": "contact.linkedin_url",
+   "required": false
+  },
+  {
+   "key": "question_71084509",
+   "label": "I certify that the information provided in this application is true and correct to the best of my knowledge. I understand that any false statements or omissions may result in disqualification from employment consideration or, if employed, in termination.",
+   "type": "combobox",
+   "value": "Yes",
+   "signature": "d907bc688e1b8f95",
+   "source": "required attestation that the application is true; Casey confirms by approving",
+   "required": true
+  },
+  {
+   "key": "question_71084510",
+   "label": "I understand my application will be processed in accordance with Datadog\u2019s Candidate Privacy Policy.",
+   "type": "combobox",
+   "value": "Yes",
+   "signature": "fb9b56fff88720ea",
+   "source": "required acknowledgement of Datadog candidate privacy policy; Casey confirms by approving",
+   "required": true
+  },
+  {
+   "key": "question_71084511",
+   "label": "Are you legally authorised to work full-time in the country where this job is based?",
+   "type": "combobox",
+   "value": "Yes, no restriction.",
+   "signature": "79a5439fd57527ee",
+   "source": "eligibility.US.work_authorized + no sponsorship now or future (US citizen)",
+   "required": true
+  },
+  {
+   "key": "question_71084512[]",
+   "label": "In what cities are you available to work?",
+   "type": "combobox",
+   "value": "San Francisco",
+   "signature": "04dd074c0c709712",
+   "source": "residence (Pacifica, CA; works in San Francisco)",
+   "required": true
+  },
+  {
+   "key": "question_71084513[]",
+   "label": "Please select all the languages you speak fluently.",
+   "type": "combobox",
+   "value": "English",
+   "signature": "42d1619a43db202d",
+   "source": "languages (English, native; only language)",
+   "required": true
+  },
+  {
+   "key": "question_71084514",
+   "label": "How did you hear about this opportunity?",
+   "type": "combobox",
+   "value": "Datadog's Careers Page",
+   "signature": "e0a961355f3c7052",
+   "source": "found via job search (Datadog Greenhouse board)",
+   "required": true
+  },
+  {
+   "key": "gender",
+   "label": "Gender",
+   "type": "combobox",
+   "value": "Male",
+   "signature": "0b1c9b3b6f63277c",
+   "source": "disclosure.sex (saved answer)",
+   "required": false,
+   "group": "eeo"
+  },
+  {
+   "key": "hispanic_ethnicity",
+   "label": "Are you Hispanic/Latino?",
+   "type": "combobox",
+   "value": "No",
+   "signature": "f397fbe701b48598",
+   "source": "disclosure.ethnicity (saved answer)",
+   "required": false,
+   "group": "eeo"
+  },
+  {
+   "key": "veteran_status",
+   "label": "Veteran Status",
+   "type": "combobox",
+   "value": "I am not a protected veteran",
+   "signature": "6b057c7ead7c6fb1",
+   "source": "disclosure.veteran_status (saved answer)",
+   "required": false,
+   "group": "eeo"
+  }
+ ]
+}
