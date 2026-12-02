@@ -1,0 +1,157 @@
+{
+  "url": "https://www.linkedin.com/jobs/view/4497262078",
+  "board": null,
+  "files": {
+    "cv": "fde4c9f6658d22df784c65dc7e9a3e27614271c50f4ff7e9a15f4f87edccf1db",
+    "cover": "c828491755c0a80ba5e655f64ec30eca4f9258156ff53c6b80228557db76080f"
+  },
+  "cvPath": "documents/applications/visa_vice_president_client_services_gtms_growth_ma/send/Casey_Caster_Resume.pdf",
+  "coverPath": "documents/applications/visa_vice_president_client_services_gtms_growth_ma/send/Casey_Caster_Cover_Letter.pdf",
+  "mode": "manual",
+  "manualReason": "Visa hires through its own careers site (not Greenhouse), and the posting was found on LinkedIn; apply by hand from Visa's careers site with these answers, not through LinkedIn Easy Apply.",
+  "answers": [
+    {
+      "key": "name",
+      "label": "Legal name",
+      "required": true,
+      "source": "identity.legal_full_name",
+      "value": "Casey Caster"
+    },
+    {
+      "key": "email",
+      "label": "Email",
+      "required": true,
+      "source": "contact.email",
+      "value": "casey.caster@gmail.com"
+    },
+    {
+      "key": "phone",
+      "label": "Phone (mobile, United States +1)",
+      "required": true,
+      "source": "contact.phone",
+      "value": "650-799-9926"
+    },
+    {
+      "key": "location",
+      "label": "Current location",
+      "required": false,
+      "source": "residence",
+      "value": "Pacifica, CA 94044, United States"
+    },
+    {
+      "key": "linkedin",
+      "label": "LinkedIn",
+      "required": false,
+      "source": "contact.linkedin_url",
+      "value": "https://www.linkedin.com/in/caster/"
+    },
+    {
+      "key": "resume",
+      "label": "Resume upload",
+      "required": true,
+      "source": "standard resume (original format, unchanged)",
+      "value": "cv"
+    },
+    {
+      "key": "cover",
+      "label": "Cover letter upload (if offered)",
+      "required": false,
+      "source": "cover letter (approved PDF)",
+      "value": "cover"
+    },
+    {
+      "key": "auth",
+      "label": "Legally authorized to work in the U.S.?",
+      "required": true,
+      "source": "eligibility.by_country.US.work_authorized",
+      "value": "Yes"
+    },
+    {
+      "key": "sponsor",
+      "label": "Now or in the future require sponsorship?",
+      "required": true,
+      "source": "eligibility.by_country.US.sponsorship_now and _future",
+      "value": "No"
+    },
+    {
+      "key": "onsite",
+      "label": "Able to work from the San Francisco office at least 3 days a week?",
+      "required": false,
+      "source": "preferences (Bay Area onsite incl. 5 days fine, Casey 2026-11-03)",
+      "value": "Yes"
+    },
+    {
+      "key": "travel",
+      "label": "Able to travel 5-10%?",
+      "required": false,
+      "source": "preferences (travel as needed, under 25%)",
+      "value": "Yes"
+    },
+    {
+      "key": "prior",
+      "label": "Previously worked at Visa?",
+      "required": false,
+      "source": "employment history (profile lists no Visa role)",
+      "value": "No"
+    },
+    {
+      "key": "source",
+      "label": "How did you hear about us?",
+      "required": false,
+      "source": "found via job search",
+      "value": "LinkedIn"
+    },
+    {
+      "key": "notice",
+      "label": "Availability / start date, if asked",
+      "required": false,
+      "source": "preferences.availability_or_notice",
+      "value": "4 weeks from an offer (free text: 2 weeks notice)"
+    },
+    {
+      "key": "gender",
+      "label": "Gender / sex",
+      "required": false,
+      "source": "disclosure.sex (saved answer)",
+      "value": "Male",
+      "group": "eeo"
+    },
+    {
+      "key": "hispanic",
+      "label": "Hispanic or Latino?",
+      "required": false,
+      "source": "disclosure.ethnicity (saved answer)",
+      "value": "No (Not Hispanic or Latino)",
+      "group": "eeo"
+    },
+    {
+      "key": "race",
+      "label": "Race",
+      "required": false,
+      "source": "disclosure.race (saved answer)",
+      "value": "White",
+      "group": "eeo"
+    },
+    {
+      "key": "veteran",
+      "label": "Veteran status",
+      "required": false,
+      "source": "disclosure.veteran_status (saved answer)",
+      "value": "I am not a veteran (I did not serve in the military)",
+      "group": "eeo"
+    },
+    {
+      "key": "disability",
+      "label": "Disability self-identification",
+      "required": false,
+      "source": "disclosure.disability_self_identification (saved answer)",
+      "value": "No, I do not have a disability and have not had one in the past",
+      "group": "eeo"
+    }
+  ],
+  "leftBlank": [
+    "Desired salary, if asked: your call (posted base $261,800-$458,100; your floor is $300K and goal $350K+ base)",
+    "Visa-specific screening questions: Visa's own careers posting wasn't found from here (the listing came from LinkedIn), so the form couldn't be inspected",
+    "PMP certification number or dates, if asked: ask before giving (profile rule)"
+  ]
+}

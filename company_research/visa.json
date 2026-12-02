@@ -1,0 +1,21 @@
+{
+  "company": "Visa",
+  "fetched_date": "2026-12-02",
+  "sources": {
+    "website": {
+      "url": "https://developer.visa.com/capabilities/visa-intelligent-commerce/overview",
+      "notes": "FETCHED 2026-12-02. Visa Intelligent Commerce (VIC) 'enables Agent Providers and Agent Enablers to securely conduct commerce on behalf of consumers using Visa credentials'; goal for AI-driven shopping to 'operate with transparency, trust, and accountability'; consumer-approved instructions and agent validation as controls. Search leads only (not fetched; www.visa.com/en-us/products/intelligent-commerce and corporate.visa.com VIC press releases returned 404): Agentic Ready Program for merchants/acquirers; Trusted Agent Protocol; Intelligent Commerce Connect (network/protocol/token-vault-agnostic on-ramp, Visa and non-Visa cards); MCP server for developers."
+    },
+    "acquisitions": {
+      "url": "https://investor.visa.com/news/news-details/2026/Visa-Completes-Acquisition-of-Prisma-and-Newpay/default.aspx",
+      "notes": "FETCHED 2026-12-02. Feb 27, 2026: Visa completed acquisition of Prisma Medios de Pago S.A.U. (credit, debit and prepaid card issuer processing) and Newpay S.A.U. (multi-network infrastructure: real-time payments, Banelco ATM network, PagoMisCuentas bill payment) in Argentina; subject to review by the Argentine competition authority. Search lead only, unverified: a 'Visa to Acquire BioCatch' entry in a Visa press-release listing."
+    },
+    "client_services": {
+      "url": "https://corporate.visa.com/en/careers/teams/client-services-and-support.html",
+      "notes": "FETCHED 2026-12-02. Client Services and Support tagline 'Be the best payment partner for clients'; provides operational support and services to clients at global, regional and local levels; key partner to product and technology; shares customer feedback during design, development and rollout of products. GTMS descriptions found only in Visa job postings (smartrecruiters), not independently verified."
+    },
+    "reviews": {"url": "", "notes": "Not researched (light pass)."},
+    "linkedin": {"url": "", "notes": "Not researched. Role reports to SVP, Global Head of Go-To-Market Services (from posting, untrusted)."}
+  },
+  "network_contacts_note": "None identified. Hiring manager not named in the posting."
+}
