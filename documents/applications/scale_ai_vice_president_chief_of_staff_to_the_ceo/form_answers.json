@@ -1,0 +1,135 @@
+{
+ "url": "https://boards.greenhouse.io/scaleai/jobs/4759798005",
+ "board": "scaleai",
+ "files": {
+  "cv": "fde4c9f6658d22df784c65dc7e9a3e27614271c50f4ff7e9a15f4f87edccf1db",
+  "cover": "c2e531c6f88358137649b0bc3ca9e5c2f4d745d147350abd0dc0fc15d9e8bd7b"
+ },
+ "cvPath": "documents/applications/scale_ai_vice_president_chief_of_staff_to_the_ceo/send/Casey_Caster_Resume.pdf",
+ "coverPath": "documents/applications/scale_ai_vice_president_chief_of_staff_to_the_ceo/send/Casey_Caster_Cover_Letter.pdf",
+ "answers": [
+  {
+   "key": "first_name",
+   "label": "First Name",
+   "type": "text",
+   "value": "Casey",
+   "signature": "851b4898702591e0",
+   "source": "identity.given_name",
+   "required": true
+  },
+  {
+   "key": "last_name",
+   "label": "Last Name",
+   "type": "text",
+   "value": "Caster",
+   "signature": "b8167b4bb96eccc3",
+   "source": "identity.family_name",
+   "required": true
+  },
+  {
+   "key": "email",
+   "label": "Email",
+   "type": "text",
+   "value": "casey.caster@gmail.com",
+   "signature": "2b8352269f653a27",
+   "source": "contact.email",
+   "required": true
+  },
+  {
+   "key": "country",
+   "label": "Country",
+   "type": "combobox",
+   "value": "United States +1",
+   "signature": "fcb2fc0ca95abaf6",
+   "source": "residence.country (USA) dialing code",
+   "required": true
+  },
+  {
+   "key": "phone",
+   "label": "Phone",
+   "type": "tel",
+   "value": "650-799-9926",
+   "signature": "19a6c097b62901d2",
+   "source": "contact.phone",
+   "required": true
+  },
+  {
+   "key": "candidate-location",
+   "label": "Location (City)",
+   "type": "combobox",
+   "value": "Pacifica, California, United States",
+   "signature": "34ed869aca9cf3ff",
+   "source": "residence.city / state",
+   "required": true,
+   "query": "Pacifica"
+  },
+  {
+   "key": "resume",
+   "label": "Resume/CV",
+   "type": "file",
+   "value": "cv",
+   "signature": "6a4c679a23604b66",
+   "source": "original-format resume PDF (untailored)",
+   "required": false
+  },
+  {
+   "key": "cover_letter",
+   "label": "Cover Letter",
+   "type": "file",
+   "value": "cover",
+   "signature": "f1267baff84e9b2a",
+   "source": "cover letter (approved PDF)",
+   "required": false
+  },
+  {
+   "key": "question_9317446005",
+   "label": "LinkedIn Profile",
+   "type": "text",
+   "value": "https://www.linkedin.com/in/caster/",
+   "signature": "09ed2b873e79c7ab",
+   "source": "contact.linkedin_url",
+   "required": false
+  },
+  {
+   "key": "gender",
+   "label": "Gender",
+   "type": "combobox",
+   "value": "Male",
+   "signature": "0b1c9b3b6f63277c",
+   "source": "disclosure.sex (saved answer)",
+   "required": false,
+   "group": "eeo"
+  },
+  {
+   "key": "hispanic_ethnicity",
+   "label": "Are you Hispanic/Latino?",
+   "type": "combobox",
+   "value": "No",
+   "signature": "f397fbe701b48598",
+   "source": "disclosure.ethnicity: Not Hispanic or Latino",
+   "required": false,
+   "group": "eeo"
+  },
+  {
+   "key": "veteran_status",
+   "label": "Veteran Status",
+   "type": "combobox",
+   "value": "I am not a protected veteran",
+   "signature": "6b057c7ead7c6fb1",
+   "source": "disclosure.protected_veteran_status (false)",
+   "required": false,
+   "group": "eeo"
+  },
+  {
+   "key": "race",
+   "label": "Please identify your race",
+   "type": "combobox",
+   "value": "White",
+   "signature": "",
+   "source": "disclosure.race (saved answer)",
+   "required": false,
+   "group": "eeo",
+   "conditional": true
+  }
+ ]
+}
