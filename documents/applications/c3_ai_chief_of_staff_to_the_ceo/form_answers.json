@@ -1,0 +1,182 @@
+{
+ "url": "https://c3.ai/job-description/8559251002?gh_jid=8559251002",
+ "board": "c3iot",
+ "files": {
+  "cv": "fde4c9f6658d22df784c65dc7e9a3e27614271c50f4ff7e9a15f4f87edccf1db",
+  "cover": "7797be32e2ff6781da5ad31b66fb3bff0792c2357e1a3949da5c6f5b2a19b368"
+ },
+ "cvPath": "documents/applications/c3_ai_chief_of_staff_to_the_ceo/send/Casey_Caster_Resume.pdf",
+ "coverPath": "documents/applications/c3_ai_chief_of_staff_to_the_ceo/send/Casey_Caster_Cover_Letter.pdf",
+ "answers": [
+  {
+   "key": "first_name",
+   "label": "First Name",
+   "type": "text",
+   "value": "Casey",
+   "signature": "851b4898702591e0",
+   "source": "identity.given_name",
+   "required": true
+  },
+  {
+   "key": "last_name",
+   "label": "Last Name",
+   "type": "text",
+   "value": "Caster",
+   "signature": "b8167b4bb96eccc3",
+   "source": "identity.family_name",
+   "required": true
+  },
+  {
+   "key": "email",
+   "label": "Email",
+   "type": "text",
+   "value": "casey.caster@gmail.com",
+   "signature": "2b8352269f653a27",
+   "source": "contact.email",
+   "required": true
+  },
+  {
+   "key": "country",
+   "label": "Country",
+   "type": "combobox",
+   "value": "United States +1",
+   "signature": "fcb2fc0ca95abaf6",
+   "source": "residence.phone_dialing_country (US)",
+   "required": true
+  },
+  {
+   "key": "phone",
+   "label": "Phone",
+   "type": "tel",
+   "value": "650-799-9926",
+   "signature": "19a6c097b62901d2",
+   "source": "contact.phone",
+   "required": true
+  },
+  {
+   "key": "candidate-location",
+   "label": "Location (City)",
+   "type": "combobox",
+   "value": "Pacifica, California, United States",
+   "signature": "34ed869aca9cf3ff",
+   "source": "residence.city / state",
+   "required": true,
+   "query": "Pacifica"
+  },
+  {
+   "key": "resume",
+   "label": "Resume/CV",
+   "type": "file",
+   "value": "cv",
+   "signature": "0f73f7284b8e2a50",
+   "source": "original-format resume PDF (untailored)",
+   "required": true
+  },
+  {
+   "key": "question_36646629002",
+   "label": "LinkedIn Profile",
+   "type": "text",
+   "value": "https://www.linkedin.com/in/caster/",
+   "signature": "c2e0bf4f6b4e3d7e",
+   "source": "contact.linkedin_url",
+   "required": true
+  },
+  {
+   "key": "question_36646630002",
+   "label": "How did you hear about C3 AI?",
+   "type": "combobox",
+   "value": "LinkedIn",
+   "signature": "ca265f192c044762",
+   "source": "found via the LinkedIn job search (posting on LinkedIn, then C3 AI's Greenhouse board)",
+   "required": true
+  },
+  {
+   "key": "question_36646631002",
+   "label": "Where are you currently located?",
+   "type": "text",
+   "value": "Pacifica, CA",
+   "signature": "6061bf185e6ff556",
+   "source": "residence.city / state",
+   "required": true
+  },
+  {
+   "key": "question_36646632002",
+   "label": "What is highest level of education you have completed?",
+   "type": "combobox",
+   "value": "Master's Degree",
+   "signature": "4e2328118c1d539f",
+   "source": "education: Executive MBA (Cornell-Queen's, 2023)",
+   "required": true
+  },
+  {
+   "key": "question_36646633002",
+   "label": "Are you willing to work onsite from our Redwood City HQ 5 days/week?",
+   "type": "combobox",
+   "value": "Yes",
+   "signature": "e587de4499c45163",
+   "source": "CLAUDE.md work arrangement: Bay Area onsite incl. 5 days a week is fine (Casey, 2026-11-03); Drive profile still says no 5-day onsite, so confirm",
+   "required": true
+  },
+  {
+   "key": "question_36646634002",
+   "label": "Do you now or will you in the future need C3 AI to sponsor you for a visa to work in the United States (e.g., H-1B; O-1; TN; E-3)?",
+   "type": "combobox",
+   "value": "No",
+   "signature": "5aa231d70428e3d1",
+   "source": "eligibility.US.sponsorship_now/future = false (US citizen)",
+   "required": true
+  },
+  {
+   "key": "question_36646635002[]",
+   "label": "By clicking the \u201cI Accept\u201d button, you confirm that you have read C3 AI\u2019s Applicant & Candidate Privacy Notice [https://c3.ai/c3ai-inc-applicant-and-candidate-privacy-notice] and you provide the specific consents identified below. Except where C3 AI expressly asks for your consent, C3 AI processes your personal data for recruitment on the basis of its legitimate interests and to take steps at your request before any employment relationship, and you are not required to consent to that processing: C3 AI collects your personal data for the purposes of managing C3 AI's recruitment related activities as well as for organizational planning purposes globally. Consequently, C3 AI may use your personal data in relation to the evaluation and selection of applicants including for example setting up and conducting interviews and tests, evaluating and assessing the results thereto and as is otherwise needed in the recruitment processes including the final recruitment. Some evaluations are assisted by automated tools: C3 AI uses AI-based matching to compare your application against the requirements of the role and, for some roles, an AI-based \u201cVoice AI\u201d tool that records and analyzes a voice screening interview. A member of our team reviews the results and makes the final decision, and no decision is made based solely on automated processing. You may request more information about the logic involved, request a review by a person, and \u2014 for voice interviews \u2014 decline to be recorded and request a standard interview instead, in each case without any penalty to your application. C3 AI does not disclose your personal data to unauthorized third parties. However, as a global corporation consisting of multiple affiliated companies in various countries, C3 AI has international sites and C3 AI uses resources located throughout the world. C3 AI may from time to time also use third parties to act on C3 AI's behalf. You agree to the fact that to the extent necessary your personal data may be transferred and/or disclosed to any company within C3 AI group of companies as well as to third parties acting on C3 AI's behalf, including also transfers to servers and databases outside the country where you provided C3 AI with your personal data. Such transfers may include for example transfers and/or disclosures outside the European Economic Area (\u201cEEA\u201d) and in the United States of America; in such cases, the transfer is based on, as applicable, the Standard Contractual Clauses (according to Commission Implementing Decision (EU) 2021/914, and, for transfers from the United Kingdom, the UK International Data Transfer Addendum), the EU-US Data Privacy Framework where applicable, or other GDPR-compliant mechanisms. You may withdraw any consent at any time, and exercise your rights of access, correction, deletion, objection, and (where applicable) your ARCO rights, by contacting C3 Legal at c3legal@c3.ai withdrawing consent will not affect processing carried out before the withdrawal. C3 AI will not retaliate against you for exercising these rights or for declining to consent. Full details of how C3 AI handles your information, how long it is kept, and your rights are set out in our Applicant & Candidate Privacy Notice [https://c3.ai/c3ai-inc-applicant-and-candidate-privacy-notice].",
+   "type": "checkboxes",
+   "value": [
+    "I Accept"
+   ],
+   "signature": "dc997b4273c8bc58",
+   "source": "required acknowledgement of C3 AI's Applicant & Candidate Privacy Notice; Casey confirms by approving",
+   "required": true
+  },
+  {
+   "key": "gender",
+   "label": "Gender",
+   "type": "combobox",
+   "value": "Male",
+   "signature": "0b1c9b3b6f63277c",
+   "source": "disclosure.sex (saved answer)",
+   "required": false,
+   "group": "eeo"
+  },
+  {
+   "key": "hispanic_ethnicity",
+   "label": "Are you Hispanic/Latino?",
+   "type": "combobox",
+   "value": "No",
+   "signature": "f397fbe701b48598",
+   "source": "disclosure.ethnicity: Not Hispanic or Latino",
+   "required": false,
+   "group": "eeo"
+  },
+  {
+   "key": "veteran_status",
+   "label": "Veteran Status",
+   "type": "combobox",
+   "value": "I am not a protected veteran",
+   "signature": "6b057c7ead7c6fb1",
+   "source": "disclosure.protected_veteran_status (false)",
+   "required": false,
+   "group": "eeo"
+  },
+  {
+   "key": "race",
+   "label": "Please identify your race",
+   "type": "combobox",
+   "value": "White",
+   "signature": "",
+   "source": "disclosure.race (saved answer)",
+   "required": false,
+   "group": "eeo",
+   "conditional": true
+  }
+ ]
+}
