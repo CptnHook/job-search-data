@@ -71948,6 +71948,175 @@
       "portal": "freehire-search",
       "source": "cli",
       "location": null
+    },
+    "alamo-group_vp-of-operations": {
+      "title": "VP of Operations",
+      "company": "Alamo Group",
+      "url": "freehire:vp-of-operations-alamo-group-5wozym2w",
+      "first_seen": "2026-12-04",
+      "posted_date": "2026-12-02",
+      "deadline": null,
+      "fit": "low",
+      "status": "skipped",
+      "portal": "freehire-search",
+      "source": "cli"
+    },
+    "jobgether_vp-information-security-officer": {
+      "title": "VP - Information Security Officer",
+      "company": "Jobgether",
+      "url": "freehire:vp-information-security-officer-jobgether-zsx3yg7e",
+      "first_seen": "2026-12-04",
+      "posted_date": "2026-12-04",
+      "deadline": null,
+      "fit": "low",
+      "status": "skipped",
+      "portal": "freehire-search",
+      "source": "cli"
+    },
+    "port-io_director-technical-customer-success": {
+      "title": "Director, Technical Customer Success",
+      "company": "Port.io",
+      "url": "freehire:director-technical-customer-success-port-io-gudxgxox",
+      "first_seen": "2026-12-04",
+      "posted_date": "2026-12-04",
+      "deadline": null,
+      "fit": "low",
+      "status": "skipped",
+      "portal": "freehire-search",
+      "source": "cli"
+    },
+    "ai-digest_chief-of-staff": {
+      "title": "Chief of Staff",
+      "company": "AI Digest",
+      "url": "freehire:chief-of-staff-ai-digest-tiyv4wbm",
+      "first_seen": "2026-12-04",
+      "posted_date": "2026-12-03",
+      "deadline": null,
+      "fit": "low",
+      "status": "skipped",
+      "portal": "freehire-search",
+      "source": "cli"
+    },
+    "visa_vice-president-vca-global-cybersecurity-advisory": {
+      "title": "Vice President, VCA Global Cybersecurity Advisory",
+      "company": "Visa",
+      "url": "https://www.linkedin.com/jobs/view/vice-president-vca-global-cybersecurity-advisory-at-visa-4498504082",
+      "first_seen": "2026-12-04",
+      "posted_date": "2026-12-04",
+      "deadline": null,
+      "fit": "low",
+      "status": "skipped",
+      "portal": "linkedin-search",
+      "source": "cli"
+    },
+    "coderabbit_head-of-it": {
+      "title": "Head of IT",
+      "company": "CodeRabbit",
+      "url": "https://www.linkedin.com/jobs/view/head-of-it-at-coderabbit-4498296072",
+      "first_seen": "2026-12-04",
+      "posted_date": "2026-12-04",
+      "deadline": null,
+      "fit": "low",
+      "status": "skipped",
+      "portal": "linkedin-search",
+      "source": "cli"
+    },
+    "airwallex_head-of-risk-operations": {
+      "title": "Head of Risk Operations",
+      "company": "Airwallex",
+      "url": "https://www.linkedin.com/jobs/view/head-of-risk-operations-at-airwallex-4462518659",
+      "first_seen": "2026-12-04",
+      "posted_date": "2026-12-03",
+      "deadline": null,
+      "fit": "low",
+      "status": "skipped",
+      "portal": "linkedin-search",
+      "source": "cli"
+    },
+    "ares-management_vice-president-operational-strategy": {
+      "title": "Vice President, Operational Strategy",
+      "company": "Ares Management",
+      "url": "https://www.linkedin.com/jobs/view/vice-president-operational-strategy-at-ares-management-4497360889",
+      "first_seen": "2026-12-04",
+      "posted_date": "2026-12-04",
+      "deadline": null,
+      "fit": "low",
+      "status": "skipped",
+      "portal": "linkedin-search",
+      "source": "cli"
+    },
+    "asage-ai_founding-head-of-strategic-projects": {
+      "title": "Founding Head of Strategic Projects",
+      "company": "Asage AI",
+      "url": "https://www.linkedin.com/jobs/view/founding-head-of-strategic-projects-at-asage-ai-4494815185",
+      "first_seen": "2026-12-04",
+      "posted_date": "2026-12-01",
+      "deadline": null,
+      "fit": "low",
+      "status": "skipped",
+      "portal": "linkedin-search",
+      "source": "cli"
+    },
+    "veeam-software_director-revenue-intelligence-sales-ai-strategy-operations": {
+      "title": "Director, Revenue Intelligence (Sales AI Strategy & Operations)",
+      "company": "Veeam Software",
+      "url": "https://jobs.insightpartners.com/companies/veeam-software/jobs/101978405-director-revenue-intelligence-sales-ai-strategy-operations",
+      "first_seen": "2026-12-04",
+      "posted_date": "2026-12-04",
+      "deadline": null,
+      "fit": "low",
+      "status": "skipped",
+      "portal": "vc-boards-search",
+      "source": "cli"
+    },
+    "oracle_program-management-director-chief-of-staff": {
+      "title": "Program Management Director - Chief of Staff",
+      "company": "Oracle",
+      "url": "https://jobs.accel.com/companies/opower-2/jobs/101963476-program-management-director-chief-of-staff",
+      "first_seen": "2026-12-04",
+      "posted_date": "2026-12-04",
+      "deadline": null,
+      "fit": "medium",
+      "status": "ranked",
+      "portal": "vc-boards-search",
+      "source": "cli",
+      "rank_score": 50,
+      "rank_verdict": "Moderate Fit",
+      "rank_date": "2026-12-04",
+      "location_verdict": "PASS",
+      "language_gate": "PASS",
+      "strengths": [
+        "Chief of staff to a C-suite leader (EVP and Chief Supply Chain Officer) on the OCI leadership team, matching Casey's CTO chief-of-staff role",
+        "Operating rhythm, planning, budgets and exec communications map to his strategy and operations work"
+      ],
+      "gaps": [
+        "Posted base $126,200-$264,100 tops out under the $300K floor (deal-breaker)",
+        "Requires director-level experience running security and compliance programs in a security-oriented environment, which his profile does not show"
+      ]
+    },
+    "genie-ai_vp-commercial-go-to-market": {
+      "title": "VP, Commercial (Go-To-Market)",
+      "company": "Genie AI",
+      "url": "https://jobs.khoslaventures.com/companies/genie-ai/jobs/102004017-vp-commercial-go-to-market",
+      "first_seen": "2026-12-04",
+      "posted_date": "2026-12-04",
+      "deadline": null,
+      "fit": "low",
+      "status": "skipped",
+      "portal": "vc-boards-search",
+      "source": "cli"
+    },
+    "certifyos_director-customer-success": {
+      "title": "Director, Customer Success",
+      "company": "CertifyOS",
+      "url": "https://jobs.generalcatalyst.com/companies/certifyos-2/jobs/102004006-director-customer-success",
+      "first_seen": "2026-12-04",
+      "posted_date": "2026-12-04",
+      "deadline": null,
+      "fit": "low",
+      "status": "skipped",
+      "portal": "vc-boards-search",
+      "source": "cli"
     }
   }
 }
