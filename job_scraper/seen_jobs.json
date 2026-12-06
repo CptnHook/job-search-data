@@ -74712,6 +74712,48 @@
       "portal": "company-ats-board",
       "source": "ats-api",
       "location": "Bangalore, IND; Mumbai, IND"
+    },
+    "rune_director-of-manufacturing-engineering-and-maintenance": {
+      "title": "Director of Manufacturing Engineering and Maintenance",
+      "company": "Rune",
+      "url": "https://www.linkedin.com/jobs/view/director-of-manufacturing-engineering-and-maintenance-at-rune-4497783450",
+      "first_seen": "2026-12-06",
+      "posted_date": "2026-12-06",
+      "deadline": null,
+      "fit": "low",
+      "status": "skipped",
+      "portal": "linkedin-search",
+      "source": "cli",
+      "skip_reason": "Outside his functions: hands-on manufacturing engineering; Director at a startup",
+      "location": "Mountain View, CA"
+    },
+    "institute-on-aging_vp-of-social-connection-behavioral-cognitive-health": {
+      "title": "VP of Social Connection, Behavioral & Cognitive Health",
+      "company": "Institute on Aging",
+      "url": "https://www.linkedin.com/jobs/view/vp-of-social-connection-behavioral-cognitive-health-at-institute-on-aging-4498962573",
+      "first_seen": "2026-12-06",
+      "posted_date": "2026-12-06",
+      "deadline": null,
+      "fit": "low",
+      "status": "skipped",
+      "portal": "linkedin-search",
+      "source": "cli",
+      "skip_reason": "Outside his functions: nonprofit behavioral health program leadership",
+      "location": "San Francisco, CA"
+    },
+    "radley-james_head-of-customer-success": {
+      "title": "Head of Customer Success",
+      "company": "Radley James",
+      "url": "https://www.linkedin.com/jobs/view/head-of-customer-success-at-radley-james-4498958787",
+      "first_seen": "2026-12-06",
+      "posted_date": "2026-12-06",
+      "deadline": null,
+      "fit": "low",
+      "status": "skipped",
+      "portal": "linkedin-search",
+      "source": "cli",
+      "skip_reason": "Deal-breaker: posted base $150K-$176K (under $300K floor); startup Head of title via agency",
+      "location": "San Francisco Bay Area"
     }
   }
 }
