@@ -1,7 +1,7 @@
 {
  "companies": {
   "abnormal-ai": {
-   "checkedAt": "2026-11-30T01:44:15+00:00",
+   "checkedAt": "2026-12-07T01:44:03+00:00",
    "jobs": [
     {
      "id": "7481102003",
@@ -421,22 +421,22 @@
    ],
    "jobsHash": "cbf991adda55011031f07ec3f536023965ebaed67ee6e846e7192c1e4f701b56",
    "pages": {
-    "/": "79e2fe76393473761f02a8baebede0cfe05ef958bc324f064db18df75ffb4ffe",
-    "/blog": "f4099cf7169560c31bb114015652c1c4a284b1dfa6faf5e7a38da9af324ef8b6",
-    "/newsroom": "e4dea7412eed76bd60a4cfc280e2ba540870db756a9eb789e5056183dfcee4ea"
+    "/": "11adf86e31727ed3b7f441e28e1e779bca8aa454d8a32ad60769cd5bbe4f00f0",
+    "/blog": "43c80492037a55c3b0d9c75f717c6c44f85d1dd8567f1182102f35abce56808a",
+    "/newsroom": "f76ca3aa2a616ae0c14ecd404098c0043db125b965d25c0c23376cefcedf9665"
    },
-   "siteHash": "9a4a33bd00f025e4724bd841872b54dc639fdd7ee83702a0824ab9d29c634d5d"
+   "siteHash": "8a4f86eddacb7fbe83098cb693eaf3e24117698d0ebaca23c34064f4757f430d"
   },
   "aikido-security": {
-   "checkedAt": "2026-11-30T01:44:15+00:00",
+   "checkedAt": "2026-12-07T01:44:03+00:00",
    "pages": {
-    "/": "3c4d632af61587d2dd2bf7cb448c5b04a6eb4656cd5b9d22705506390aa00d8b",
-    "/blog": "5904d394f795b4f57f817e619b1a0572d54dbbf3e514b434c3c060362a73067c"
+    "/": "be5981725e99a7854a4332717f265d3d72ecc6f473f2cf5d3052bf1f02db6154",
+    "/blog": "70b10a2887268ba366c205f72bc5b9d857c1fa04ac19e7900c76c195d8de1188"
    },
-   "siteHash": "a568d6770a615e0fda65227b66a5ed06ad59d5d9238f99543d927aaa4f82ecc6"
+   "siteHash": "1c4a09f56197df3745957426fe9623a4ae94bd433d2f754eeeac1552865d47e0"
   },
   "aiuc": {
-   "checkedAt": "2026-11-30T01:44:15+00:00",
+   "checkedAt": "2026-12-07T01:44:03+00:00",
    "jobs": [
     {
      "id": "12baf2c7-5ad3-406f-b875-f9d27691666c",
@@ -455,7 +455,7 @@
     },
     {
      "id": "5fe6c9f8-495d-4713-acb0-0dcc16351b7a",
-     "title": "Office Manager",
+     "title": "Workplace Specialist",
      "url": "https://jobs.ashbyhq.com/aiuc/5fe6c9f8-495d-4713-acb0-0dcc16351b7a"
     },
     {
@@ -544,10 +544,10 @@
      "url": "https://jobs.ashbyhq.com/aiuc/f854dfc8-029e-4d5d-aad7-303959582c0a"
     }
    ],
-   "jobsHash": "2e72295cc24806afd231ad83017ac85fd8c8c3b5bc6e106a74a6c6d50734f7dd"
+   "jobsHash": "bb22ea49a04a8983181af21766c4e9f38551ecd1956ab5a0fac6ee0fd0cbd9a4"
   },
   "anthropic": {
-   "checkedAt": "2026-11-30T01:44:15+00:00",
+   "checkedAt": "2026-12-07T01:44:03+00:00",
    "jobs": [
     {
      "id": "4017331008",
@@ -850,6 +850,11 @@
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5076109008"
     },
     {
+     "id": "5076754008",
+     "title": "Director, Revenue Accounting",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5076754008"
+    },
+    {
      "id": "5077996008",
      "title": "Mid-Market Account Executive, Tech",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5077996008"
@@ -925,11 +930,6 @@
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5115935008"
     },
     {
-     "id": "5116820008",
-     "title": "Tech Lead Manager, Developer Platform Product Data Scientist",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5116820008"
-    },
-    {
      "id": "5118189008",
      "title": "Enterprise Account Executive, DoW/IC",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5118189008"
@@ -980,11 +980,6 @@
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5134895008"
     },
     {
-     "id": "5138042008",
-     "title": "Product Support Specialist",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5138042008"
-    },
-    {
      "id": "5138044008",
      "title": "Technical Program Manager, Compute",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5138044008"
@@ -1010,24 +1005,14 @@
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5146298008"
     },
     {
-     "id": "5153924008",
-     "title": "Product Manager, Multi-Cloud Growth - Google",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5153924008"
-    },
-    {
      "id": "5157847008",
      "title": "Staff+ Software Engineer, Platform",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5157847008"
     },
     {
      "id": "5160180008",
-     "title": "Enterprise Account Executive, Federal Partners Sales",
+     "title": "Enterprise Account Executive, Public Sector Partners Sales",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5160180008"
-    },
-    {
-     "id": "5161402008",
-     "title": "Data Scientist, Growth",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5161402008"
     },
     {
      "id": "5171950008",
@@ -1058,11 +1043,6 @@
      "id": "5176036008",
      "title": "Strategic Account Executive, GSI",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5176036008"
-    },
-    {
-     "id": "5182605008",
-     "title": "Data Scientist, Product",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5182605008"
     },
     {
      "id": "5182887008",
@@ -1105,11 +1085,6 @@
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5196023008"
     },
     {
-     "id": "5196852008",
-     "title": "Data Scientist, GTM",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5196852008"
-    },
-    {
      "id": "5198074008",
      "title": "Research Engineer, Machine Learning (RL Velocity)",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5198074008"
@@ -1148,11 +1123,6 @@
      "id": "5206870008",
      "title": "Developer Relations, Platform",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5206870008"
-    },
-    {
-     "id": "5209196008",
-     "title": "Data Scientist, Safeguards",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5209196008"
     },
     {
      "id": "5211297008",
@@ -1255,6 +1225,11 @@
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5257650008"
     },
     {
+     "id": "5257689008",
+     "title": "Platform Hardware Security",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5257689008"
+    },
+    {
      "id": "5264820008",
      "title": "Contracts Manager, EMEA",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5264820008"
@@ -1288,6 +1263,11 @@
      "id": "5283063008",
      "title": "Software Engineer, Research Productivity",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5283063008"
+    },
+    {
+     "id": "5285246008",
+     "title": "Research Engineer/Research Scientist, Computer Use",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5285246008"
     },
     {
      "id": "5285248008",
@@ -1360,19 +1340,14 @@
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5301958008"
     },
     {
-     "id": "5305631008",
-     "title": "Threat Intel Manager, CBRN-E & Advanced Weapons",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5305631008"
-    },
-    {
      "id": "5309805008",
      "title": "Engineering Manager, Connectivity - London",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5309805008"
     },
     {
-     "id": "5309917008",
-     "title": "Staff Engineer, Datacenter Server Lifecycle",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5309917008"
+     "id": "5310731008",
+     "title": "Staff+ Software Engineer, Capacity Engineering",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5310731008"
     },
     {
      "id": "5311159008",
@@ -1390,19 +1365,9 @@
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5316593008"
     },
     {
-     "id": "5319624008",
-     "title": "Safeguards Enforcement Analyst, Account Takeover & Credential Abuse",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5319624008"
-    },
-    {
      "id": "5319626008",
      "title": "Safeguards Enforcement Analyst, Access Controls & Identity",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5319626008"
-    },
-    {
-     "id": "5320469008",
-     "title": "Red Team Engineer, Safeguards",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5320469008"
     },
     {
      "id": "5325909008",
@@ -1430,11 +1395,6 @@
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5357933008"
     },
     {
-     "id": "5357947008",
-     "title": "Finance Systems Analyst, Tax",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5357947008"
-    },
-    {
      "id": "5357951008",
      "title": "Senior Manager, Infrastructure Lease Accounting",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5357951008"
@@ -1445,19 +1405,9 @@
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5357955008"
     },
     {
-     "id": "5357961008",
-     "title": "Manager, Infrastructure Capex Accounting",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5357961008"
-    },
-    {
      "id": "5358090008",
      "title": "Finance & Strategy, Deal Strategy",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5358090008"
-    },
-    {
-     "id": "5358098008",
-     "title": "Finance & Strategy, Compute",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5358098008"
     },
     {
      "id": "5358110008",
@@ -1540,6 +1490,11 @@
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5371065008"
     },
     {
+     "id": "5375371008",
+     "title": "Data Center Electrical Engineer",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5375371008"
+    },
+    {
      "id": "5375376008",
      "title": "Data Center Mechanical Engineer",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5375376008"
@@ -1563,11 +1518,6 @@
      "id": "5379593008",
      "title": "AV Production Specialist",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5379593008"
-    },
-    {
-     "id": "5379806008",
-     "title": "Strategic Account Executive, Industries",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5379806008"
     },
     {
      "id": "5380327008",
@@ -1625,9 +1575,9 @@
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5385588008"
     },
     {
-     "id": "5385590008",
-     "title": "AV Engineer, Builds and Design",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5385590008"
+     "id": "5385626008",
+     "title": "Executive Services Program Manager",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5385626008"
     },
     {
      "id": "5385634008",
@@ -1643,11 +1593,6 @@
      "id": "5386214008",
      "title": "Data Center Facility Operations Lead",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5386214008"
-    },
-    {
-     "id": "5386793008",
-     "title": "Finance & Strategy, Deal Velocity",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5386793008"
     },
     {
      "id": "5386949008",
@@ -1690,11 +1635,6 @@
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390778008"
     },
     {
-     "id": "5390795008",
-     "title": "Applied AI Engineer, Enterprise",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390795008"
-    },
-    {
      "id": "5390811008",
      "title": "Applied AI, Research Engineer",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390811008"
@@ -1716,13 +1656,18 @@
     },
     {
      "id": "5390960008",
-     "title": "Sales Leader Enablement",
+     "title": "Sales Manager Enablement Lead",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390960008"
     },
     {
      "id": "5390966008",
      "title": "Staff Software Engineer, GTM AI Engineering",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390966008"
+    },
+    {
+     "id": "5390992008",
+     "title": "Head of Field Programs, EMEA",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390992008"
     },
     {
      "id": "5391004008",
@@ -1748,11 +1693,6 @@
      "id": "5391102008",
      "title": "Customer Success Manager",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391102008"
-    },
-    {
-     "id": "5391108008",
-     "title": "Technical Deployment Lead",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391108008"
     },
     {
      "id": "5391112008",
@@ -1805,11 +1745,6 @@
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391257008"
     },
     {
-     "id": "5391277008",
-     "title": "Program Operations, Coordination & Logistics, Claude Frontier Academy",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391277008"
-    },
-    {
      "id": "5391313008",
      "title": "Account Executive, Startups",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391313008"
@@ -1855,14 +1790,14 @@
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391983008"
     },
     {
-     "id": "5391999008",
-     "title": "Community Engagement Manager, Data Centres (Australia)",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391999008"
-    },
-    {
      "id": "5392184008",
      "title": "Policy Design Manager, Conventional Weapons",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5392184008"
+    },
+    {
+     "id": "5392335008",
+     "title": "Staff+ Software Engineer, Claude for Platforms",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5392335008"
     },
     {
      "id": "5392856008",
@@ -1945,11 +1880,6 @@
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5397749008"
     },
     {
-     "id": "5397751008",
-     "title": "Incident Manager - Detection & Response",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5397751008"
-    },
-    {
      "id": "5398227008",
      "title": "Staff+ Software Engineer, Auth & Identity",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5398227008"
@@ -1966,7 +1896,7 @@
     },
     {
      "id": "5398438008",
-     "title": "Activation Manager, Beneficial Deployments",
+     "title": "Customer Success Manager, Beneficial Deployments",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5398438008"
     },
     {
@@ -2031,7 +1961,7 @@
     },
     {
      "id": "5409055008",
-     "title": "Director, Finance Systems - Revenue Systems Engineering",
+     "title": "Director, Finance Systems - QTC",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5409055008"
     },
     {
@@ -2073,11 +2003,6 @@
      "id": "5412734008",
      "title": "Staff+ Software Engineer, Claude Science",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5412734008"
-    },
-    {
-     "id": "5412944008",
-     "title": "Research Manager, Biological Safety",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5412944008"
     },
     {
      "id": "5413314008",
@@ -2135,11 +2060,6 @@
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5418421008"
     },
     {
-     "id": "5418610008",
-     "title": "Data Engineer, GTM",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5418610008"
-    },
-    {
      "id": "5418748008",
      "title": "Partnerships Manager, US Public Health",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5418748008"
@@ -2153,11 +2073,6 @@
      "id": "5419154008",
      "title": "Staff / Senior Data Center Security Engineer",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5419154008"
-    },
-    {
-     "id": "5419210008",
-     "title": "Head of Strategic Startups",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5419210008"
     },
     {
      "id": "5419868008",
@@ -2186,7 +2101,7 @@
     },
     {
      "id": "5422684008",
-     "title": "Staff Software Engineer, Search",
+     "title": "Senior/Staff Software Engineer, Search",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5422684008"
     },
     {
@@ -2275,11 +2190,6 @@
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5426933008"
     },
     {
-     "id": "5427025008",
-     "title": "Partner Success Lead",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5427025008"
-    },
-    {
      "id": "5427309008",
      "title": "APAC Recruiting Coordinator",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5427309008"
@@ -2303,11 +2213,6 @@
      "id": "5428014008",
      "title": "Product Designer, Safeguards",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5428014008"
-    },
-    {
-     "id": "5428030008",
-     "title": "Enterprise Account Executive, Pharmaceuticals & Life Sciences",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5428030008"
     },
     {
      "id": "5428124008",
@@ -2410,11 +2315,6 @@
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5434145008"
     },
     {
-     "id": "5434369008",
-     "title": "Product Manager, Enterprise Privacy",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5434369008"
-    },
-    {
      "id": "5434559008",
      "title": "Staff / Senior Software Engineer, Security Fusion Platform",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5434559008"
@@ -2425,9 +2325,9 @@
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5434691008"
     },
     {
-     "id": "5434795008",
-     "title": "Commercial Counsel, Hardware",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5434795008"
+     "id": "5435343008",
+     "title": "State and Local Affairs Lead, Midwest",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5435343008"
     },
     {
      "id": "5435471008",
@@ -2495,11 +2395,6 @@
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5439499008"
     },
     {
-     "id": "5439524008",
-     "title": "IT Support Engineer",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5439524008"
-    },
-    {
      "id": "5440427008",
      "title": "Software Engineer, Sandboxing",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5440427008"
@@ -2545,11 +2440,6 @@
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5441867008"
     },
     {
-     "id": "5441893008",
-     "title": "Manager, Compute Accounting",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5441893008"
-    },
-    {
      "id": "5441896008",
      "title": "Discovery Technical Operations Specialist",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5441896008"
@@ -2585,6 +2475,11 @@
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5443871008"
     },
     {
+     "id": "5443875008",
+     "title": "Finance & Strategy Compute, Infrastructure",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5443875008"
+    },
+    {
      "id": "5443882008",
      "title": "Applied AI Architect",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5443882008"
@@ -2615,11 +2510,6 @@
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5445316008"
     },
     {
-     "id": "5445366008",
-     "title": "Manager, Product Program Management",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5445366008"
-    },
-    {
      "id": "5445410008",
      "title": "Applied AI Engineer, Public Sector",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5445410008"
@@ -2645,6 +2535,11 @@
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5445806008"
     },
     {
+     "id": "5445989008",
+     "title": "Senior Analyst, Travel & Expense",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5445989008"
+    },
+    {
      "id": "5446029008",
      "title": "Manager of Applied AI Architecture, Startups",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5446029008"
@@ -2660,19 +2555,14 @@
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5446290008"
     },
     {
-     "id": "5446414008",
-     "title": "Enterprise Account Executive, Energy & Utilities",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5446414008"
+     "id": "5446607008",
+     "title": "Success Programs Manager, Scaled Digital Success",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5446607008"
     },
     {
      "id": "5446641008",
      "title": "Procurement Operations Business Partner, Technology",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5446641008"
-    },
-    {
-     "id": "5446657008",
-     "title": "Applied AI Architect, Beneficial Deployments (Life Sciences Community & Enablement)",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5446657008"
     },
     {
      "id": "5446776008",
@@ -2690,19 +2580,24 @@
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5447793008"
     },
     {
+     "id": "5447807008",
+     "title": "Data Center Architect, CSA",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5447807008"
+    },
+    {
      "id": "5448366008",
      "title": "Enterprise Account Executive - Manufacturing Industries, Taiwan",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5448366008"
     },
     {
-     "id": "5448481008",
-     "title": "Data Engineer, Product",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5448481008"
-    },
-    {
      "id": "5448539008",
      "title": "Senior/Staff Security Engineer, Detection & Response",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5448539008"
+    },
+    {
+     "id": "5448886008",
+     "title": "Finance & Strategy, Deal Strategy - APAC",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5448886008"
     },
     {
      "id": "5449091008",
@@ -2728,11 +2623,6 @@
      "id": "5449885008",
      "title": "Recruiter, G&A (Policy)",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5449885008"
-    },
-    {
-     "id": "5450099008",
-     "title": "Data Engineer, Billing & Payments",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5450099008"
     },
     {
      "id": "5450479008",
@@ -2905,11 +2795,6 @@
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5456939008"
     },
     {
-     "id": "5457043008",
-     "title": "Product Manager, Claude Marketplace",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5457043008"
-    },
-    {
      "id": "5457137008",
      "title": "Audit, Security GRC",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5457137008"
@@ -3055,11 +2940,6 @@
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5462511008"
     },
     {
-     "id": "5462557008",
-     "title": "Communications Manager, Claude Developer Platform",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5462557008"
-    },
-    {
      "id": "5462661008",
      "title": "Learning & Education Specialist",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5462661008"
@@ -3068,11 +2948,6 @@
      "id": "5462761008",
      "title": "Product Counsel",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5462761008"
-    },
-    {
-     "id": "5462881008",
-     "title": "Incident Manager, Safeguards",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5462881008"
     },
     {
      "id": "5462893008",
@@ -3113,16 +2988,6 @@
      "id": "5464234008",
      "title": "Data Foundations, GTM Systems",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5464234008"
-    },
-    {
-     "id": "5464485008",
-     "title": "Partner Specializations Lead",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5464485008"
-    },
-    {
-     "id": "5464493008",
-     "title": "Tech Lead Manager, Claude Code Data Scientist",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5464493008"
     },
     {
      "id": "5464894008",
@@ -3173,16 +3038,6 @@
      "id": "5467099008",
      "title": "Research Scientist, Life Sciences (Large Molecules, Process Development)",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5467099008"
-    },
-    {
-     "id": "5467153008",
-     "title": "Technical Deployment Lead",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5467153008"
-    },
-    {
-     "id": "5467159008",
-     "title": "Technical Deployment Lead",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5467159008"
     },
     {
      "id": "5467233008",
@@ -3260,11 +3115,6 @@
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5469341008"
     },
     {
-     "id": "5469530008",
-     "title": "Manager, Enterprise Sales, DACH & CEE",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5469530008"
-    },
-    {
      "id": "5470528008",
      "title": "Product Marketing Manager, Knowledge Work - Enterprise",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5470528008"
@@ -3278,11 +3128,6 @@
      "id": "5470906008",
      "title": "Enterprise Account Executive - Healthcare & Life Science",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5470906008"
-    },
-    {
-     "id": "5471026008",
-     "title": "Partner Account Manager - France",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5471026008"
     },
     {
      "id": "5471100008",
@@ -3308,6 +3153,11 @@
      "id": "5471721008",
      "title": "Manager, Forward Deployed Engineering",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5471721008"
+    },
+    {
+     "id": "5471962008",
+     "title": "Recruiter, Communications",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5471962008"
     },
     {
      "id": "5472201008",
@@ -3375,11 +3225,6 @@
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5474559008"
     },
     {
-     "id": "5475099008",
-     "title": "National Security Lead, APAC",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5475099008"
-    },
-    {
      "id": "5475136008",
      "title": "International Infrastructure Accounting",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5475136008"
@@ -3418,11 +3263,6 @@
      "id": "5476579008",
      "title": "Security Engineer, RF and Technical Surveillance Countermeasures",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5476579008"
-    },
-    {
-     "id": "5476704008",
-     "title": "Recruiter, Communications",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5476704008"
     },
     {
      "id": "5477150008",
@@ -3468,11 +3308,6 @@
      "id": "5477774008",
      "title": "Enterprise Account Executive",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5477774008"
-    },
-    {
-     "id": "5478799008",
-     "title": "Tech Lead Manager, Growth Data Science",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5478799008"
     },
     {
      "id": "5478876008",
@@ -3535,18 +3370,13 @@
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5481980008"
     },
     {
-     "id": "5482207008",
-     "title": "Head of PMO, Workplace",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5482207008"
-    },
-    {
      "id": "5482310008",
      "title": "Docs Lead, Platform",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5482310008"
     },
     {
      "id": "5482967008",
-     "title": "[Paris] Applied AI Architect, Industries",
+     "title": "Applied AI Architect, Industries",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5482967008"
     },
     {
@@ -3590,16 +3420,6 @@
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5485591008"
     },
     {
-     "id": "5486380008",
-     "title": "Strategic Pursuits Lead, DACH",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5486380008"
-    },
-    {
-     "id": "5486656008",
-     "title": "AWS Partnerships Lead",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5486656008"
-    },
-    {
      "id": "5486776008",
      "title": "Applied AI Architect, Beneficial Deployment",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5486776008"
@@ -3620,13 +3440,18 @@
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5487188008"
     },
     {
+     "id": "5487287008",
+     "title": "IT Support Engineer",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5487287008"
+    },
+    {
      "id": "5489564008",
      "title": "Corporate Network Engineer",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5489564008"
     },
     {
      "id": "5489567008",
-     "title": "Research Engineer, Finetuning",
+     "title": "Research Engineer / Research Scientist, Finetuning",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5489567008"
     },
     {
@@ -3665,21 +3490,6 @@
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5490950008"
     },
     {
-     "id": "5490974008",
-     "title": "Principal Engineer Capacity/Compute",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5490974008"
-    },
-    {
-     "id": "5490976008",
-     "title": "Principal Engineer Capacity/Compute",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5490976008"
-    },
-    {
-     "id": "5490978008",
-     "title": "Principal Engineer Capacity/Compute",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5490978008"
-    },
-    {
      "id": "5490979008",
      "title": "Staff+ Software Engineer, Capacity Engineering",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5490979008"
@@ -3710,30 +3520,385 @@
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5491578008"
     },
     {
+     "id": "5492007008",
+     "title": "Manager, Account Executive - Strategic AI Native Businesses",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5492007008"
+    },
+    {
+     "id": "5492812008",
+     "title": "Engineering Manager, Engineering Trust",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5492812008"
+    },
+    {
+     "id": "5493884008",
+     "title": "Community Engagement Manager, Data Centres (Australia)",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5493884008"
+    },
+    {
      "id": "5494120008",
      "title": "Engineering Manager, Cybersecurity Products",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5494120008"
     },
     {
+     "id": "5494132008",
+     "title": "Commercial Counsel, Product Partnerships",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5494132008"
+    },
+    {
      "id": "5494145008",
      "title": "Safeguards Enforcement Analyst, Targeting, Tracking & Surveillance",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5494145008"
+    },
+    {
+     "id": "5494235008",
+     "title": "Partner Sales Manager, Beneficial Deployments",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5494235008"
+    },
+    {
+     "id": "5495262008",
+     "title": "Staff Forward Deployed Engineer, Life Sciences",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5495262008"
+    },
+    {
+     "id": "5496157008",
+     "title": "Business Development Representative",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5496157008"
+    },
+    {
+     "id": "5496219008",
+     "title": "Manager, Enterprise Sales, Automotive",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5496219008"
+    },
+    {
+     "id": "5496899008",
+     "title": "Partner Account Manager, DACH",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5496899008"
+    },
+    {
+     "id": "5497045008",
+     "title": "Analyst Relations Lead, Enterprise Marketing",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497045008"
+    },
+    {
+     "id": "5497077008",
+     "title": "Treasury, FX Risk Management",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497077008"
+    },
+    {
+     "id": "5497209008",
+     "title": "Manager, Customer Success",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497209008"
+    },
+    {
+     "id": "5497268008",
+     "title": "Content Marketing Manager, Enterprise",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497268008"
+    },
+    {
+     "id": "5497271008",
+     "title": "Customer Marketing Manager, Enterprise Tech",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497271008"
+    },
+    {
+     "id": "5497273008",
+     "title": "Strategy & Operations Lead, Marketplace and Tech Partnerships",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497273008"
+    },
+    {
+     "id": "5497274008",
+     "title": "Partnership Strategy & Operations, Reseller Partnerships",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497274008"
+    },
+    {
+     "id": "5497327008",
+     "title": "Product Manager, GTM Agents",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497327008"
+    },
+    {
+     "id": "5497409008",
+     "title": "Forward Deployed Engineer",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497409008"
+    },
+    {
+     "id": "5497417008",
+     "title": "Partner Sales Manager",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497417008"
+    },
+    {
+     "id": "5497703008",
+     "title": "Enterprise Account Executive, Pharma, Healthcare & Life Science",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497703008"
+    },
+    {
+     "id": "5497724008",
+     "title": "Enterprise Account Executive, DNB",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497724008"
+    },
+    {
+     "id": "5497737008",
+     "title": "Workforce Transformation Program Manager",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497737008"
+    },
+    {
+     "id": "5497776008",
+     "title": "Enterprise Account Executive, Financial Services, CEE",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497776008"
+    },
+    {
+     "id": "5497793008",
+     "title": "Senior Director, Technical Accounting - Financial Instruments",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497793008"
+    },
+    {
+     "id": "5497805008",
+     "title": "Partner Account Manager, Benelux/Nordics",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497805008"
+    },
+    {
+     "id": "5497865008",
+     "title": "EHS Lead, Hardware Research Labs",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497865008"
+    },
+    {
+     "id": "5498210008",
+     "title": "Product Policy Manager, Access Programs",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498210008"
+    },
+    {
+     "id": "5498228008",
+     "title": "Product Policy Manager, Product Risk",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498228008"
+    },
+    {
+     "id": "5498373008",
+     "title": "Global Entity Expansion Lead",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498373008"
+    },
+    {
+     "id": "5498412008",
+     "title": "Community Engagement Manager, Data Centers (Ohio)",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498412008"
+    },
+    {
+     "id": "5498426008",
+     "title": "Internal Mobility Partner",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498426008"
+    },
+    {
+     "id": "5498537008",
+     "title": "Lifecycle Marketing, Claude.ai Retention & Monetization",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498537008"
+    },
+    {
+     "id": "5498549008",
+     "title": "Strategic Account Executive, Telecommunications",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498549008"
+    },
+    {
+     "id": "5498552008",
+     "title": "Strategic Account Executive, Media & Entertainment",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498552008"
+    },
+    {
+     "id": "5498556008",
+     "title": "External Affairs, US Federal",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498556008"
+    },
+    {
+     "id": "5498570008",
+     "title": "Strategic Account Executive, Gaming",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498570008"
+    },
+    {
+     "id": "5498583008",
+     "title": "Safeguards Enforcement Analyst, CBRNE Evaluations",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498583008"
+    },
+    {
+     "id": "5498585008",
+     "title": "Safeguards Enforcement Analyst, Integrity & Authenticity Evaluations",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498585008"
+    },
+    {
+     "id": "5498587008",
+     "title": "Safeguards Enforcement Analyst, Child Safety Evaluations",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498587008"
+    },
+    {
+     "id": "5498624008",
+     "title": "AI Outcomes Manager, Life Sciences",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498624008"
+    },
+    {
+     "id": "5498882008",
+     "title": "IP Counsel, Copyright",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498882008"
+    },
+    {
+     "id": "5499034008",
+     "title": "Strategic Pursuits Lead - APAC",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499034008"
+    },
+    {
+     "id": "5499333008",
+     "title": "Staff+ Site Reliability Engineer, Fleet & Capacity",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499333008"
+    },
+    {
+     "id": "5499334008",
+     "title": "Staff+ Software Engineer, Internal Tooling Platform",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499334008"
+    },
+    {
+     "id": "5499340008",
+     "title": "Staff+ Software Engineer, Fleet Observability & Telemetry",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499340008"
+    },
+    {
+     "id": "5499346008",
+     "title": "Staff+ Software Engineer, Cloud Billing & Cost Attribution",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499346008"
+    },
+    {
+     "id": "5499471008",
+     "title": "Policy Communications Manager, DC",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499471008"
+    },
+    {
+     "id": "5499848008",
+     "title": "Commercial Counsel, Procurement",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499848008"
+    },
+    {
+     "id": "5499871008",
+     "title": "Product Policy Manager, Technical Policy",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499871008"
+    },
+    {
+     "id": "5499955008",
+     "title": "Strategic Account Executive, Semiconductors & High Tech",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499955008"
+    },
+    {
+     "id": "5499956008",
+     "title": "Strategic Account Executive, Manufacturing",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499956008"
+    },
+    {
+     "id": "5499957008",
+     "title": "Strategic Account Executive, Energy & Resources",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499957008"
+    },
+    {
+     "id": "5499958008",
+     "title": "Strategic Account Executive, Industrials",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499958008"
+    },
+    {
+     "id": "5499991008",
+     "title": "Account Executive, Beneficial Deployments",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499991008"
+    },
+    {
+     "id": "5500928008",
+     "title": "Global Partner Community & Engagement Lead",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5500928008"
+    },
+    {
+     "id": "5500970008",
+     "title": "Frontend Chip Design Engineer",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5500970008"
+    },
+    {
+     "id": "5501536008",
+     "title": "Offensive Hardware Security Engineer, Platform Security",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501536008"
+    },
+    {
+     "id": "5501564008",
+     "title": "Red Team Engineer, Safeguards",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501564008"
+    },
+    {
+     "id": "5501692008",
+     "title": "Strategy & Operations, Public Benefit",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501692008"
+    },
+    {
+     "id": "5501749008",
+     "title": "Security Software Engineer, Claude Code",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501749008"
+    },
+    {
+     "id": "5501804008",
+     "title": "Manager, Strategic Account Executive, Industrials",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501804008"
+    },
+    {
+     "id": "5501827008",
+     "title": "Manager, Strategic Account Executive, Semiconductors & High Tech",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501827008"
+    },
+    {
+     "id": "5501828008",
+     "title": "Manager, Strategic Account Executive, Manufacturing",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501828008"
+    },
+    {
+     "id": "5501829008",
+     "title": "Manager, Strategic Account Executive, Energy & Resources",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501829008"
+    },
+    {
+     "id": "5501861008",
+     "title": "Director, Tax Policy and Special Projects",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501861008"
+    },
+    {
+     "id": "5502013008",
+     "title": "Applied AI Architect, Industries",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502013008"
+    },
+    {
+     "id": "5502425008",
+     "title": "Product Marketing Manager, Integrations and Partners for Claude Apps",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502425008"
+    },
+    {
+     "id": "5503211008",
+     "title": "Safeguards Enforcement Lead, Integrity & Authenticity",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503211008"
+    },
+    {
+     "id": "5503213008",
+     "title": "Safeguards Enforcement Analyst, Elections",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503213008"
+    },
+    {
+     "id": "5503243008",
+     "title": "Administrative Business Partner, Reinforcement Learning",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503243008"
     }
    ],
-   "jobsHash": "ce03ae413d1f3c5eded8c5018c1911687a429cf059bb92184015855da8421263",
+   "jobsHash": "749ce3c5a4734c2018f2e92d39ad9ba0d469ad6c9d13d81d2cb0500b34fb796c",
    "pages": {
     "/": "0c305d5eaec9b3271c4fce813225332db9dcd24efb1ab74e40bae0bd7a5209be",
-    "/news": "0e8fa081582d63ae36ae805c69124c1af2ce77da9c9d198e5aa837be56ffce3a"
+    "/news": "098b72659f0b55be28f3a3a341827f1471ead0b4701857bbd19f34c5d498f829"
    },
-   "siteHash": "612447ca380e4dc6b9e1d7786e2cea7c070f7b36fd6aa12f7ac85015ede32722"
+   "siteHash": "70449e0afbadb33b6a418d6cf27e3bf56546ea6a614a66b3f32d57bb50423433"
   },
   "antithesis": {
-   "checkedAt": "2026-11-30T01:44:15+00:00",
+   "checkedAt": "2026-12-07T01:44:03+00:00",
    "jobs": [
     {
      "id": "08807dc1-1d8a-46f0-8238-329688082556",
      "title": "Senior Software Engineer, Full Stack",
      "url": "https://jobs.ashbyhq.com/antithesis/08807dc1-1d8a-46f0-8238-329688082556"
+    },
+    {
+     "id": "0fbda610-4975-4b5a-8af6-fc344ac356c0",
+     "title": "Senior Systems Engineer, Database",
+     "url": "https://jobs.ashbyhq.com/antithesis/0fbda610-4975-4b5a-8af6-fc344ac356c0"
     },
     {
      "id": "12cee240-67dc-489d-87b4-28df314e518f",
@@ -3744,11 +3909,6 @@
      "id": "13e8c0b4-5c7d-4360-af13-9bee0c2e3817",
      "title": "Engineering Manager",
      "url": "https://jobs.ashbyhq.com/antithesis/13e8c0b4-5c7d-4360-af13-9bee0c2e3817"
-    },
-    {
-     "id": "195efa60-30ee-4fff-bd4c-ba423c405e55",
-     "title": "Senior Field Marketing Manager",
-     "url": "https://jobs.ashbyhq.com/antithesis/195efa60-30ee-4fff-bd4c-ba423c405e55"
     },
     {
      "id": "376e87a6-a4fe-4e2d-b636-b9fcfd6dad2f",
@@ -3776,16 +3936,6 @@
      "url": "https://jobs.ashbyhq.com/antithesis/482f7e75-87b8-4b34-bcef-42decb52952d"
     },
     {
-     "id": "4a547eb9-4fed-4c8d-baf1-8ad084797d96",
-     "title": "Software Engineers | All Levels",
-     "url": "https://jobs.ashbyhq.com/antithesis/4a547eb9-4fed-4c8d-baf1-8ad084797d96"
-    },
-    {
-     "id": "59bf67f1-78d7-44aa-b328-e3979fb3398b",
-     "title": "Manager, Forward Deployed Engineering",
-     "url": "https://jobs.ashbyhq.com/antithesis/59bf67f1-78d7-44aa-b328-e3979fb3398b"
-    },
-    {
      "id": "664db60f-4282-4bcb-a534-83f89d1a5515",
      "title": "Staff Infrastructure Engineer",
      "url": "https://jobs.ashbyhq.com/antithesis/664db60f-4282-4bcb-a534-83f89d1a5515"
@@ -3806,14 +3956,19 @@
      "url": "https://jobs.ashbyhq.com/antithesis/8b3e7045-a252-41bb-b4a6-b936cc5b886f"
     },
     {
+     "id": "90262ad5-9137-48e1-8c53-adeec2c74a7f",
+     "title": "Senior Software Engineer, Full Stack",
+     "url": "https://jobs.ashbyhq.com/antithesis/90262ad5-9137-48e1-8c53-adeec2c74a7f"
+    },
+    {
+     "id": "a7160e8f-b090-4ac7-a01f-ed61527a1f0e",
+     "title": "Senior Backend Engineer",
+     "url": "https://jobs.ashbyhq.com/antithesis/a7160e8f-b090-4ac7-a01f-ed61527a1f0e"
+    },
+    {
      "id": "a96f41e9-7e99-453b-acb4-24bdecada06b",
      "title": "Contracts Manager",
      "url": "https://jobs.ashbyhq.com/antithesis/a96f41e9-7e99-453b-acb4-24bdecada06b"
-    },
-    {
-     "id": "b9354389-4809-4fa3-9c7d-16dc0b2b2133",
-     "title": "Payroll & Accounts Payable Lead",
-     "url": "https://jobs.ashbyhq.com/antithesis/b9354389-4809-4fa3-9c7d-16dc0b2b2133"
     },
     {
      "id": "becf08a6-9f48-4ef3-9c8a-e37c466dccc6",
@@ -3822,7 +3977,7 @@
     },
     {
      "id": "cf0ae8f8-2610-476d-843d-d213a68560ff",
-     "title": "Business Development Representative",
+     "title": "Senior Business Development Representative",
      "url": "https://jobs.ashbyhq.com/antithesis/cf0ae8f8-2610-476d-843d-d213a68560ff"
     },
     {
@@ -3834,12 +3989,17 @@
      "id": "ec9dbcdf-17fd-4a0e-812a-33fc9eae1132",
      "title": "Senior Backend Engineer",
      "url": "https://jobs.ashbyhq.com/antithesis/ec9dbcdf-17fd-4a0e-812a-33fc9eae1132"
+    },
+    {
+     "id": "fcdff5ab-5a7b-4e09-b882-58021795f779",
+     "title": "Software Engineers | All Levels",
+     "url": "https://jobs.ashbyhq.com/antithesis/fcdff5ab-5a7b-4e09-b882-58021795f779"
     }
    ],
-   "jobsHash": "4f3dff091904519275fa9ca20cc8bff4ba9736b1cae365d8bacf2853acb9674f"
+   "jobsHash": "7f8054fd945beeb94e69cd52bd298adcead017e96b3e48bc345a7626edaa06fa"
   },
   "anysphere-cursor": {
-   "checkedAt": "2026-11-30T01:44:15+00:00",
+   "checkedAt": "2026-12-07T01:44:03+00:00",
    "jobs": [
     {
      "id": "01396f08-3acd-4e0c-9782-a6944fd2a957",
@@ -4279,14 +4439,14 @@
    ],
    "jobsHash": "23032e4c591fc34b32b33c6e7b764274dab540b88674fd906b94cea2736bc8fc",
    "pages": {
-    "/": "5a74ae579848372184bc37d791639e8d97cf8601537f504b83b9fc2ef880b841",
-    "/blog": "d4ee0c553b7169b5b16f3d9589635a346701b166e5b1fbd2391876036e855bdb",
+    "/": "96642c1a981b636ce90985eb0253328e9987af1b90afe14ed90a02dd0231f95b",
+    "/blog": "3767fc8cf36989a7e50a7b919592efbfb7744ab159d4d240bb69964b7362ba8c",
     "/news": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
    },
-   "siteHash": "e0cbc8305656f8a699d498437aa86bbfeef9c37eceefb409533f5a491c0ae7b6"
+   "siteHash": "18b932ae9024960f597d4e9ae93eec47574921ba547166a7c522d38e8460093e"
   },
   "cognition": {
-   "checkedAt": "2026-11-30T01:44:15+00:00",
+   "checkedAt": "2026-12-07T01:44:03+00:00",
    "jobs": [
     {
      "id": "001a11ed-d7bb-4c78-a260-1d28c12bf61a",
@@ -4305,13 +4465,18 @@
     },
     {
      "id": "02a11025-60b3-4c06-8bb5-c6c34ddaa878",
-     "title": "Founding Recruiting Operations Coordinator - APJ",
+     "title": "Talent Operations Coordinator - APJ",
      "url": "https://jobs.ashbyhq.com/cognition/02a11025-60b3-4c06-8bb5-c6c34ddaa878"
     },
     {
      "id": "03dc2f86-8811-4d33-a937-fe16dd26afcc",
      "title": "Paid Social & Influencer Lead",
      "url": "https://jobs.ashbyhq.com/cognition/03dc2f86-8811-4d33-a937-fe16dd26afcc"
+    },
+    {
+     "id": "09006ded-b59f-4967-aec4-62b54f0ee787",
+     "title": "Integrated Campaign Manager, Product Launches",
+     "url": "https://jobs.ashbyhq.com/cognition/09006ded-b59f-4967-aec4-62b54f0ee787"
     },
     {
      "id": "09fa3cff-f57d-41dd-a56b-cb323c927ce6",
@@ -4332,6 +4497,16 @@
      "id": "0b94c2c2-1fc6-4a5a-9570-c492d5c50546",
      "title": "Lifecycle Marketing Lead",
      "url": "https://jobs.ashbyhq.com/cognition/0b94c2c2-1fc6-4a5a-9570-c492d5c50546"
+    },
+    {
+     "id": "0d066b04-88d9-4564-92ed-4d93401cd983",
+     "title": "Federal Public Policy (Congressional)",
+     "url": "https://jobs.ashbyhq.com/cognition/0d066b04-88d9-4564-92ed-4d93401cd983"
+    },
+    {
+     "id": "0d4833fe-43b9-41db-9e4b-1e4b14c65d29",
+     "title": "Talent Engineer",
+     "url": "https://jobs.ashbyhq.com/cognition/0d4833fe-43b9-41db-9e4b-1e4b14c65d29"
     },
     {
      "id": "118ac51d-3d39-4587-9054-ab4cd5844765",
@@ -4379,6 +4554,11 @@
      "url": "https://jobs.ashbyhq.com/cognition/1f3ff659-8106-4041-ab28-56713c1860d0"
     },
     {
+     "id": "222461b4-5cbd-45b8-b60c-8dd401d1af4b",
+     "title": "Contracts Manger, Federal",
+     "url": "https://jobs.ashbyhq.com/cognition/222461b4-5cbd-45b8-b60c-8dd401d1af4b"
+    },
+    {
      "id": "22a47602-27c2-476e-8e3d-caca249b0a7d",
      "title": "Talent Operations Coordinator",
      "url": "https://jobs.ashbyhq.com/cognition/22a47602-27c2-476e-8e3d-caca249b0a7d"
@@ -4400,7 +4580,7 @@
     },
     {
      "id": "262e48e9-68b6-49bf-ab4e-76ea6cd7b41a",
-     "title": "Recruiting Sourcer - UK",
+     "title": "Talent Sourcer - UK",
      "url": "https://jobs.ashbyhq.com/cognition/262e48e9-68b6-49bf-ab4e-76ea6cd7b41a"
     },
     {
@@ -4412,6 +4592,11 @@
      "id": "30555873-954d-455a-a5a7-e8e4c0d85713",
      "title": "Front Desk Coordinator",
      "url": "https://jobs.ashbyhq.com/cognition/30555873-954d-455a-a5a7-e8e4c0d85713"
+    },
+    {
+     "id": "33cf55f4-4b70-4766-8b3c-ea15ac43fdd5",
+     "title": "Federal Public Policy (Administration)",
+     "url": "https://jobs.ashbyhq.com/cognition/33cf55f4-4b70-4766-8b3c-ea15ac43fdd5"
     },
     {
      "id": "3b70e01f-d6f2-473a-a027-6e777f8dae88",
@@ -4439,9 +4624,9 @@
      "url": "https://jobs.ashbyhq.com/cognition/3f98c483-326a-4a7e-aedb-71500b6171c5"
     },
     {
-     "id": "416528a8-2067-4bec-ac70-73d4ffa52290",
-     "title": "Applied AI Transformation Manager - MENA",
-     "url": "https://jobs.ashbyhq.com/cognition/416528a8-2067-4bec-ac70-73d4ffa52290"
+     "id": "41f56842-14c1-4635-b2d6-85d602303ee5",
+     "title": "Technical Recruiter, Security",
+     "url": "https://jobs.ashbyhq.com/cognition/41f56842-14c1-4635-b2d6-85d602303ee5"
     },
     {
      "id": "42be09bc-f25a-4b4b-8b78-d247d773d126",
@@ -4465,13 +4650,8 @@
     },
     {
      "id": "44f70079-6740-42e5-b683-be748fd2f23a",
-     "title": "Founding GTM Recruiter - Japan",
+     "title": "Recruiter, GTM/Sales - Japan",
      "url": "https://jobs.ashbyhq.com/cognition/44f70079-6740-42e5-b683-be748fd2f23a"
-    },
-    {
-     "id": "44fa3b2d-61f5-4d73-919d-a62ce0875a29",
-     "title": "Workplace & Facilities Lead (West Coast)",
-     "url": "https://jobs.ashbyhq.com/cognition/44fa3b2d-61f5-4d73-919d-a62ce0875a29"
     },
     {
      "id": "45c7d9d7-73f7-4ed4-befa-d818df9d7ff7",
@@ -4529,6 +4709,11 @@
      "url": "https://jobs.ashbyhq.com/cognition/55924ca2-ad7e-4f31-a634-8166aee3dfed"
     },
     {
+     "id": "573974fd-64ec-479a-8d15-6bfbafaf0cbd",
+     "title": "Developer Field Marketer",
+     "url": "https://jobs.ashbyhq.com/cognition/573974fd-64ec-479a-8d15-6bfbafaf0cbd"
+    },
+    {
      "id": "57972dd9-b587-4808-8449-49a82f6043b5",
      "title": "IT Engineer",
      "url": "https://jobs.ashbyhq.com/cognition/57972dd9-b587-4808-8449-49a82f6043b5"
@@ -4544,11 +4729,6 @@
      "url": "https://jobs.ashbyhq.com/cognition/5be1f6c8-a40e-4eb0-9fa5-9001cd32ebf6"
     },
     {
-     "id": "5e69951b-adac-4e61-9884-eaaea68c059b",
-     "title": "Head of EMEA Marketing",
-     "url": "https://jobs.ashbyhq.com/cognition/5e69951b-adac-4e61-9884-eaaea68c059b"
-    },
-    {
      "id": "5e8e9d04-9224-4de3-b63b-5bc43bfa0026",
      "title": "Account Director - LATAM",
      "url": "https://jobs.ashbyhq.com/cognition/5e8e9d04-9224-4de3-b63b-5bc43bfa0026"
@@ -4559,11 +4739,6 @@
      "url": "https://jobs.ashbyhq.com/cognition/5fcd7140-e519-4465-b2a4-9902886f3cc8"
     },
     {
-     "id": "5ff6c7aa-c313-4b3b-998b-077c4e298bee",
-     "title": "Workplace & Engagement Coordinator",
-     "url": "https://jobs.ashbyhq.com/cognition/5ff6c7aa-c313-4b3b-998b-077c4e298bee"
-    },
-    {
      "id": "60ac2393-2727-4c88-953b-013e7bb418f8",
      "title": "Product Marketer",
      "url": "https://jobs.ashbyhq.com/cognition/60ac2393-2727-4c88-953b-013e7bb418f8"
@@ -4572,6 +4747,11 @@
      "id": "6146f09d-285d-4538-be40-e1f3ffcdecd2",
      "title": "Program Manager - Field CTOs - EMEA",
      "url": "https://jobs.ashbyhq.com/cognition/6146f09d-285d-4538-be40-e1f3ffcdecd2"
+    },
+    {
+     "id": "6977bc4e-c193-41f4-85c4-a209b6e04163",
+     "title": "Central Policy Leader",
+     "url": "https://jobs.ashbyhq.com/cognition/6977bc4e-c193-41f4-85c4-a209b6e04163"
     },
     {
      "id": "69dde874-92ad-435b-ace5-91232fe8bcd6",
@@ -4604,19 +4784,24 @@
      "url": "https://jobs.ashbyhq.com/cognition/72bdce85-f61f-4616-b061-c3dc4248dd9b"
     },
     {
+     "id": "756e9a3a-7e13-4519-a7e0-ccc0f1dbe4cf",
+     "title": "Recruiter, GTM/Sales",
+     "url": "https://jobs.ashbyhq.com/cognition/756e9a3a-7e13-4519-a7e0-ccc0f1dbe4cf"
+    },
+    {
      "id": "77e0ec33-5709-447d-ad64-8f210dd47b97",
      "title": "Country Leader - South Korea",
      "url": "https://jobs.ashbyhq.com/cognition/77e0ec33-5709-447d-ad64-8f210dd47b97"
     },
     {
-     "id": "781253e9-294d-4820-b465-dcb00d92476c",
-     "title": "Workplace & Engagement Coordinator",
-     "url": "https://jobs.ashbyhq.com/cognition/781253e9-294d-4820-b465-dcb00d92476c"
-    },
-    {
      "id": "7a9d995f-bc55-4347-9db3-1d366308a95e",
      "title": "SEO & AEO",
      "url": "https://jobs.ashbyhq.com/cognition/7a9d995f-bc55-4347-9db3-1d366308a95e"
+    },
+    {
+     "id": "7d59bd3b-9cbe-4e2b-b8dc-14dbee7c884c",
+     "title": "State Public Policy",
+     "url": "https://jobs.ashbyhq.com/cognition/7d59bd3b-9cbe-4e2b-b8dc-14dbee7c884c"
     },
     {
      "id": "7d82ddc1-8ec5-4b3a-8bbb-fc9b10c3cdf2",
@@ -4625,7 +4810,7 @@
     },
     {
      "id": "7d9b944c-50c4-4198-9585-9a3d4201d423",
-     "title": "GTM Recruiter - APAC",
+     "title": "Recruiter, GTM/Sales - APAC",
      "url": "https://jobs.ashbyhq.com/cognition/7d9b944c-50c4-4198-9585-9a3d4201d423"
     },
     {
@@ -4685,7 +4870,7 @@
     },
     {
      "id": "978ed15a-d202-4ffa-ab2d-be345cc9ff06",
-     "title": "Recruiting Coordinator - UK",
+     "title": "Talent Operations Coordinator - UK",
      "url": "https://jobs.ashbyhq.com/cognition/978ed15a-d202-4ffa-ab2d-be345cc9ff06"
     },
     {
@@ -4732,6 +4917,11 @@
      "id": "a4797878-8027-4334-8cc3-dd553cf722c6",
      "title": "Strategy & Operations Manager, GTM",
      "url": "https://jobs.ashbyhq.com/cognition/a4797878-8027-4334-8cc3-dd553cf722c6"
+    },
+    {
+     "id": "a52c613e-2994-44ed-b3db-21091a2468f4",
+     "title": "Technical Recruiter, Core Engineering",
+     "url": "https://jobs.ashbyhq.com/cognition/a52c613e-2994-44ed-b3db-21091a2468f4"
     },
     {
      "id": "a751b58c-1d1b-48c6-96b4-c668100a9787",
@@ -4782,6 +4972,11 @@
      "id": "bcb56d79-24fd-46f9-8719-d389a3641f40",
      "title": "Regional Vice President of Sales - ANZ",
      "url": "https://jobs.ashbyhq.com/cognition/bcb56d79-24fd-46f9-8719-d389a3641f40"
+    },
+    {
+     "id": "bd007689-5b11-4401-8284-d445974fb234",
+     "title": "Product Designer",
+     "url": "https://jobs.ashbyhq.com/cognition/bd007689-5b11-4401-8284-d445974fb234"
     },
     {
      "id": "c42ae7ec-4636-48a0-b682-34ac1c0fb3c6",
@@ -4889,28 +5084,596 @@
      "url": "https://jobs.ashbyhq.com/cognition/f2e1096f-72c4-42c8-867e-51c2ebc296f9"
     }
    ],
-   "jobsHash": "63ff43c1186135309195684a12ba1943a57a282e27d113795d5df3b391ea7c44"
+   "jobsHash": "c5edad543b145ba2aa26c709011b4176c0cc3b6b5c6a74417fea33bce37f1909"
   },
   "cohere": {
-   "checkedAt": "2026-11-30T01:44:15+00:00",
+   "checkedAt": "2026-12-07T01:44:03+00:00",
+   "jobs": [
+    {
+     "id": "0067eb76-92af-497e-a5f8-7521716552f9",
+     "title": "Talent Partner, Modeling",
+     "url": "https://jobs.ashbyhq.com/cohere/0067eb76-92af-497e-a5f8-7521716552f9"
+    },
+    {
+     "id": "01a34bc3-6421-4af2-bf5b-f42e98155dda",
+     "title": "Technical Program Manager, AI Delivery for Public Sector & Defence, Canada",
+     "url": "https://jobs.ashbyhq.com/cohere/01a34bc3-6421-4af2-bf5b-f42e98155dda"
+    },
+    {
+     "id": "031c2335-db85-4265-8a88-a54b911be36a",
+     "title": "Forward Deployed Engineer, Agentic Platform (Korea)",
+     "url": "https://jobs.ashbyhq.com/cohere/031c2335-db85-4265-8a88-a54b911be36a"
+    },
+    {
+     "id": "03cd844a-ab8d-42f0-b1f6-4b933ee7859e",
+     "title": "Accounts Payable Manager",
+     "url": "https://jobs.ashbyhq.com/cohere/03cd844a-ab8d-42f0-b1f6-4b933ee7859e"
+    },
+    {
+     "id": "068e9b49-e22b-493c-824f-0cc52840c80c",
+     "title": "VP of Services, Customer Success & Support",
+     "url": "https://jobs.ashbyhq.com/cohere/068e9b49-e22b-493c-824f-0cc52840c80c"
+    },
+    {
+     "id": "0cf19dbd-bfa9-425f-a357-e2bd874bb489",
+     "title": "Data Annotation Specialist, Safety",
+     "url": "https://jobs.ashbyhq.com/cohere/0cf19dbd-bfa9-425f-a357-e2bd874bb489"
+    },
+    {
+     "id": "10306789-4fd5-4f1d-90aa-8132c2df2848",
+     "title": "Technical Program Manager, AI Delivery for Public Sector & Defence, UK",
+     "url": "https://jobs.ashbyhq.com/cohere/10306789-4fd5-4f1d-90aa-8132c2df2848"
+    },
+    {
+     "id": "14aef6d9-763e-4f56-a498-206fb31dd0c6",
+     "title": "Senior/Staff Software Engineer (Back-End), Inference",
+     "url": "https://jobs.ashbyhq.com/cohere/14aef6d9-763e-4f56-a498-206fb31dd0c6"
+    },
+    {
+     "id": "1a31d80f-0d8b-475a-a60a-b13393ba8687",
+     "title": "Partner Development Manager - Japan",
+     "url": "https://jobs.ashbyhq.com/cohere/1a31d80f-0d8b-475a-a60a-b13393ba8687"
+    },
+    {
+     "id": "1a765f7b-ba66-43b1-8b17-86467a897ac4",
+     "title": "Senior Security Operations Engineer",
+     "url": "https://jobs.ashbyhq.com/cohere/1a765f7b-ba66-43b1-8b17-86467a897ac4"
+    },
+    {
+     "id": "1c011283-34f3-4461-bb65-455d65a3ec84",
+     "title": "Product & Technology Communications Manager",
+     "url": "https://jobs.ashbyhq.com/cohere/1c011283-34f3-4461-bb65-455d65a3ec84"
+    },
+    {
+     "id": "1d1b300d-254b-48c4-958f-99c6b907f295",
+     "title": "Product Manager, Agent Harness & Modelling",
+     "url": "https://jobs.ashbyhq.com/cohere/1d1b300d-254b-48c4-958f-99c6b907f295"
+    },
+    {
+     "id": "1f084b11-4176-487b-ad1a-6c9e5c258f3f",
+     "title": "Government Affairs Lead \u2013 Germany (Berlin\u2011Based)",
+     "url": "https://jobs.ashbyhq.com/cohere/1f084b11-4176-487b-ad1a-6c9e5c258f3f"
+    },
+    {
+     "id": "1f7cc5e6-5f31-40d8-ad49-fe22c98a3ea4",
+     "title": "Senior Member of Technical Staff, Safety and Security for Agents",
+     "url": "https://jobs.ashbyhq.com/cohere/1f7cc5e6-5f31-40d8-ad49-fe22c98a3ea4"
+    },
+    {
+     "id": "247a481a-21cc-4829-94c7-8447b692c89e",
+     "title": "Head of Marketing Operations",
+     "url": "https://jobs.ashbyhq.com/cohere/247a481a-21cc-4829-94c7-8447b692c89e"
+    },
+    {
+     "id": "291e5dee-dcda-49e6-a1b6-dae0d48f80af",
+     "title": "Forward Deployed Engineer, Infrastructure Specialist (Middle East)",
+     "url": "https://jobs.ashbyhq.com/cohere/291e5dee-dcda-49e6-a1b6-dae0d48f80af"
+    },
+    {
+     "id": "2a989030-6d14-4924-88c1-d878911e26fa",
+     "title": "Member of Technical Staff, Model Efficiency",
+     "url": "https://jobs.ashbyhq.com/cohere/2a989030-6d14-4924-88c1-d878911e26fa"
+    },
+    {
+     "id": "2a9a9b65-4f1b-4387-aa7f-d58c78e738c4",
+     "title": "Software Engineer, ML Ops",
+     "url": "https://jobs.ashbyhq.com/cohere/2a9a9b65-4f1b-4387-aa7f-d58c78e738c4"
+    },
+    {
+     "id": "2d256112-b336-4539-8133-a0bf7f6698f0",
+     "title": "Forward Deployed Engineer, Agentic Platform (Europe)",
+     "url": "https://jobs.ashbyhq.com/cohere/2d256112-b336-4539-8133-a0bf7f6698f0"
+    },
+    {
+     "id": "2d4d224f-94d4-40ce-88d5-5d340bc0da4e",
+     "title": "Senior Research Engineer - Safety Tooling and Data",
+     "url": "https://jobs.ashbyhq.com/cohere/2d4d224f-94d4-40ce-88d5-5d340bc0da4e"
+    },
+    {
+     "id": "2dc8b505-128a-4bc8-b8c1-7084e7d26530",
+     "title": "Government Affairs Lead - Middle East (UAE or Saudi Arabia based)",
+     "url": "https://jobs.ashbyhq.com/cohere/2dc8b505-128a-4bc8-b8c1-7084e7d26530"
+    },
+    {
+     "id": "3136a5a5-06fd-4c82-8b72-a43467e6b128",
+     "title": "Member of Technical Staff, Modeling",
+     "url": "https://jobs.ashbyhq.com/cohere/3136a5a5-06fd-4c82-8b72-a43467e6b128"
+    },
+    {
+     "id": "33dfe3cc-1fd2-4ba3-8c7c-e7e19cd477d7",
+     "title": "Global Benefits Manager",
+     "url": "https://jobs.ashbyhq.com/cohere/33dfe3cc-1fd2-4ba3-8c7c-e7e19cd477d7"
+    },
+    {
+     "id": "36d1f52f-8270-4652-adf5-5303a0ff341b",
+     "title": "Machine Learning Intern/Co-op (Winter 2027)",
+     "url": "https://jobs.ashbyhq.com/cohere/36d1f52f-8270-4652-adf5-5303a0ff341b"
+    },
+    {
+     "id": "3898333d-fcbe-4d3f-afad-8be721b08319",
+     "title": "Senior Manager, GTM Strategic Finance",
+     "url": "https://jobs.ashbyhq.com/cohere/3898333d-fcbe-4d3f-afad-8be721b08319"
+    },
+    {
+     "id": "39cab400-c976-41d9-9002-880ac6985b64",
+     "title": "Staff Software Engineer, Agentic Analytics",
+     "url": "https://jobs.ashbyhq.com/cohere/39cab400-c976-41d9-9002-880ac6985b64"
+    },
+    {
+     "id": "40060bf5-5fb1-4969-ba7b-da27ce4a9e38",
+     "title": "Strategic Account Executive - Manufacturing",
+     "url": "https://jobs.ashbyhq.com/cohere/40060bf5-5fb1-4969-ba7b-da27ce4a9e38"
+    },
+    {
+     "id": "41cb2a12-e33a-4368-a9f8-0ae0d19c023e",
+     "title": "Technical Program Manager, AI Delivery",
+     "url": "https://jobs.ashbyhq.com/cohere/41cb2a12-e33a-4368-a9f8-0ae0d19c023e"
+    },
+    {
+     "id": "41f23dad-9da2-451a-bd1e-a1800437cb64",
+     "title": "Staff Software Engineer, Inference Infrastructure",
+     "url": "https://jobs.ashbyhq.com/cohere/41f23dad-9da2-451a-bd1e-a1800437cb64"
+    },
+    {
+     "id": "4232d337-fbc7-4e8c-81d5-2903ab0eb6e8",
+     "title": "Web Developer",
+     "url": "https://jobs.ashbyhq.com/cohere/4232d337-fbc7-4e8c-81d5-2903ab0eb6e8"
+    },
+    {
+     "id": "443368a3-6276-4b90-9671-27fed40fd6d2",
+     "title": "Member of Technical Staff, Multimodal AI",
+     "url": "https://jobs.ashbyhq.com/cohere/443368a3-6276-4b90-9671-27fed40fd6d2"
+    },
+    {
+     "id": "481389bc-49c1-4cea-bc68-9e67c7ca4dd9",
+     "title": "PR & Communications Manager - Germany",
+     "url": "https://jobs.ashbyhq.com/cohere/481389bc-49c1-4cea-bc68-9e67c7ca4dd9"
+    },
+    {
+     "id": "49a6485c-c449-4e07-8001-cafc97a39a13",
+     "title": "VP of Sales - Public Sector",
+     "url": "https://jobs.ashbyhq.com/cohere/49a6485c-c449-4e07-8001-cafc97a39a13"
+    },
+    {
+     "id": "4e3694ee-d051-497f-bb3b-8cff3d7f578f",
+     "title": "Legal Counsel, Corporate Governance & Regulatory",
+     "url": "https://jobs.ashbyhq.com/cohere/4e3694ee-d051-497f-bb3b-8cff3d7f578f"
+    },
+    {
+     "id": "4ef5101e-b083-49cd-808a-54c754d159e5",
+     "title": "Senior Staff Data Engineer",
+     "url": "https://jobs.ashbyhq.com/cohere/4ef5101e-b083-49cd-808a-54c754d159e5"
+    },
+    {
+     "id": "529b2dd6-4be3-49db-97cd-781f4897540b",
+     "title": "Staff/Senior Staff Software Engineer, Agent Infrastructure",
+     "url": "https://jobs.ashbyhq.com/cohere/529b2dd6-4be3-49db-97cd-781f4897540b"
+    },
+    {
+     "id": "554a9380-ab50-4338-88a9-c6b8ab19d92e",
+     "title": "Member of Technical Staff, Post-Training",
+     "url": "https://jobs.ashbyhq.com/cohere/554a9380-ab50-4338-88a9-c6b8ab19d92e"
+    },
+    {
+     "id": "556467eb-3dc8-46e2-b015-277872210997",
+     "title": "Forward Deployed Engineer, Sovereign AI",
+     "url": "https://jobs.ashbyhq.com/cohere/556467eb-3dc8-46e2-b015-277872210997"
+    },
+    {
+     "id": "582c4a60-14a2-49d5-b4d3-24c4ec50508d",
+     "title": "Staff Technical Program Manager, Machine Learning",
+     "url": "https://jobs.ashbyhq.com/cohere/582c4a60-14a2-49d5-b4d3-24c4ec50508d"
+    },
+    {
+     "id": "597e18f5-c33c-4350-8bcd-05a751cece3a",
+     "title": "Customer Success Manager - Public Sector & Defense, France",
+     "url": "https://jobs.ashbyhq.com/cohere/597e18f5-c33c-4350-8bcd-05a751cece3a"
+    },
+    {
+     "id": "5a61f4d2-5a52-4c98-a8a9-71fbfd67e485",
+     "title": "Lead Tech Compensation Business Partner",
+     "url": "https://jobs.ashbyhq.com/cohere/5a61f4d2-5a52-4c98-a8a9-71fbfd67e485"
+    },
+    {
+     "id": "5cfb3495-e33f-4cf2-a54d-fa9a5ca3cc3e",
+     "title": "IT Support Specialist",
+     "url": "https://jobs.ashbyhq.com/cohere/5cfb3495-e33f-4cf2-a54d-fa9a5ca3cc3e"
+    },
+    {
+     "id": "5e266221-fe38-47c8-a239-ba173774143a",
+     "title": "Customer Success Manager (Banking)",
+     "url": "https://jobs.ashbyhq.com/cohere/5e266221-fe38-47c8-a239-ba173774143a"
+    },
+    {
+     "id": "5e344658-f721-4f4a-b4df-b4052b6a0393",
+     "title": "Customer Success Manager, Public Sector & Defence (Top Secret Clearance)",
+     "url": "https://jobs.ashbyhq.com/cohere/5e344658-f721-4f4a-b4df-b4052b6a0393"
+    },
+    {
+     "id": "653e8ebb-bed4-4dae-b4bf-e936d6422a72",
+     "title": "Revenue Enablement Manager - APAC",
+     "url": "https://jobs.ashbyhq.com/cohere/653e8ebb-bed4-4dae-b4bf-e936d6422a72"
+    },
+    {
+     "id": "691982e3-9357-42e4-b4c3-a65cae906935",
+     "title": "Forward Deployed Engineer, Agentic Platform (UK Public Sector)",
+     "url": "https://jobs.ashbyhq.com/cohere/691982e3-9357-42e4-b4c3-a65cae906935"
+    },
+    {
+     "id": "6aa3cb2b-ee8b-4c92-b505-3a7509f80d7f",
+     "title": "Software Engineer, Data Infrastructure",
+     "url": "https://jobs.ashbyhq.com/cohere/6aa3cb2b-ee8b-4c92-b505-3a7509f80d7f"
+    },
+    {
+     "id": "6d0f0753-ff22-46fd-90e9-08998914a8e7",
+     "title": "Solutions Architect - Public Sector",
+     "url": "https://jobs.ashbyhq.com/cohere/6d0f0753-ff22-46fd-90e9-08998914a8e7"
+    },
+    {
+     "id": "6feace09-9785-4f66-92e7-a310dd513cb0",
+     "title": "AI Engineer - Cybersecurity",
+     "url": "https://jobs.ashbyhq.com/cohere/6feace09-9785-4f66-92e7-a310dd513cb0"
+    },
+    {
+     "id": "7069b63c-f0cf-4e53-9ad2-3dfa7dc79c80",
+     "title": "Head of Sales, Southern Europe (Italy, Spain, Portugal)",
+     "url": "https://jobs.ashbyhq.com/cohere/7069b63c-f0cf-4e53-9ad2-3dfa7dc79c80"
+    },
+    {
+     "id": "70a8dc77-ac84-4790-aff6-13b4dcd4554a",
+     "title": "Member of Technical Staff, Agent Code",
+     "url": "https://jobs.ashbyhq.com/cohere/70a8dc77-ac84-4790-aff6-13b4dcd4554a"
+    },
+    {
+     "id": "735f26a3-9456-49e2-8f84-23804534cfe4",
+     "title": "Software Engineer, GPU Infrastructure",
+     "url": "https://jobs.ashbyhq.com/cohere/735f26a3-9456-49e2-8f84-23804534cfe4"
+    },
+    {
+     "id": "73bd3e2b-6597-4124-b64b-1e5dbc32e785",
+     "title": "Research Internship (Winter 2027)",
+     "url": "https://jobs.ashbyhq.com/cohere/73bd3e2b-6597-4124-b64b-1e5dbc32e785"
+    },
+    {
+     "id": "75c0032c-7200-48bf-9d6d-355880dd93d9",
+     "title": "Forward Deployed Engineer, Agentic Platform",
+     "url": "https://jobs.ashbyhq.com/cohere/75c0032c-7200-48bf-9d6d-355880dd93d9"
+    },
+    {
+     "id": "77885bc2-a88a-421b-a2d6-ae209a8fa758",
+     "title": "Manager, Corporate Accounting",
+     "url": "https://jobs.ashbyhq.com/cohere/77885bc2-a88a-421b-a2d6-ae209a8fa758"
+    },
+    {
+     "id": "789f7d5f-d829-45b6-a1ed-b9cff0c92389",
+     "title": "Direct Strategic Sourcing Lead",
+     "url": "https://jobs.ashbyhq.com/cohere/789f7d5f-d829-45b6-a1ed-b9cff0c92389"
+    },
+    {
+     "id": "82bd297a-9fc4-48f7-ac05-ea39e51c74d2",
+     "title": "Account Executive Korea",
+     "url": "https://jobs.ashbyhq.com/cohere/82bd297a-9fc4-48f7-ac05-ea39e51c74d2"
+    },
+    {
+     "id": "830c613b-d4bf-4673-ab33-46ccc12cc415",
+     "title": "Senior Research Scientist, Model Evaluation",
+     "url": "https://jobs.ashbyhq.com/cohere/830c613b-d4bf-4673-ab33-46ccc12cc415"
+    },
+    {
+     "id": "859e2e47-02fb-4afe-bb8a-e83bf4d8c265",
+     "title": "Member of Technical Staff, Pre-Training Data",
+     "url": "https://jobs.ashbyhq.com/cohere/859e2e47-02fb-4afe-bb8a-e83bf4d8c265"
+    },
+    {
+     "id": "85e808ab-ee45-4944-bedc-832bf933d0b6",
+     "title": "Account Executive Japan",
+     "url": "https://jobs.ashbyhq.com/cohere/85e808ab-ee45-4944-bedc-832bf933d0b6"
+    },
+    {
+     "id": "8878b0d0-7d88-4ee9-bc17-b0dd237e39a0",
+     "title": "Member of Technical Staff, Agentic Environments",
+     "url": "https://jobs.ashbyhq.com/cohere/8878b0d0-7d88-4ee9-bc17-b0dd237e39a0"
+    },
+    {
+     "id": "8a73f59d-41b7-42ed-8cc8-99afa0a2ba5f",
+     "title": "Member of Technical Staff - Post-Training (Reinforcement Learning & Generalization)",
+     "url": "https://jobs.ashbyhq.com/cohere/8a73f59d-41b7-42ed-8cc8-99afa0a2ba5f"
+    },
+    {
+     "id": "8df498e9-aba8-487f-80ba-362b492bad09",
+     "title": "Forward Deployed Engineer, Inference",
+     "url": "https://jobs.ashbyhq.com/cohere/8df498e9-aba8-487f-80ba-362b492bad09"
+    },
+    {
+     "id": "8f60b8e2-55b9-4258-a4cc-813273161f97",
+     "title": "Software Engineer, ML Workload Platform",
+     "url": "https://jobs.ashbyhq.com/cohere/8f60b8e2-55b9-4258-a4cc-813273161f97"
+    },
+    {
+     "id": "93897f8b-af7f-4814-ad72-1e3fb6751e14",
+     "title": "Talent Partner, G&A",
+     "url": "https://jobs.ashbyhq.com/cohere/93897f8b-af7f-4814-ad72-1e3fb6751e14"
+    },
+    {
+     "id": "9845c80d-95ba-4769-94a7-62408d73d603",
+     "title": "Data Annotation Specialist, Data Science",
+     "url": "https://jobs.ashbyhq.com/cohere/9845c80d-95ba-4769-94a7-62408d73d603"
+    },
+    {
+     "id": "98f69f63-2f54-4813-86ea-13d67336326e",
+     "title": "Senior Account Executive - US Public Sector (Civilian and Federal)",
+     "url": "https://jobs.ashbyhq.com/cohere/98f69f63-2f54-4813-86ea-13d67336326e"
+    },
+    {
+     "id": "9b596ab8-0df4-41aa-85da-e07578c082b2",
+     "title": "Product Security Engineer, North Security",
+     "url": "https://jobs.ashbyhq.com/cohere/9b596ab8-0df4-41aa-85da-e07578c082b2"
+    },
+    {
+     "id": "9be116c1-c1df-49bd-8e90-31d41b62645f",
+     "title": "Public Sector Delivery Analyst",
+     "url": "https://jobs.ashbyhq.com/cohere/9be116c1-c1df-49bd-8e90-31d41b62645f"
+    },
+    {
+     "id": "9f8d2b51-7fe9-470d-8108-fe5fb48c8a89",
+     "title": "Business Development Representative",
+     "url": "https://jobs.ashbyhq.com/cohere/9f8d2b51-7fe9-470d-8108-fe5fb48c8a89"
+    },
+    {
+     "id": "a10a96b5-f772-466d-9297-f021f78ca9c0",
+     "title": "Software Engineer, Security",
+     "url": "https://jobs.ashbyhq.com/cohere/a10a96b5-f772-466d-9297-f021f78ca9c0"
+    },
+    {
+     "id": "a13207e7-dc82-473f-8ca4-e832452fe8c3",
+     "title": "Member of Technical Staff, Training Infra Engineer",
+     "url": "https://jobs.ashbyhq.com/cohere/a13207e7-dc82-473f-8ca4-e832452fe8c3"
+    },
+    {
+     "id": "a3a69960-3c85-4b11-b9b7-d4056d406c2e",
+     "title": "Business Operations Lead",
+     "url": "https://jobs.ashbyhq.com/cohere/a3a69960-3c85-4b11-b9b7-d4056d406c2e"
+    },
+    {
+     "id": "a42976d7-0ae5-4892-b3ba-bf5510c6cecd",
+     "title": "Solutions Architect - Nordics",
+     "url": "https://jobs.ashbyhq.com/cohere/a42976d7-0ae5-4892-b3ba-bf5510c6cecd"
+    },
+    {
+     "id": "a7321948-288c-4e9f-9fbe-2f9ccda07ffa",
+     "title": "Data Annotation Specialist, Generalist",
+     "url": "https://jobs.ashbyhq.com/cohere/a7321948-288c-4e9f-9fbe-2f9ccda07ffa"
+    },
+    {
+     "id": "ab45a550-14a2-4a74-abfb-83688d4508c1",
+     "title": "Technical Program Manager, AI Delivery (Dammam)",
+     "url": "https://jobs.ashbyhq.com/cohere/ab45a550-14a2-4a74-abfb-83688d4508c1"
+    },
+    {
+     "id": "abd68512-a6e1-4221-bc60-dec83623408a",
+     "title": "Customer Success Manager - UAE",
+     "url": "https://jobs.ashbyhq.com/cohere/abd68512-a6e1-4221-bc60-dec83623408a"
+    },
+    {
+     "id": "acec6038-117b-400b-92e3-0745fbb4cf53",
+     "title": "Data Annotation Specialist - German Writer/Translator",
+     "url": "https://jobs.ashbyhq.com/cohere/acec6038-117b-400b-92e3-0745fbb4cf53"
+    },
+    {
+     "id": "ada41b39-21a9-467c-a22c-9e907524af40",
+     "title": "Manager, Government Affairs & Public Policy - Japan",
+     "url": "https://jobs.ashbyhq.com/cohere/ada41b39-21a9-467c-a22c-9e907524af40"
+    },
+    {
+     "id": "b04cf265-c4f7-48bf-88ec-d4d71f3bdfaa",
+     "title": "Technical Program Manager, AI Delivery for Public Sector & Defense, Germany",
+     "url": "https://jobs.ashbyhq.com/cohere/b04cf265-c4f7-48bf-88ec-d4d71f3bdfaa"
+    },
+    {
+     "id": "b9306620-a110-46b5-b4c4-7363e1d03a8d",
+     "title": "Member of Technical Staff - Sovereign AI",
+     "url": "https://jobs.ashbyhq.com/cohere/b9306620-a110-46b5-b4c4-7363e1d03a8d"
+    },
+    {
+     "id": "baa0f719-86bf-4378-83c9-c8c8609357f0",
+     "title": "Senior Account Executive, SLED (East)",
+     "url": "https://jobs.ashbyhq.com/cohere/baa0f719-86bf-4378-83c9-c8c8609357f0"
+    },
+    {
+     "id": "bad49011-f77b-4aa7-860f-0a988a86b55f",
+     "title": "Manager of Technical Writing",
+     "url": "https://jobs.ashbyhq.com/cohere/bad49011-f77b-4aa7-860f-0a988a86b55f"
+    },
+    {
+     "id": "bb10d507-b8ca-4c48-a137-333b710b6908",
+     "title": "Finance Systems Senior Analyst",
+     "url": "https://jobs.ashbyhq.com/cohere/bb10d507-b8ca-4c48-a137-333b710b6908"
+    },
+    {
+     "id": "bdcdc6d1-2379-40fe-bfb6-d61768043b37",
+     "title": "Senior Account Executive",
+     "url": "https://jobs.ashbyhq.com/cohere/bdcdc6d1-2379-40fe-bfb6-d61768043b37"
+    },
+    {
+     "id": "be48aafc-9610-4ebd-8414-a0722a3cd59a",
+     "title": "Forward Deployed Engineer, Infrastructure Specialist (North America)",
+     "url": "https://jobs.ashbyhq.com/cohere/be48aafc-9610-4ebd-8414-a0722a3cd59a"
+    },
+    {
+     "id": "c0cab8c2-7215-449b-92c8-44b48c313514",
+     "title": "Strategic Account Executive - Energy (Oil and Gas) & Utilities",
+     "url": "https://jobs.ashbyhq.com/cohere/c0cab8c2-7215-449b-92c8-44b48c313514"
+    },
+    {
+     "id": "c21c76f0-4a2f-4666-a256-01f454d1d479",
+     "title": "Account Executive, META",
+     "url": "https://jobs.ashbyhq.com/cohere/c21c76f0-4a2f-4666-a256-01f454d1d479"
+    },
+    {
+     "id": "c4192057-43fa-45c9-a40e-6f29131bf11d",
+     "title": "Staff Software Engineer, Data Infrastructure",
+     "url": "https://jobs.ashbyhq.com/cohere/c4192057-43fa-45c9-a40e-6f29131bf11d"
+    },
+    {
+     "id": "cb981ecd-a161-482c-8d8e-5f19bb6e7fdd",
+     "title": "Member of Technical Staff, Security",
+     "url": "https://jobs.ashbyhq.com/cohere/cb981ecd-a161-482c-8d8e-5f19bb6e7fdd"
+    },
+    {
+     "id": "cf424011-c37e-4477-b19c-65dcfb416054",
+     "title": "Senior Analyst, Product & Technology",
+     "url": "https://jobs.ashbyhq.com/cohere/cf424011-c37e-4477-b19c-65dcfb416054"
+    },
+    {
+     "id": "d164d567-58d9-42fc-9e14-68d1dd2cb5a7",
+     "title": "Enterprise B2B Communications Manager",
+     "url": "https://jobs.ashbyhq.com/cohere/d164d567-58d9-42fc-9e14-68d1dd2cb5a7"
+    },
+    {
+     "id": "d24de9b2-35b6-456a-843e-a9e01d2facf2",
+     "title": "Technical Program Manager, Model Delivery",
+     "url": "https://jobs.ashbyhq.com/cohere/d24de9b2-35b6-456a-843e-a9e01d2facf2"
+    },
+    {
+     "id": "d28fbc03-cb09-49da-84b9-e12c16182695",
+     "title": "Partner Development Manager - AWS",
+     "url": "https://jobs.ashbyhq.com/cohere/d28fbc03-cb09-49da-84b9-e12c16182695"
+    },
+    {
+     "id": "d42f5fd4-1ffc-45b9-957c-f09862db6af6",
+     "title": "Member of Technical Staff, Training Performance Engineer",
+     "url": "https://jobs.ashbyhq.com/cohere/d42f5fd4-1ffc-45b9-957c-f09862db6af6"
+    },
+    {
+     "id": "d4c55e53-850e-4bf9-bd34-de86ab27ebc2",
+     "title": "Senior Account Executive - Technology",
+     "url": "https://jobs.ashbyhq.com/cohere/d4c55e53-850e-4bf9-bd34-de86ab27ebc2"
+    },
+    {
+     "id": "d5cc437c-2397-4c1a-9d12-3a2bf64d98ea",
+     "title": "Member of Technical Staff, Search",
+     "url": "https://jobs.ashbyhq.com/cohere/d5cc437c-2397-4c1a-9d12-3a2bf64d98ea"
+    },
+    {
+     "id": "dbe76343-a8ae-445c-b2f9-c5a304d54f6a",
+     "title": "Business Development Representative",
+     "url": "https://jobs.ashbyhq.com/cohere/dbe76343-a8ae-445c-b2f9-c5a304d54f6a"
+    },
+    {
+     "id": "dc523c5b-9477-46c4-a122-4f3b2b8f4b67",
+     "title": "Member of Technical Staff - RL Environments",
+     "url": "https://jobs.ashbyhq.com/cohere/dc523c5b-9477-46c4-a122-4f3b2b8f4b67"
+    },
+    {
+     "id": "dc881634-ca66-46e5-90ff-43ad83080de2",
+     "title": "Adoption Specialist - Infrastructure & Agentic",
+     "url": "https://jobs.ashbyhq.com/cohere/dc881634-ca66-46e5-90ff-43ad83080de2"
+    },
+    {
+     "id": "e0c52579-05a3-4a54-b960-258cf67eb81e",
+     "title": "Payroll Analyst",
+     "url": "https://jobs.ashbyhq.com/cohere/e0c52579-05a3-4a54-b960-258cf67eb81e"
+    },
+    {
+     "id": "e49063ea-b829-4718-be74-02f36fa3d983",
+     "title": "Senior Sales Operations Specialist",
+     "url": "https://jobs.ashbyhq.com/cohere/e49063ea-b829-4718-be74-02f36fa3d983"
+    },
+    {
+     "id": "e588a0ac-6a84-42fd-808f-6474fd8ff6f0",
+     "title": "Senior Account Executive, Germany PUBSEC (Berlin, Germany)",
+     "url": "https://jobs.ashbyhq.com/cohere/e588a0ac-6a84-42fd-808f-6474fd8ff6f0"
+    },
+    {
+     "id": "e824f0bd-72e6-4a9b-aecb-e604e3ca8ac2",
+     "title": "Business Development Representative",
+     "url": "https://jobs.ashbyhq.com/cohere/e824f0bd-72e6-4a9b-aecb-e604e3ca8ac2"
+    },
+    {
+     "id": "e9ef9420-88e5-403b-82e8-1c36fa010d4d",
+     "title": "Member of Technical Staff, Integration/RL Team (Research Engineer)",
+     "url": "https://jobs.ashbyhq.com/cohere/e9ef9420-88e5-403b-82e8-1c36fa010d4d"
+    },
+    {
+     "id": "eef82766-7e31-430f-a102-bc33a5022597",
+     "title": "Member of Technical Staff - Post-training (Data Infrastructure)",
+     "url": "https://jobs.ashbyhq.com/cohere/eef82766-7e31-430f-a102-bc33a5022597"
+    },
+    {
+     "id": "f161c820-ad71-4be5-adff-2c51126e96d1",
+     "title": "Talent Partner, GTM",
+     "url": "https://jobs.ashbyhq.com/cohere/f161c820-ad71-4be5-adff-2c51126e96d1"
+    },
+    {
+     "id": "f74933db-e97f-41c9-97ab-daa57880a12b",
+     "title": "Partner Development Manager - Berlin",
+     "url": "https://jobs.ashbyhq.com/cohere/f74933db-e97f-41c9-97ab-daa57880a12b"
+    },
+    {
+     "id": "fc5cb642-23df-430e-ae84-67215384be1c",
+     "title": "Technical Program Manager, AI Delivery for Public Sector & Defense, France",
+     "url": "https://jobs.ashbyhq.com/cohere/fc5cb642-23df-430e-ae84-67215384be1c"
+    },
+    {
+     "id": "fd92000d-241c-4cf6-86b1-2d9ab796bcbf",
+     "title": "Senior Account Executive",
+     "url": "https://jobs.ashbyhq.com/cohere/fd92000d-241c-4cf6-86b1-2d9ab796bcbf"
+    },
+    {
+     "id": "fdf2e205-0c85-4940-9450-aa024379746a",
+     "title": "Account Executive, SLED (West)",
+     "url": "https://jobs.ashbyhq.com/cohere/fdf2e205-0c85-4940-9450-aa024379746a"
+    },
+    {
+     "id": "fe2e2971-e2c0-43fd-9ab1-187571776a5d",
+     "title": "Product Manager, Inference Platform",
+     "url": "https://jobs.ashbyhq.com/cohere/fe2e2971-e2c0-43fd-9ab1-187571776a5d"
+    },
+    {
+     "id": "fee0951d-8f8a-41ad-a7d5-4b0083bbe777",
+     "title": "PR Director, APAC",
+     "url": "https://jobs.ashbyhq.com/cohere/fee0951d-8f8a-41ad-a7d5-4b0083bbe777"
+    }
+   ],
+   "jobsHash": "40881efcbaa5ed74e30698ec72c48841cda5bd97b7405a867a05951778393c1e",
    "pages": {
     "/": "12d388a68ca80ad587bf101ffdde95f9342026c70f3d4324b65932c454756f6e",
-    "/blog": "8131db84d0612a5e8f22970a4b9e24f968a624f443c2c880fdf7cfd591cc1563",
-    "/news": "1138f8b219de314fbc23b32fd14557f3075a2f1500e02993ef71c93b2f15d1bb"
+    "/blog": "1593795785a6b41da9d0bdc4dd5b657e8e0bd5d5020719c2833555e79765ace4",
+    "/news": "8c37ec417e5fccd15c5afe0eaaef41a200bd3b11add27d224708f6afdf6b5da4"
    },
-   "siteHash": "de31adea607644c39cea88a649d9d16afc4c4b647868e705f60d5cc6a3fa8c9f"
+   "siteHash": "3d21ad2cd4849ab9ba14eec0ca1c013799324e4b3f1f588f5caca6716d9ac17c"
   },
   "crusoe": {
-   "checkedAt": "2026-11-30T01:44:15+00:00",
+   "checkedAt": "2026-12-07T01:44:03+00:00",
    "pages": {
-    "/": "81d1165e35146ed9429c36d6ec136fb9b44980adea452a2a47eee7fa3332f9a4",
-    "/blog": "d5c3e39b5b845da9b8ff69391bfdb1ee6d28a3844c42ea9d952a65c47de4ad04",
-    "/newsroom": "47a9bc229ce138f28932372b83cefde194d872d5a245d80732ecaaf7b66f0ae6"
+    "/": "919f63874ec585754387fa13099d97f4bace7811c4c39db127cd4aa5f8794930",
+    "/blog": "71518f4624f2ed5afa3ad351de65c789a3b9beb2de933713c30e43576d5a84e7",
+    "/newsroom": "4cecbb12a655ec6dbc3f2d0715344e6044afd0177c97589e9b48be95dc236ff0"
    },
-   "siteHash": "62e07771d8f06a283f5a348d99c5bf78e2b0d63a8fd19950bfc1cbb334a10742"
+   "siteHash": "919ef2e37411dde06ae8deb78c3e6f4e5f850856451c8b2d273445b27bbb44bf"
   },
   "david-ai": {
-   "checkedAt": "2026-11-30T01:44:15+00:00",
+   "checkedAt": "2026-12-07T01:44:03+00:00",
    "jobs": [
     {
      "id": "04943bcf-5496-4eb5-a515-d8c2e13cc539",
@@ -4958,6 +5721,11 @@
      "url": "https://jobs.ashbyhq.com/david-ai/411e7a65-238a-4756-b427-a79d2e8f27b7"
     },
     {
+     "id": "54e4f16a-87b0-4a8a-bbbc-8b3c7ddda623",
+     "title": "Senior IT Systems Engineer",
+     "url": "https://jobs.ashbyhq.com/david-ai/54e4f16a-87b0-4a8a-bbbc-8b3c7ddda623"
+    },
+    {
      "id": "560937a6-7bb0-4e0e-94bb-40f97ea2a9e3",
      "title": "Head of GTM",
      "url": "https://jobs.ashbyhq.com/david-ai/560937a6-7bb0-4e0e-94bb-40f97ea2a9e3"
@@ -4971,6 +5739,11 @@
      "id": "5d727f24-c97a-4344-9a7c-f2da5220f86e",
      "title": "Software Engineer, Product",
      "url": "https://jobs.ashbyhq.com/david-ai/5d727f24-c97a-4344-9a7c-f2da5220f86e"
+    },
+    {
+     "id": "65156cec-cca6-4014-ad91-c09b210e3f86",
+     "title": "Staff Product Designer",
+     "url": "https://jobs.ashbyhq.com/david-ai/65156cec-cca6-4014-ad91-c09b210e3f86"
     },
     {
      "id": "6dd3b9e1-149d-4eff-a57d-44f18542e126",
@@ -4988,6 +5761,11 @@
      "url": "https://jobs.ashbyhq.com/david-ai/87dbd7fd-7245-42a5-9bff-20f9d8dbd4f9"
     },
     {
+     "id": "8d7e4557-de10-4da4-af25-11b65f09a046",
+     "title": "Business Operations Associate",
+     "url": "https://jobs.ashbyhq.com/david-ai/8d7e4557-de10-4da4-af25-11b65f09a046"
+    },
+    {
      "id": "95123ec6-921d-4ce8-8696-ca79a135dddd",
      "title": "Senior Technical Recruiter",
      "url": "https://jobs.ashbyhq.com/david-ai/95123ec6-921d-4ce8-8696-ca79a135dddd"
@@ -4998,8 +5776,13 @@
      "url": "https://jobs.ashbyhq.com/david-ai/99b02add-4c14-49fc-b532-b756a3f4edb1"
     },
     {
+     "id": "c04cb7b7-1634-41f9-9bdf-9ac67281d81c",
+     "title": "Technical Product Manager, Evals",
+     "url": "https://jobs.ashbyhq.com/david-ai/c04cb7b7-1634-41f9-9bdf-9ac67281d81c"
+    },
+    {
      "id": "ca953bc6-1848-4bf1-91f5-5ba2ffca8032",
-     "title": "People Partner",
+     "title": "People Lead",
      "url": "https://jobs.ashbyhq.com/david-ai/ca953bc6-1848-4bf1-91f5-5ba2ffca8032"
     },
     {
@@ -5014,7 +5797,7 @@
     },
     {
      "id": "d0d972ac-27ff-4b18-8e20-094cf8208671",
-     "title": "Technical Product Manager",
+     "title": "Technical Product Manager, Production",
      "url": "https://jobs.ashbyhq.com/david-ai/d0d972ac-27ff-4b18-8e20-094cf8208671"
     },
     {
@@ -5023,15 +5806,20 @@
      "url": "https://jobs.ashbyhq.com/david-ai/d8b09347-58fe-4d7c-abb2-23f61a78f754"
     },
     {
+     "id": "db1d956e-3858-4237-bc39-5810f77529a4",
+     "title": "Recruiting Coordinator",
+     "url": "https://jobs.ashbyhq.com/david-ai/db1d956e-3858-4237-bc39-5810f77529a4"
+    },
+    {
      "id": "e5b40bd5-0c89-4551-98e8-3bceea034147",
      "title": "Head of Deployments",
      "url": "https://jobs.ashbyhq.com/david-ai/e5b40bd5-0c89-4551-98e8-3bceea034147"
     }
    ],
-   "jobsHash": "548a8cea3b869756c3869059f239a3ec1c4a2a59fd38ca47630dc28419ff3980"
+   "jobsHash": "a54c812598badd58ed67f98b5fc9becc16865f0b2aa4f1c664ed2bf785aa677a"
   },
   "fireworks-ai": {
-   "checkedAt": "2026-11-30T01:44:15+00:00",
+   "checkedAt": "2026-12-07T01:44:03+00:00",
    "jobs": [
     {
      "id": "00d6cb2a-96ed-4478-9200-826104a7d624",
@@ -5112,11 +5900,6 @@
      "id": "2393546c-ef71-4054-8c75-4f16caeffc5b",
      "title": "Executive Assistant",
      "url": "https://jobs.ashbyhq.com/fireworks/2393546c-ef71-4054-8c75-4f16caeffc5b"
-    },
-    {
-     "id": "25d6a340-ce1c-48dd-95bc-551f661912c3",
-     "title": "People Operations Specialist",
-     "url": "https://jobs.ashbyhq.com/fireworks/25d6a340-ce1c-48dd-95bc-551f661912c3"
     },
     {
      "id": "262a08b5-cd0b-4692-8fdc-eb305e19131f",
@@ -5279,6 +6062,11 @@
      "url": "https://jobs.ashbyhq.com/fireworks/7414fe6a-f416-4dcc-9d81-85df43dc17ea"
     },
     {
+     "id": "755a0be0-88f2-439a-82c8-74ed7d5a9fe1",
+     "title": "AV & Events Engineer",
+     "url": "https://jobs.ashbyhq.com/fireworks/755a0be0-88f2-439a-82c8-74ed7d5a9fe1"
+    },
+    {
      "id": "768b0a00-d3f3-4556-ab3c-cafe615abca2",
      "title": "People Partner, Engineering & Product",
      "url": "https://jobs.ashbyhq.com/fireworks/768b0a00-d3f3-4556-ab3c-cafe615abca2"
@@ -5412,6 +6200,11 @@
      "id": "b6366240-4106-4898-ac07-af0c266b78f2",
      "title": "Senior Account Executive, AI Native Team",
      "url": "https://jobs.ashbyhq.com/fireworks/b6366240-4106-4898-ac07-af0c266b78f2"
+    },
+    {
+     "id": "b636aa3f-f51d-4265-9cf5-f00b83dc8f30",
+     "title": "Global Payment Operations Manager",
+     "url": "https://jobs.ashbyhq.com/fireworks/b636aa3f-f51d-4265-9cf5-f00b83dc8f30"
     },
     {
      "id": "b6ed8557-1fd1-4ffa-ac43-bdf52cb0ced9",
@@ -5549,26 +6342,31 @@
      "url": "https://jobs.ashbyhq.com/fireworks/ff11ca2c-d95f-4802-8370-09c2cf394842"
     }
    ],
-   "jobsHash": "106ab81fd209645c97560be291d1a476266c2f71d9b61d026856f81d74c0dd53",
+   "jobsHash": "a20a598c9f4b9df023ecd7b1b6f59134076f75d97d65100377efb83dc85c941f",
    "pages": {
     "/": "b704e04cf3d18d1628163c8ad0204ea623ad3846473c8e90b21aca59ab02a62e",
-    "/blog": "82207a1f8581c04657630e464b9f8d39d04b9b20a9c7f9aae8f213e65d581c8d",
+    "/blog": "50c2e3b75f92daca943846a30d7949e2ccad51c319b761a9e5938e761f2a1def",
     "/news": "6d4ff1e837f04fa41538e6fe11b6d38b413f51d023236c12251e159910cab150"
    },
-   "siteHash": "b299d16068d56b868b8391a65c4ca7ead48442c81bfd92a85a4a968a58b1a356"
+   "siteHash": "97960b6e12d945e3a8884586b587b27702a8f9d4d763ed094a4ea4d1230d7ed5"
   },
   "fj0ls1x6zi9p7op0zbgv": {
-   "checkedAt": "2026-11-30T01:44:15+00:00",
+   "checkedAt": "2026-12-07T01:44:03+00:00",
    "pages": {
     "/": "d1498bbc09e4653d9b4f819e5fc0bf90d6c2a9f8232a04d7ce69614291617908",
-    "/blog": "e0d43987c802af3554198ef8d155f2599dd19f9b825c33a8266fc075cbefa735",
-    "/news": "486ffa3eac4ae98869682c102cc52a83ced2662e94143ef2a2f0a906f8a899ee"
+    "/blog": "bdc1452267a622b6168f549634b5b9974df6297003ab323449cc4043c54f0edf",
+    "/news": "90f3e7ddcb424b9b74fd085dd9e36dd789fd272d35594cbb933e8b6ca0ffb6c2"
    },
-   "siteHash": "cf9fa8b8014b0dff383e227da76372ce10ac2f74fbd1df6183b137e1a0a7a9ca"
+   "siteHash": "7004f1c5d2b8f4eaa5aa0bd7996b1e8574c115a9db3cb1c21cd3c60f995779ae"
   },
   "incident-io": {
-   "checkedAt": "2026-11-30T01:44:15+00:00",
+   "checkedAt": "2026-12-07T01:44:03+00:00",
    "jobs": [
+    {
+     "id": "0dca9d25-0747-477a-94a1-1fb9b7922172",
+     "title": "Corporate Security Engineer",
+     "url": "https://jobs.ashbyhq.com/incident/0dca9d25-0747-477a-94a1-1fb9b7922172"
+    },
     {
      "id": "0e90b1f8-fda7-4ee0-b653-eca7c2e64310",
      "title": "Lead GTM Talent Partner",
@@ -5590,11 +6388,6 @@
      "url": "https://jobs.ashbyhq.com/incident/1b8769d0-f4ee-4f13-be95-0696e40df628"
     },
     {
-     "id": "248cba31-5413-44b7-8fb4-bfb98e348d80",
-     "title": "Senior GTM Talent Partner",
-     "url": "https://jobs.ashbyhq.com/incident/248cba31-5413-44b7-8fb4-bfb98e348d80"
-    },
-    {
      "id": "24d3db36-6fdc-4c42-91e3-8f56965b0c61",
      "title": "BDR Manager",
      "url": "https://jobs.ashbyhq.com/incident/24d3db36-6fdc-4c42-91e3-8f56965b0c61"
@@ -5605,9 +6398,9 @@
      "url": "https://jobs.ashbyhq.com/incident/26af5e13-edee-41c3-9019-f886f404cd59"
     },
     {
-     "id": "30dda1df-3d27-4054-ac40-1afac9103ae6",
-     "title": "Customer Success Engineer",
-     "url": "https://jobs.ashbyhq.com/incident/30dda1df-3d27-4054-ac40-1afac9103ae6"
+     "id": "2c14d9e0-bd23-4cb0-b2d6-1a07be3d5ac8",
+     "title": "Senior Solutions Engineer",
+     "url": "https://jobs.ashbyhq.com/incident/2c14d9e0-bd23-4cb0-b2d6-1a07be3d5ac8"
     },
     {
      "id": "3273dd8c-b333-4cf1-859a-431fba8e7f17",
@@ -5615,9 +6408,19 @@
      "url": "https://jobs.ashbyhq.com/incident/3273dd8c-b333-4cf1-859a-431fba8e7f17"
     },
     {
+     "id": "32a09445-0b65-4371-8dad-ddbfa73361c4",
+     "title": "Senior Solutions Engineer",
+     "url": "https://jobs.ashbyhq.com/incident/32a09445-0b65-4371-8dad-ddbfa73361c4"
+    },
+    {
      "id": "3a21d807-bf09-4017-8be8-08b69006dfa0",
      "title": "VP of Sales, EMEA",
      "url": "https://jobs.ashbyhq.com/incident/3a21d807-bf09-4017-8be8-08b69006dfa0"
+    },
+    {
+     "id": "454b3476-a613-4041-8c84-0b87feb08522",
+     "title": "Field Marketing Manager",
+     "url": "https://jobs.ashbyhq.com/incident/454b3476-a613-4041-8c84-0b87feb08522"
     },
     {
      "id": "4e08c20c-cdea-4769-94b3-4060b5301cd6",
@@ -5630,14 +6433,14 @@
      "url": "https://jobs.ashbyhq.com/incident/56f5c0a0-9da0-44fb-ac99-082ac5a403d5"
     },
     {
-     "id": "591f4ddb-70b4-4e13-bb49-1a1f9bd249da",
-     "title": "Cloud Security Engineer",
-     "url": "https://jobs.ashbyhq.com/incident/591f4ddb-70b4-4e13-bb49-1a1f9bd249da"
-    },
-    {
      "id": "5c18978a-c2c7-4426-be0c-d5224bb894e8",
      "title": "Enterprise Business Development Representative",
      "url": "https://jobs.ashbyhq.com/incident/5c18978a-c2c7-4426-be0c-d5224bb894e8"
+    },
+    {
+     "id": "5f72d65f-e474-44b4-b9ee-36b24ac3e80d",
+     "title": "Founders Associate (Product)",
+     "url": "https://jobs.ashbyhq.com/incident/5f72d65f-e474-44b4-b9ee-36b24ac3e80d"
     },
     {
      "id": "6a99dfaa-b8f0-4eb3-ad88-2904d78d0cfa",
@@ -5648,6 +6451,11 @@
      "id": "71c487d5-1d55-4efb-a8b9-d04ad566b8eb",
      "title": "Expansion Account Manager",
      "url": "https://jobs.ashbyhq.com/incident/71c487d5-1d55-4efb-a8b9-d04ad566b8eb"
+    },
+    {
+     "id": "754b5fac-1d67-4828-814d-312771ca03ae",
+     "title": "Corporate Security Engineer",
+     "url": "https://jobs.ashbyhq.com/incident/754b5fac-1d67-4828-814d-312771ca03ae"
     },
     {
      "id": "75cba09a-99b8-41dd-bd36-e77f685e3868",
@@ -5720,27 +6528,22 @@
      "url": "https://jobs.ashbyhq.com/incident/f3914487-4dd6-4d4f-a949-7155af26fc06"
     },
     {
-     "id": "fe456d06-fc47-4a90-bb5f-ab3f233b12ad",
-     "title": "GTM Associate",
-     "url": "https://jobs.ashbyhq.com/incident/fe456d06-fc47-4a90-bb5f-ab3f233b12ad"
-    },
-    {
      "id": "fe658242-8d5a-4ce3-8d2b-e72d5e45a8c7",
      "title": "GRC Engineer",
      "url": "https://jobs.ashbyhq.com/incident/fe658242-8d5a-4ce3-8d2b-e72d5e45a8c7"
     }
    ],
-   "jobsHash": "d2a12b35ce6371c9c4845e791f164b7f7b8f61b003bd8616ff86c38bda2d910a"
+   "jobsHash": "56e741d595e3793b7b0da1afabd7ce429d1bd4c04876eef1876529df8d8adf3e"
   },
   "nvidia": {
-   "checkedAt": "2026-11-30T01:44:15+00:00",
+   "checkedAt": "2026-12-07T01:44:03+00:00",
    "pages": {
-    "/": "6be0dd77c26846d1e0f26bf043a1caceb013dbfd8f5a96bf788efd9b5609bd08"
+    "/": "9b6e3f6853e072295e90725607ae3b874dc17d4de6d3d158fa87a232c4c1e561"
    },
-   "siteHash": "6b7cbf675388849373dcfcd83b12e022023a154be61ba63ee408774f11d6a6bb"
+   "siteHash": "7ce4fde9e82a43c76b1dedd9392d283fcb146aeab7bbb705e663bb2fe804f506"
   },
   "ode-with-anthropic": {
-   "checkedAt": "2026-11-30T01:44:15+00:00",
+   "checkedAt": "2026-12-07T01:44:03+00:00",
    "jobs": [
     {
      "id": "0bdc333d-4ea9-4c6c-9fb4-70647021bac1",
@@ -5756,6 +6559,11 @@
      "id": "271aef13-d50d-4453-add3-c8730355c9cc",
      "title": "Principal, AI Transformation - Healthcare & Life Sciences",
      "url": "https://jobs.ashbyhq.com/odewithanthropic/271aef13-d50d-4453-add3-c8730355c9cc"
+    },
+    {
+     "id": "4068eddb-a397-4a44-b610-c363ce486aa7",
+     "title": "Security Architect (AI, Software and Infrastructure)",
+     "url": "https://jobs.ashbyhq.com/odewithanthropic/4068eddb-a397-4a44-b610-c363ce486aa7"
     },
     {
      "id": "5e655487-e0f9-4471-96fd-355b1f5e0185",
@@ -5776,6 +6584,11 @@
      "id": "9af307b0-6c4d-4896-93ae-6c2e08c40145",
      "title": "Office Manager (SF)",
      "url": "https://jobs.ashbyhq.com/odewithanthropic/9af307b0-6c4d-4896-93ae-6c2e08c40145"
+    },
+    {
+     "id": "a223565b-51c9-4e93-a04e-26baf44966c3",
+     "title": "Fractional Business Information Security Officer (BISO), Trust and Client Security",
+     "url": "https://jobs.ashbyhq.com/odewithanthropic/a223565b-51c9-4e93-a04e-26baf44966c3"
     },
     {
      "id": "a546a133-5856-4372-a960-f3632bec207f",
@@ -5803,15 +6616,20 @@
      "url": "https://jobs.ashbyhq.com/odewithanthropic/e2cd283d-72cb-4293-8095-15a0cde0e292"
     },
     {
+     "id": "f12dd1ff-c246-487c-a47a-32276b071c00",
+     "title": "Senior IT & Security Engineer (SF)",
+     "url": "https://jobs.ashbyhq.com/odewithanthropic/f12dd1ff-c246-487c-a47a-32276b071c00"
+    },
+    {
      "id": "f6665898-bf45-4cda-9246-4be5033f2082",
      "title": "Associate Principal, AI Transformation",
      "url": "https://jobs.ashbyhq.com/odewithanthropic/f6665898-bf45-4cda-9246-4be5033f2082"
     }
    ],
-   "jobsHash": "73125fbe70e88fcaf6333bddb8ce7f4f297f74354d7b42862b60d94961a8d96b"
+   "jobsHash": "b6c738da9f309422c6448ae7d417ef67697de5a4f2c8eeb161fb5c9c1a2d13c1"
   },
   "okta": {
-   "checkedAt": "2026-11-30T01:44:15+00:00",
+   "checkedAt": "2026-12-07T01:44:03+00:00",
    "jobs": [
     {
      "id": "6629089",
@@ -5827,31 +6645,6 @@
      "id": "6841832",
      "title": "Sales Development Representative, French",
      "url": "https://www.okta.com/company/careers/opportunity/6841832?gh_jid=6841832"
-    },
-    {
-     "id": "7013535",
-     "title": "Business Development Representative, East",
-     "url": "https://www.okta.com/company/careers/opportunity/7013535?gh_jid=7013535"
-    },
-    {
-     "id": "7013572",
-     "title": "Sales Development Representative, West",
-     "url": "https://www.okta.com/company/careers/opportunity/7013572?gh_jid=7013572"
-    },
-    {
-     "id": "7013622",
-     "title": "Sales Development Representative, Central",
-     "url": "https://www.okta.com/company/careers/opportunity/7013622?gh_jid=7013622"
-    },
-    {
-     "id": "7013646",
-     "title": "Sales Development Representative, East",
-     "url": "https://www.okta.com/company/careers/opportunity/7013646?gh_jid=7013646"
-    },
-    {
-     "id": "7013721",
-     "title": "Sales Development Representative, Toronto",
-     "url": "https://www.okta.com/company/careers/opportunity/7013721?gh_jid=7013721"
     },
     {
      "id": "7013739",
@@ -5964,16 +6757,6 @@
      "url": "https://www.okta.com/company/careers/opportunity/7765038?gh_jid=7765038"
     },
     {
-     "id": "7780376",
-     "title": "Senior Software Engineer - (Java & System design)",
-     "url": "https://www.okta.com/company/careers/opportunity/7780376?gh_jid=7780376"
-    },
-    {
-     "id": "7780488",
-     "title": "Senior Data Analyst (Auth0)",
-     "url": "https://www.okta.com/company/careers/opportunity/7780488?gh_jid=7780488"
-    },
-    {
      "id": "7781674",
      "title": "Principal Software Engineer",
      "url": "https://www.okta.com/company/careers/opportunity/7781674?gh_jid=7781674"
@@ -6002,11 +6785,6 @@
      "id": "7858260",
      "title": "Localization Coordinator",
      "url": "https://www.okta.com/company/careers/opportunity/7858260?gh_jid=7858260"
-    },
-    {
-     "id": "7860180",
-     "title": "Sales Strategy & Operations Manager, ANZ",
-     "url": "https://www.okta.com/company/careers/opportunity/7860180?gh_jid=7860180"
     },
     {
      "id": "7882676",
@@ -6064,11 +6842,6 @@
      "url": "https://www.okta.com/company/careers/opportunity/7992071?gh_jid=7992071"
     },
     {
-     "id": "8001002",
-     "title": "Software Engineering Manager - Core & Resilience Engineering",
-     "url": "https://www.okta.com/company/careers/opportunity/8001002?gh_jid=8001002"
-    },
-    {
      "id": "8003027",
      "title": "Enterprise Account Executive, Bengaluru",
      "url": "https://www.okta.com/company/careers/opportunity/8003027?gh_jid=8003027"
@@ -6124,6 +6897,11 @@
      "url": "https://www.okta.com/company/careers/opportunity/8041857?gh_jid=8041857"
     },
     {
+     "id": "8045905",
+     "title": "Principal Software Engineer in Test",
+     "url": "https://www.okta.com/company/careers/opportunity/8045905?gh_jid=8045905"
+    },
+    {
      "id": "8051063",
      "title": "Solutions Engineer, Okta(Enterprise)",
      "url": "https://www.okta.com/company/careers/opportunity/8051063?gh_jid=8051063"
@@ -6134,9 +6912,19 @@
      "url": "https://www.okta.com/company/careers/opportunity/8054427?gh_jid=8054427"
     },
     {
+     "id": "8056218",
+     "title": "Principal Architect, Professional Services R&D",
+     "url": "https://www.okta.com/company/careers/opportunity/8056218?gh_jid=8056218"
+    },
+    {
      "id": "8056315",
      "title": "Senior Product Manager - Cloud Infrastructure",
      "url": "https://www.okta.com/company/careers/opportunity/8056315?gh_jid=8056315"
+    },
+    {
+     "id": "8059294",
+     "title": "Public Sector Enterprise Account Executive, Auth0",
+     "url": "https://www.okta.com/company/careers/opportunity/8059294?gh_jid=8059294"
     },
     {
      "id": "8069707",
@@ -6152,11 +6940,6 @@
      "id": "8071448",
      "title": "Senior Software Engineer in Test, UI Platform",
      "url": "https://www.okta.com/company/careers/opportunity/8071448?gh_jid=8071448"
-    },
-    {
-     "id": "8071502",
-     "title": "Staff Software Engineer",
-     "url": "https://www.okta.com/company/careers/opportunity/8071502?gh_jid=8071502"
     },
     {
      "id": "8071508",
@@ -6259,11 +7042,6 @@
      "url": "https://www.okta.com/company/careers/opportunity/8113501?gh_jid=8113501"
     },
     {
-     "id": "8124367",
-     "title": "Manager, Engineering",
-     "url": "https://www.okta.com/company/careers/opportunity/8124367?gh_jid=8124367"
-    },
-    {
      "id": "8127234",
      "title": "Principal Software Engineer - PAM",
      "url": "https://www.okta.com/company/careers/opportunity/8127234?gh_jid=8127234"
@@ -6272,6 +7050,11 @@
      "id": "8128431",
      "title": "Senior Product Analyst - Finance Technology",
      "url": "https://www.okta.com/company/careers/opportunity/8128431?gh_jid=8128431"
+    },
+    {
+     "id": "8130056",
+     "title": "Senior DevSecOps Engineer, Enterprise Technology",
+     "url": "https://www.okta.com/company/careers/opportunity/8130056?gh_jid=8130056"
     },
     {
      "id": "8137889",
@@ -6297,6 +7080,11 @@
      "id": "8143141",
      "title": "Senior Software Engineer in Test",
      "url": "https://www.okta.com/company/careers/opportunity/8143141?gh_jid=8143141"
+    },
+    {
+     "id": "8143733",
+     "title": "Solutions Engineer, Auth0",
+     "url": "https://www.okta.com/company/careers/opportunity/8143733?gh_jid=8143733"
     },
     {
      "id": "8147075",
@@ -6349,16 +7137,6 @@
      "url": "https://www.okta.com/company/careers/opportunity/8168822?gh_jid=8168822"
     },
     {
-     "id": "8172960",
-     "title": "Senior UX Researcher",
-     "url": "https://www.okta.com/company/careers/opportunity/8172960?gh_jid=8172960"
-    },
-    {
-     "id": "8174100",
-     "title": "Strategic Account Executive, North Carolina",
-     "url": "https://www.okta.com/company/careers/opportunity/8174100?gh_jid=8174100"
-    },
-    {
      "id": "8175690",
      "title": "Vice President, Vertical Strategy & Commercialization",
      "url": "https://www.okta.com/company/careers/opportunity/8175690?gh_jid=8175690"
@@ -6399,19 +7177,9 @@
      "url": "https://www.okta.com/company/careers/opportunity/8193328?gh_jid=8193328"
     },
     {
-     "id": "8195169",
-     "title": "Workday Extend Developer",
-     "url": "https://www.okta.com/company/careers/opportunity/8195169?gh_jid=8195169"
-    },
-    {
      "id": "8196226",
      "title": "Senior Director, GTM Recruiting",
      "url": "https://www.okta.com/company/careers/opportunity/8196226?gh_jid=8196226"
-    },
-    {
-     "id": "8201177",
-     "title": "Senior Solutions Engineer, Okta",
-     "url": "https://www.okta.com/company/careers/opportunity/8201177?gh_jid=8201177"
     },
     {
      "id": "8203481",
@@ -6424,11 +7192,6 @@
      "url": "https://www.okta.com/company/careers/opportunity/8203628?gh_jid=8203628"
     },
     {
-     "id": "8204938",
-     "title": "Marketing Analytics Manager",
-     "url": "https://www.okta.com/company/careers/opportunity/8204938?gh_jid=8204938"
-    },
-    {
      "id": "8208369",
      "title": "Staff Frontend Engineer, SecureAI",
      "url": "https://www.okta.com/company/careers/opportunity/8208369?gh_jid=8208369"
@@ -6437,11 +7200,6 @@
      "id": "8209123",
      "title": "Senior Director of Paid Media",
      "url": "https://www.okta.com/company/careers/opportunity/8209123?gh_jid=8209123"
-    },
-    {
-     "id": "8209281",
-     "title": "Senior Payroll Analyst",
-     "url": "https://www.okta.com/company/careers/opportunity/8209281?gh_jid=8209281"
     },
     {
      "id": "8210784",
@@ -6504,11 +7262,6 @@
      "url": "https://www.okta.com/company/careers/opportunity/8223817?gh_jid=8223817"
     },
     {
-     "id": "8226932",
-     "title": "Enterprise Account Executive",
-     "url": "https://www.okta.com/company/careers/opportunity/8226932?gh_jid=8226932"
-    },
-    {
      "id": "8229326",
      "title": "Staff UX Researcher",
      "url": "https://www.okta.com/company/careers/opportunity/8229326?gh_jid=8229326"
@@ -6534,9 +7287,9 @@
      "url": "https://www.okta.com/company/careers/opportunity/8234036?gh_jid=8234036"
     },
     {
-     "id": "8236501",
-     "title": "Public Sector Enterprise Account Executive, Auth0",
-     "url": "https://www.okta.com/company/careers/opportunity/8236501?gh_jid=8236501"
+     "id": "8236496",
+     "title": "Staff Software Engineer",
+     "url": "https://www.okta.com/company/careers/opportunity/8236496?gh_jid=8236496"
     },
     {
      "id": "8236504",
@@ -6592,11 +7345,6 @@
      "id": "8239382",
      "title": "Staff Software Engineer, Data Platform",
      "url": "https://www.okta.com/company/careers/opportunity/8239382?gh_jid=8239382"
-    },
-    {
-     "id": "8239421",
-     "title": "Staff Software Engineer, OIN",
-     "url": "https://www.okta.com/company/careers/opportunity/8239421?gh_jid=8239421"
     },
     {
      "id": "8240389",
@@ -6715,7 +7463,7 @@
     },
     {
      "id": "8250518",
-     "title": "Senior Technical Writer",
+     "title": "Technical Writer",
      "url": "https://www.okta.com/company/careers/opportunity/8250518?gh_jid=8250518"
     },
     {
@@ -6769,24 +7517,9 @@
      "url": "https://www.okta.com/company/careers/opportunity/8262963?gh_jid=8262963"
     },
     {
-     "id": "8263823",
-     "title": "Senior Software Engineer",
-     "url": "https://www.okta.com/company/careers/opportunity/8263823?gh_jid=8263823"
-    },
-    {
-     "id": "8263825",
-     "title": "Staff Software Engineer",
-     "url": "https://www.okta.com/company/careers/opportunity/8263825?gh_jid=8263825"
-    },
-    {
      "id": "8264443",
      "title": "Senior Software Engineer, OIG",
      "url": "https://www.okta.com/company/careers/opportunity/8264443?gh_jid=8264443"
-    },
-    {
-     "id": "8265281",
-     "title": "GTM Strategy & Activation - Pre and Post Sales Readiness",
-     "url": "https://www.okta.com/company/careers/opportunity/8265281?gh_jid=8265281"
     },
     {
      "id": "8266577",
@@ -6839,24 +7572,9 @@
      "url": "https://www.okta.com/company/careers/opportunity/8282012?gh_jid=8282012"
     },
     {
-     "id": "8282692",
-     "title": "Director, People Business Partner \u2013 AMER Field Sales",
-     "url": "https://www.okta.com/company/careers/opportunity/8282692?gh_jid=8282692"
-    },
-    {
-     "id": "8282705",
-     "title": "Director, People Business Partner \u2013 AMER Field Sales",
-     "url": "https://www.okta.com/company/careers/opportunity/8282705?gh_jid=8282705"
-    },
-    {
      "id": "8284216",
      "title": "Nonprofit GTM Strategy Manager",
      "url": "https://www.okta.com/company/careers/opportunity/8284216?gh_jid=8284216"
-    },
-    {
-     "id": "8286405",
-     "title": "Senior Platform Engineer (Auth0)",
-     "url": "https://www.okta.com/company/careers/opportunity/8286405?gh_jid=8286405"
     },
     {
      "id": "8287639",
@@ -6904,34 +7622,9 @@
      "url": "https://www.okta.com/company/careers/opportunity/8288478?gh_jid=8288478"
     },
     {
-     "id": "8288553",
-     "title": "Strategic Regional Sales Manager, Okta",
-     "url": "https://www.okta.com/company/careers/opportunity/8288553?gh_jid=8288553"
-    },
-    {
-     "id": "8289576",
-     "title": "Strategic Account Executive",
-     "url": "https://www.okta.com/company/careers/opportunity/8289576?gh_jid=8289576"
-    },
-    {
-     "id": "8289582",
-     "title": "Strategic Account Executive",
-     "url": "https://www.okta.com/company/careers/opportunity/8289582?gh_jid=8289582"
-    },
-    {
      "id": "8289589",
      "title": "Strategic Account Executive",
      "url": "https://www.okta.com/company/careers/opportunity/8289589?gh_jid=8289589"
-    },
-    {
-     "id": "8289602",
-     "title": "Strategic Account Executive",
-     "url": "https://www.okta.com/company/careers/opportunity/8289602?gh_jid=8289602"
-    },
-    {
-     "id": "8289604",
-     "title": "Strategic Account Executive",
-     "url": "https://www.okta.com/company/careers/opportunity/8289604?gh_jid=8289604"
     },
     {
      "id": "8289745",
@@ -6964,9 +7657,9 @@
      "url": "https://www.okta.com/company/careers/opportunity/8289910?gh_jid=8289910"
     },
     {
-     "id": "8292753",
+     "id": "8292718",
      "title": "Key Accounts Director",
-     "url": "https://www.okta.com/company/careers/opportunity/8292753?gh_jid=8292753"
+     "url": "https://www.okta.com/company/careers/opportunity/8292718?gh_jid=8292718"
     },
     {
      "id": "8293642",
@@ -6987,11 +7680,6 @@
      "id": "8300397",
      "title": "Sustainability Data, Reporting & Automation Sr Data Analyst",
      "url": "https://www.okta.com/company/careers/opportunity/8300397?gh_jid=8300397"
-    },
-    {
-     "id": "8301518",
-     "title": "Recruiting Operations Specialist, EMEA",
-     "url": "https://www.okta.com/company/careers/opportunity/8301518?gh_jid=8301518"
     },
     {
      "id": "8301847",
@@ -7039,11 +7727,6 @@
      "url": "https://www.okta.com/company/careers/opportunity/8311034?gh_jid=8311034"
     },
     {
-     "id": "8311998",
-     "title": "Manager, Customer Identity, Security Engineering",
-     "url": "https://www.okta.com/company/careers/opportunity/8311998?gh_jid=8311998"
-    },
-    {
      "id": "8312605",
      "title": "Manager, Customer Identity, Security Engineering",
      "url": "https://www.okta.com/company/careers/opportunity/8312605?gh_jid=8312605"
@@ -7069,11 +7752,6 @@
      "url": "https://www.okta.com/company/careers/opportunity/8317731?gh_jid=8317731"
     },
     {
-     "id": "8319085",
-     "title": "Software Architect, AI Systems and Platform",
-     "url": "https://www.okta.com/company/careers/opportunity/8319085?gh_jid=8319085"
-    },
-    {
      "id": "8319247",
      "title": "Manager, Product Design - Okta Research & Development",
      "url": "https://www.okta.com/company/careers/opportunity/8319247?gh_jid=8319247"
@@ -7089,11 +7767,6 @@
      "url": "https://www.okta.com/company/careers/opportunity/8319285?gh_jid=8319285"
     },
     {
-     "id": "8323977",
-     "title": "Staff Site Reliability Engineer",
-     "url": "https://www.okta.com/company/careers/opportunity/8323977?gh_jid=8323977"
-    },
-    {
      "id": "8323989",
      "title": "Payroll Accountant",
      "url": "https://www.okta.com/company/careers/opportunity/8323989?gh_jid=8323989"
@@ -7105,7 +7778,7 @@
     },
     {
      "id": "8329646",
-     "title": "Senior Software Engineer, Performance ( Toronto)",
+     "title": "Senior Software Engineer, Platform Scalability ( Toronto)",
      "url": "https://www.okta.com/company/careers/opportunity/8329646?gh_jid=8329646"
     },
     {
@@ -7122,11 +7795,6 @@
      "id": "8332523",
      "title": "Principal Product Manager, Enterprise AI",
      "url": "https://www.okta.com/company/careers/opportunity/8332523?gh_jid=8332523"
-    },
-    {
-     "id": "8332602",
-     "title": "Security Architect - U.S. Public Sector",
-     "url": "https://www.okta.com/company/careers/opportunity/8332602?gh_jid=8332602"
     },
     {
      "id": "8332999",
@@ -7207,6 +7875,11 @@
      "id": "8348116",
      "title": "Alliance Partnership Manager",
      "url": "https://www.okta.com/company/careers/opportunity/8348116?gh_jid=8348116"
+    },
+    {
+     "id": "8350336",
+     "title": "Manager, Field Process & Systems",
+     "url": "https://www.okta.com/company/careers/opportunity/8350336?gh_jid=8350336"
     },
     {
      "id": "8351028",
@@ -7309,6 +7982,11 @@
      "url": "https://www.okta.com/company/careers/opportunity/8359838?gh_jid=8359838"
     },
     {
+     "id": "8359848",
+     "title": "Senior Technical Writer",
+     "url": "https://www.okta.com/company/careers/opportunity/8359848?gh_jid=8359848"
+    },
+    {
      "id": "8359853",
      "title": "Senior Full-Stack Engineer, Builder Platform",
      "url": "https://www.okta.com/company/careers/opportunity/8359853?gh_jid=8359853"
@@ -7332,6 +8010,16 @@
      "id": "8359929",
      "title": "Staff Observability Infrastructure Engineer",
      "url": "https://www.okta.com/company/careers/opportunity/8359929?gh_jid=8359929"
+    },
+    {
+     "id": "8359934",
+     "title": "Staff Software Engineer",
+     "url": "https://www.okta.com/company/careers/opportunity/8359934?gh_jid=8359934"
+    },
+    {
+     "id": "8359949",
+     "title": "Senior Software Engineer",
+     "url": "https://www.okta.com/company/careers/opportunity/8359949?gh_jid=8359949"
     },
     {
      "id": "8359953",
@@ -7367,6 +8055,11 @@
      "id": "8378013",
      "title": "Engineering Manager",
      "url": "https://www.okta.com/company/careers/opportunity/8378013?gh_jid=8378013"
+    },
+    {
+     "id": "8379112",
+     "title": "Senior Identity Specialist-Governance",
+     "url": "https://www.okta.com/company/careers/opportunity/8379112?gh_jid=8379112"
     },
     {
      "id": "8382952",
@@ -7554,14 +8247,14 @@
      "url": "https://www.okta.com/company/careers/opportunity/8405220?gh_jid=8405220"
     },
     {
-     "id": "8406342",
-     "title": "Director, People Business Partner \u2013 AMER Field Sales",
-     "url": "https://www.okta.com/company/careers/opportunity/8406342?gh_jid=8406342"
-    },
-    {
      "id": "8406600",
      "title": "Staff Product Marketing Manager - Comp Intel",
      "url": "https://www.okta.com/company/careers/opportunity/8406600?gh_jid=8406600"
+    },
+    {
+     "id": "8407529",
+     "title": "Director, Business Critical and Crises Communications",
+     "url": "https://www.okta.com/company/careers/opportunity/8407529?gh_jid=8407529"
     },
     {
      "id": "8407531",
@@ -7574,19 +8267,19 @@
      "url": "https://www.okta.com/company/careers/opportunity/8407533?gh_jid=8407533"
     },
     {
+     "id": "8407547",
+     "title": "Product Marketing Manager, Ecosystem",
+     "url": "https://www.okta.com/company/careers/opportunity/8407547?gh_jid=8407547"
+    },
+    {
      "id": "8407829",
      "title": "Senior Manager, Order to Cash & Revenue - Finance Technology",
      "url": "https://www.okta.com/company/careers/opportunity/8407829?gh_jid=8407829"
     },
     {
      "id": "8411574",
-     "title": "Architect, Finance Technology",
+     "title": "Principal Engineer, Finance Technology",
      "url": "https://www.okta.com/company/careers/opportunity/8411574?gh_jid=8411574"
-    },
-    {
-     "id": "8411945",
-     "title": "Sr. Director, Finance, Legal & People Business Systems",
-     "url": "https://www.okta.com/company/careers/opportunity/8411945?gh_jid=8411945"
     },
     {
      "id": "8415766",
@@ -7604,29 +8297,149 @@
      "url": "https://www.okta.com/company/careers/opportunity/8419201?gh_jid=8419201"
     },
     {
+     "id": "8420184",
+     "title": "Principal Customer Success Manager",
+     "url": "https://www.okta.com/company/careers/opportunity/8420184?gh_jid=8420184"
+    },
+    {
+     "id": "8420186",
+     "title": "Corporate Account Executive, Okta",
+     "url": "https://www.okta.com/company/careers/opportunity/8420186?gh_jid=8420186"
+    },
+    {
      "id": "8420236",
      "title": "Staff Analyst - Workday Techno-Functional Consultant",
      "url": "https://www.okta.com/company/careers/opportunity/8420236?gh_jid=8420236"
+    },
+    {
+     "id": "8420238",
+     "title": "Sr Product Analyst - Procure to Pay",
+     "url": "https://www.okta.com/company/careers/opportunity/8420238?gh_jid=8420238"
+    },
+    {
+     "id": "8430603",
+     "title": "VC Partner Manager, Startups (Auth0)",
+     "url": "https://www.okta.com/company/careers/opportunity/8430603?gh_jid=8430603"
+    },
+    {
+     "id": "8430605",
+     "title": "Sr. Director, Product Marketing - Auth0",
+     "url": "https://www.okta.com/company/careers/opportunity/8430605?gh_jid=8430605"
+    },
+    {
+     "id": "8431497",
+     "title": "Staff Technical Program Manager, Security",
+     "url": "https://www.okta.com/company/careers/opportunity/8431497?gh_jid=8431497"
+    },
+    {
+     "id": "8431562",
+     "title": "Customer Support Strategy & Operations Analyst",
+     "url": "https://www.okta.com/company/careers/opportunity/8431562?gh_jid=8431562"
+    },
+    {
+     "id": "8431564",
+     "title": "Solution Architect, Revenue Strategy Planning (Anaplan)",
+     "url": "https://www.okta.com/company/careers/opportunity/8431564?gh_jid=8431564"
+    },
+    {
+     "id": "8431566",
+     "title": "Renewals Strategy and Operations Manager",
+     "url": "https://www.okta.com/company/careers/opportunity/8431566?gh_jid=8431566"
+    },
+    {
+     "id": "8432323",
+     "title": "Manager, Site Reliability Engineer",
+     "url": "https://www.okta.com/company/careers/opportunity/8432323?gh_jid=8432323"
+    },
+    {
+     "id": "8432325",
+     "title": "Senior Product Analyst - Finance (RTR)",
+     "url": "https://www.okta.com/company/careers/opportunity/8432325?gh_jid=8432325"
+    },
+    {
+     "id": "8432329",
+     "title": "Senior Software Engineer",
+     "url": "https://www.okta.com/company/careers/opportunity/8432329?gh_jid=8432329"
+    },
+    {
+     "id": "8433250",
+     "title": "APJ Senior Sales Strategy & Operations Manager",
+     "url": "https://www.okta.com/company/careers/opportunity/8433250?gh_jid=8433250"
+    },
+    {
+     "id": "8433252",
+     "title": "Field Enablement Manager, EMEA",
+     "url": "https://www.okta.com/company/careers/opportunity/8433252?gh_jid=8433252"
+    },
+    {
+     "id": "8438710",
+     "title": "Senior Financial Analyst",
+     "url": "https://www.okta.com/company/careers/opportunity/8438710?gh_jid=8438710"
+    },
+    {
+     "id": "8439439",
+     "title": "Enterprise Account Executive",
+     "url": "https://www.okta.com/company/careers/opportunity/8439439?gh_jid=8439439"
+    },
+    {
+     "id": "8439442",
+     "title": "Physical Security System Program Manager",
+     "url": "https://www.okta.com/company/careers/opportunity/8439442?gh_jid=8439442"
+    },
+    {
+     "id": "8440095",
+     "title": "Staff Software Engineer",
+     "url": "https://www.okta.com/company/careers/opportunity/8440095?gh_jid=8440095"
+    },
+    {
+     "id": "8440097",
+     "title": "Senior Software Engineer, OIN",
+     "url": "https://www.okta.com/company/careers/opportunity/8440097?gh_jid=8440097"
+    },
+    {
+     "id": "8440234",
+     "title": "Senior Software Development Engineer in Test",
+     "url": "https://www.okta.com/company/careers/opportunity/8440234?gh_jid=8440234"
+    },
+    {
+     "id": "8441021",
+     "title": "Staff NetSuite Developer",
+     "url": "https://www.okta.com/company/careers/opportunity/8441021?gh_jid=8441021"
+    },
+    {
+     "id": "8441023",
+     "title": "Senior Software Engineer",
+     "url": "https://www.okta.com/company/careers/opportunity/8441023?gh_jid=8441023"
+    },
+    {
+     "id": "8447261",
+     "title": "Lead Technical Recruiter, Federal",
+     "url": "https://www.okta.com/company/careers/opportunity/8447261?gh_jid=8447261"
+    },
+    {
+     "id": "8447941",
+     "title": "Software Engineer II, Streaming Foundations",
+     "url": "https://www.okta.com/company/careers/opportunity/8447941?gh_jid=8447941"
     }
    ],
-   "jobsHash": "64c01815b981a549b0eae0533aa2a79e3721b6f58242adf3d2ff1186fc290c05",
+   "jobsHash": "132c681b2c8a90e1cd62cb1a10d68f09d484eba1cc2720bc385c0f4ae6dc6e5e",
    "pages": {
-    "/": "41811e083f7b79a622894a205a6465b741b600f5f969cac283c02192e1cebeb2",
-    "/blog": "45807ca6df999c334df6a619d9430c6b6eb1748518d35784c6476e5fd209e1d4",
-    "/news": "25b00413620f6fe9c7dc6465e225824337a03aca5db759816414097caab7094d"
+    "/": "c99396559804993ba1bee39c4990935485229272f20405949b9c5287a768e733",
+    "/blog": "0b6f69d2aaaf040fa93ac8634735bc178d56902b245c22ae0f33f996b496aed9",
+    "/news": "8291e5c9498adef1668f94444653362b34cfedd928981b719532d802fcd3e45b"
    },
-   "siteHash": "773bf21bbf5507f9e4a27b399af9b2e86f6639826e9552a8f01082b1743bbba2"
+   "siteHash": "4ce18b989fe5c6b0b2fd2f036428f26e6505a19faadfee6d1e04ae1f0fe968cc"
   },
   "openai": {
-   "checkedAt": "2026-11-30T01:44:15+00:00",
+   "checkedAt": "2026-12-07T01:44:03+00:00",
    "pages": {
-    "/": "4db864de4bb910a60b0ac41304362a8e3606611964a16cce06bdfc9725474acc",
-    "/news": "e45aef66c8b7f5c7ef3cd53f78d88455c1f07ece65d9691c09599f7911982716"
+    "/": "a41a261ffc5ab5b303a201d521e1afc7ef1e37d849c2784e42478c4dfc24efa3",
+    "/news": "4c065b4930a125c64d8a11d16cb7a2d2b801eb5c8c60c7ac8ec1744fe4b33aea"
    },
-   "siteHash": "b4e6108754416642ce7deccc81be9efb584900d699ceefdf9e6a27803bd3b982"
+   "siteHash": "c881eb17800bfbb33cb6829710062f085c66c009e5116755aea55f4cdc78e38c"
   },
   "perplexity": {
-   "checkedAt": "2026-11-30T01:44:15+00:00",
+   "checkedAt": "2026-12-07T01:44:03+00:00",
    "jobs": [
     {
      "id": "0190699f-010b-44f2-8399-278899fef018",
@@ -7664,11 +8477,6 @@
      "url": "https://jobs.ashbyhq.com/Perplexity/08f1a218-bdff-4cdd-aefe-0d55529b1ece"
     },
     {
-     "id": "09a2f0e5-c38c-49ee-a5af-9a179e137a44",
-     "title": "Commercial Counsel/Senior Counsel",
-     "url": "https://jobs.ashbyhq.com/Perplexity/09a2f0e5-c38c-49ee-a5af-9a179e137a44"
-    },
-    {
      "id": "0c5d5a82-bfed-4786-b411-79073979af07",
      "title": "Member of Technical Staff (TPM, Inference)",
      "url": "https://jobs.ashbyhq.com/Perplexity/0c5d5a82-bfed-4786-b411-79073979af07"
@@ -7682,16 +8490,6 @@
      "id": "0ddf1b9a-9875-445c-a78f-f033d023a34a",
      "title": "Head of Pipeline Operations",
      "url": "https://jobs.ashbyhq.com/Perplexity/0ddf1b9a-9875-445c-a78f-f033d023a34a"
-    },
-    {
-     "id": "1056951e-8a42-4330-b72c-90162b3cd1c9",
-     "title": "Member of Technical Staff (Software Engineer, AI Policy and Strategic Initiatives)",
-     "url": "https://jobs.ashbyhq.com/Perplexity/1056951e-8a42-4330-b72c-90162b3cd1c9"
-    },
-    {
-     "id": "10a51134-6741-40ec-8cca-a8ac1534673b",
-     "title": "Member of Technical Staff (AI Software Engineer, Agent Engine)",
-     "url": "https://jobs.ashbyhq.com/Perplexity/10a51134-6741-40ec-8cca-a8ac1534673b"
     },
     {
      "id": "1354f2e8-56c8-4a66-81f8-eb5d5b944506",
@@ -7749,9 +8547,9 @@
      "url": "https://jobs.ashbyhq.com/Perplexity/27dd2e43-e2b0-48e8-a339-b2842b4c3298"
     },
     {
-     "id": "2a5aa5f6-596b-45c3-84db-ac0b96363f93",
-     "title": "Member of Technical Staff (Software Engineer, Training Infrastructure)",
-     "url": "https://jobs.ashbyhq.com/Perplexity/2a5aa5f6-596b-45c3-84db-ac0b96363f93"
+     "id": "27fd5ab3-472e-42c8-b7b0-2526d42507a5",
+     "title": "Member of Technical Staff (Secure Intelligence Institute)",
+     "url": "https://jobs.ashbyhq.com/Perplexity/27fd5ab3-472e-42c8-b7b0-2526d42507a5"
     },
     {
      "id": "2be717cb-ad3e-4052-a464-79b107a70406",
@@ -7782,11 +8580,6 @@
      "id": "2e73bc78-684c-47c5-95df-e9973a10e0b6",
      "title": "Member of Technical Staff (Software Engineer, Data Platform)",
      "url": "https://jobs.ashbyhq.com/Perplexity/2e73bc78-684c-47c5-95df-e9973a10e0b6"
-    },
-    {
-     "id": "32a36cae-ad73-4198-9354-a72b141ff055",
-     "title": "Member of Technical Staff (Secure Intelligence Institute)",
-     "url": "https://jobs.ashbyhq.com/Perplexity/32a36cae-ad73-4198-9354-a72b141ff055"
     },
     {
      "id": "35eb74aa-63e6-485a-a1da-061d4004ab50",
@@ -7839,11 +8632,6 @@
      "url": "https://jobs.ashbyhq.com/Perplexity/3d7ef710-b1f6-4a80-af57-946f9bccd35b"
     },
     {
-     "id": "3f0dc0ad-aa9a-4cd8-aa75-245112f3b2de",
-     "title": "Engineering Manager (Agent Engine)",
-     "url": "https://jobs.ashbyhq.com/Perplexity/3f0dc0ad-aa9a-4cd8-aa75-245112f3b2de"
-    },
-    {
      "id": "3f800e42-7c48-4f9a-9b12-43ee23e52516",
      "title": "Member of Technical Staff (Software Engineer, API Platform)",
      "url": "https://jobs.ashbyhq.com/Perplexity/3f800e42-7c48-4f9a-9b12-43ee23e52516"
@@ -7862,11 +8650,6 @@
      "id": "4614796c-27b7-4b7f-8ccd-3711c99358d9",
      "title": "Go-to-Market Recruiter",
      "url": "https://jobs.ashbyhq.com/Perplexity/4614796c-27b7-4b7f-8ccd-3711c99358d9"
-    },
-    {
-     "id": "4b5e02a8-6a94-494d-9d49-037f2cfc144d",
-     "title": "Member of Technical Staff (Senior QA Web Engineer)",
-     "url": "https://jobs.ashbyhq.com/Perplexity/4b5e02a8-6a94-494d-9d49-037f2cfc144d"
     },
     {
      "id": "4bab4560-68b4-44ec-8a5c-5a39216f2abb",
@@ -7892,11 +8675,6 @@
      "id": "4fba58de-a168-4948-9d82-a7d4b38f45f2",
      "title": "Applied AI Architect, Perplexity Computer",
      "url": "https://jobs.ashbyhq.com/Perplexity/4fba58de-a168-4948-9d82-a7d4b38f45f2"
-    },
-    {
-     "id": "5080dab5-7eb7-4cb2-9e2c-c61531fd3ad1",
-     "title": "Payroll Analyst",
-     "url": "https://jobs.ashbyhq.com/Perplexity/5080dab5-7eb7-4cb2-9e2c-c61531fd3ad1"
     },
     {
      "id": "5149f625-1c76-4ca1-b076-7b81ed23c758",
@@ -7937,11 +8715,6 @@
      "id": "69fd6a56-0050-44f7-9ed2-2c3a7320908d",
      "title": "Member of Technical Staff (Offensive Security Engineer)",
      "url": "https://jobs.ashbyhq.com/Perplexity/69fd6a56-0050-44f7-9ed2-2c3a7320908d"
-    },
-    {
-     "id": "6b2da750-51fb-4428-b682-fe2296d9aef7",
-     "title": "Customer Success Lead",
-     "url": "https://jobs.ashbyhq.com/Perplexity/6b2da750-51fb-4428-b682-fe2296d9aef7"
     },
     {
      "id": "6c9b3c71-85ba-47db-bce5-44fd9fa95d03",
@@ -8009,19 +8782,9 @@
      "url": "https://jobs.ashbyhq.com/Perplexity/7755eb0a-0f51-4286-b75e-591e44c741bc"
     },
     {
-     "id": "7795683f-6c5f-40cd-af2d-51294edddd4b",
-     "title": "Member of Technical Staff (Software Engineer, Backend Platform)",
-     "url": "https://jobs.ashbyhq.com/Perplexity/7795683f-6c5f-40cd-af2d-51294edddd4b"
-    },
-    {
      "id": "78675022-c4a7-41d2-9259-7c59be4de93c",
      "title": "Member of Technical Staff (Software Engineer, Design System)",
      "url": "https://jobs.ashbyhq.com/Perplexity/78675022-c4a7-41d2-9259-7c59be4de93c"
-    },
-    {
-     "id": "7ae341c4-411e-468c-bc26-bbdd8e55d388",
-     "title": "Web Designer",
-     "url": "https://jobs.ashbyhq.com/Perplexity/7ae341c4-411e-468c-bc26-bbdd8e55d388"
     },
     {
      "id": "7f3dc848-6e0b-4ad1-85bc-d24a30179b74",
@@ -8045,7 +8808,7 @@
     },
     {
      "id": "87344412-2db9-42e9-919b-cf18872be670",
-     "title": "Research & Development Site Lead (London)",
+     "title": "Research Site Lead (London)",
      "url": "https://jobs.ashbyhq.com/Perplexity/87344412-2db9-42e9-919b-cf18872be670"
     },
     {
@@ -8062,6 +8825,11 @@
      "id": "89750227-f7fe-4e9f-bcdd-eada353163fd",
      "title": "Member of Technical Staff (Search Core, Indexing & Data Pipeline Stream)",
      "url": "https://jobs.ashbyhq.com/Perplexity/89750227-f7fe-4e9f-bcdd-eada353163fd"
+    },
+    {
+     "id": "89c2706a-e39e-4731-9224-6646a753c77b",
+     "title": "Design Communications Editor",
+     "url": "https://jobs.ashbyhq.com/Perplexity/89c2706a-e39e-4731-9224-6646a753c77b"
     },
     {
      "id": "8a976851-9bef-4b07-8d36-567fa9540aef",
@@ -8139,6 +8907,11 @@
      "url": "https://jobs.ashbyhq.com/Perplexity/9e738c21-f2ab-49d7-b545-b519bb2cf8ae"
     },
     {
+     "id": "9f00b1f1-f32c-40ec-a513-bed3a3c6da8d",
+     "title": "Engineering Manager (Agent Engine)",
+     "url": "https://jobs.ashbyhq.com/Perplexity/9f00b1f1-f32c-40ec-a513-bed3a3c6da8d"
+    },
+    {
      "id": "9f9f7f1a-df07-4b40-8e2b-bcf453af6c85",
      "title": "Customer Marketing Manager",
      "url": "https://jobs.ashbyhq.com/Perplexity/9f9f7f1a-df07-4b40-8e2b-bcf453af6c85"
@@ -8149,6 +8922,11 @@
      "url": "https://jobs.ashbyhq.com/Perplexity/9ffca709-f4e1-40e7-81bf-270ff73c7a50"
     },
     {
+     "id": "a095d600-f2a8-456b-bfc5-a6767be0a90b",
+     "title": "Member of Technical Staff (AI Software Engineer, Agent Engine)",
+     "url": "https://jobs.ashbyhq.com/Perplexity/a095d600-f2a8-456b-bfc5-a6767be0a90b"
+    },
+    {
      "id": "a2c00e70-8d38-441a-8633-ff1dbfbc94ee",
      "title": "Engineering Manager (Agent Verticals)",
      "url": "https://jobs.ashbyhq.com/Perplexity/a2c00e70-8d38-441a-8633-ff1dbfbc94ee"
@@ -8157,11 +8935,6 @@
      "id": "a5316915-559e-4839-8ea7-cb3b16b090ed",
      "title": "Go-To-Market Compensation Lead",
      "url": "https://jobs.ashbyhq.com/Perplexity/a5316915-559e-4839-8ea7-cb3b16b090ed"
-    },
-    {
-     "id": "a5b97109-222d-49e1-b2ac-e101487a5ddd",
-     "title": "Business Development Representative",
-     "url": "https://jobs.ashbyhq.com/Perplexity/a5b97109-222d-49e1-b2ac-e101487a5ddd"
     },
     {
      "id": "a8c79425-eb48-40e0-8557-93460fa67097",
@@ -8197,6 +8970,11 @@
      "id": "b349ec0e-be02-47b0-8595-8de0dbb074c5",
      "title": "Growth Manager, Enterprise Lifecycle",
      "url": "https://jobs.ashbyhq.com/Perplexity/b349ec0e-be02-47b0-8595-8de0dbb074c5"
+    },
+    {
+     "id": "b36dddf5-83e6-465a-8009-01c32e284c44",
+     "title": "Member of Technical Staff (Software Engineer, Privacy)",
+     "url": "https://jobs.ashbyhq.com/Perplexity/b36dddf5-83e6-465a-8009-01c32e284c44"
     },
     {
      "id": "b85c4547-fa75-41a8-bd36-6f2c70117764",
@@ -8264,6 +9042,11 @@
      "url": "https://jobs.ashbyhq.com/Perplexity/daafcaba-cc39-487a-b941-d7a407753788"
     },
     {
+     "id": "db7270c8-3eeb-45aa-b759-b65b9638c4a0",
+     "title": "Member of Technical Staff (Software Engineer, AI Policy and Strategic Initiatives)",
+     "url": "https://jobs.ashbyhq.com/Perplexity/db7270c8-3eeb-45aa-b759-b65b9638c4a0"
+    },
+    {
      "id": "dd80ab52-34bd-42af-aa5e-6283b7e6c194",
      "title": "Member of Technical Staff (Backend/Infrastructure Engineer, Search)",
      "url": "https://jobs.ashbyhq.com/Perplexity/dd80ab52-34bd-42af-aa5e-6283b7e6c194"
@@ -8307,6 +9090,11 @@
      "id": "ebd5d9b3-39c4-498b-85a6-2f565e001d7e",
      "title": "Senior Editor",
      "url": "https://jobs.ashbyhq.com/Perplexity/ebd5d9b3-39c4-498b-85a6-2f565e001d7e"
+    },
+    {
+     "id": "ec527647-fa98-4a40-bd7b-531daceab188",
+     "title": "Member of Technical Staff (Software Engineer, Training Infrastructure)",
+     "url": "https://jobs.ashbyhq.com/Perplexity/ec527647-fa98-4a40-bd7b-531daceab188"
     },
     {
      "id": "ed4fb057-3f06-419a-8bb2-9c98f370d477",
@@ -8354,11 +9142,6 @@
      "url": "https://jobs.ashbyhq.com/Perplexity/f45ba174-7e99-4743-9d19-6e4d3e196458"
     },
     {
-     "id": "fb1815de-07d9-4933-8746-979dbcb00870",
-     "title": "AI Strategist, Legal",
-     "url": "https://jobs.ashbyhq.com/Perplexity/fb1815de-07d9-4933-8746-979dbcb00870"
-    },
-    {
      "id": "fbbd496b-1d14-4396-b31d-38fbea0dc666",
      "title": "Design Engineer, Growth & Marketing",
      "url": "https://jobs.ashbyhq.com/Perplexity/fbbd496b-1d14-4396-b31d-38fbea0dc666"
@@ -8372,20 +9155,15 @@
      "id": "fdc2ea75-c198-4a9e-9c0a-df835ed61ed0",
      "title": "Customer Success Manager",
      "url": "https://jobs.ashbyhq.com/Perplexity/fdc2ea75-c198-4a9e-9c0a-df835ed61ed0"
-    },
-    {
-     "id": "ffa25e26-9675-4ab1-bc98-325675879e1d",
-     "title": "Legal Response Specialist",
-     "url": "https://jobs.ashbyhq.com/Perplexity/ffa25e26-9675-4ab1-bc98-325675879e1d"
     }
    ],
-   "jobsHash": "738624828e0b9bab0272f9e2ebea7fef0302de52c4701ed37782b1554a0bb5a8"
+   "jobsHash": "2f47018981486e874578fcd34b2d9c9b6c76d9ea74dca7986c87bb170d924ae7"
   },
   "prometheus": {
-   "checkedAt": "2026-11-30T01:44:15+00:00"
+   "checkedAt": "2026-12-07T01:44:03+00:00"
   },
   "replit": {
-   "checkedAt": "2026-11-30T01:44:15+00:00",
+   "checkedAt": "2026-12-07T01:44:03+00:00",
    "jobs": [
     {
      "id": "0170f630-f7c9-4471-8d2f-8c55fb184206",
@@ -8423,11 +9201,6 @@
      "url": "https://jobs.ashbyhq.com/replit/2b296184-4ef9-4587-98ec-cd20f39e003e"
     },
     {
-     "id": "2b4e24d0-7410-4641-9618-77db328ed761",
-     "title": "Head of Corporate Affairs",
-     "url": "https://jobs.ashbyhq.com/replit/2b4e24d0-7410-4641-9618-77db328ed761"
-    },
-    {
      "id": "2c147ccb-2557-40f8-aab9-64422cef220c",
      "title": "Cohort 0",
      "url": "https://jobs.ashbyhq.com/replit/2c147ccb-2557-40f8-aab9-64422cef220c"
@@ -8448,19 +9221,19 @@
      "url": "https://jobs.ashbyhq.com/replit/4bba56f9-cf14-4140-83dd-eba1dea196e5"
     },
     {
-     "id": "4e64e46f-f69d-4454-89b6-bd27302a464d",
-     "title": "Support Engineer I (NYC, Weekend Shift)",
-     "url": "https://jobs.ashbyhq.com/replit/4e64e46f-f69d-4454-89b6-bd27302a464d"
-    },
-    {
      "id": "52bb2b5e-18b9-45bf-99a9-43310f556cf6",
-     "title": "VP, Communication",
+     "title": "VP, Communications",
      "url": "https://jobs.ashbyhq.com/replit/52bb2b5e-18b9-45bf-99a9-43310f556cf6"
     },
     {
      "id": "563751ea-cb0b-412e-ae07-c5638b87f81a",
      "title": "SOC Engineer",
      "url": "https://jobs.ashbyhq.com/replit/563751ea-cb0b-412e-ae07-c5638b87f81a"
+    },
+    {
+     "id": "57e21e51-3724-45d1-ba8b-2dd0be3b80eb",
+     "title": "Account Executive (Japan)",
+     "url": "https://jobs.ashbyhq.com/replit/57e21e51-3724-45d1-ba8b-2dd0be3b80eb"
     },
     {
      "id": "61cfbcb7-cd1e-49ab-82a1-e93c3962e343",
@@ -8471,6 +9244,11 @@
      "id": "659a8e1e-69ba-44c0-a632-96665051a3e8",
      "title": "Senior Software Engineer, Compute Platform",
      "url": "https://jobs.ashbyhq.com/replit/659a8e1e-69ba-44c0-a632-96665051a3e8"
+    },
+    {
+     "id": "673adeda-0d98-47a2-b737-071b2382d86b",
+     "title": "Senior Field & Event Marketing Manager",
+     "url": "https://jobs.ashbyhq.com/replit/673adeda-0d98-47a2-b737-071b2382d86b"
     },
     {
      "id": "7257790d-069f-4803-877f-d1d60f60cd5b",
@@ -8503,14 +9281,14 @@
      "url": "https://jobs.ashbyhq.com/replit/8027a0f4-4837-4e49-a4dd-8ad1bde23277"
     },
     {
-     "id": "88119b4c-3782-455b-a6fa-b002210c714b",
-     "title": "Strategic Finance",
-     "url": "https://jobs.ashbyhq.com/replit/88119b4c-3782-455b-a6fa-b002210c714b"
-    },
-    {
      "id": "8b638123-4596-4eba-b240-cf526392a20d",
      "title": "Program Manager, Office of the CEO (PMO)",
      "url": "https://jobs.ashbyhq.com/replit/8b638123-4596-4eba-b240-cf526392a20d"
+    },
+    {
+     "id": "8dd168e2-fba0-4e59-be11-f441ede2aca3",
+     "title": "Cloud Marketplace Lead",
+     "url": "https://jobs.ashbyhq.com/replit/8dd168e2-fba0-4e59-be11-f441ede2aca3"
     },
     {
      "id": "951e0ebb-a957-45fa-8763-d56ba46750b4",
@@ -8518,19 +9296,14 @@
      "url": "https://jobs.ashbyhq.com/replit/951e0ebb-a957-45fa-8763-d56ba46750b4"
     },
     {
-     "id": "9a56d0ac-db44-4dc1-b960-2364557bf4c8",
-     "title": "Forward Deployed Engineer",
-     "url": "https://jobs.ashbyhq.com/replit/9a56d0ac-db44-4dc1-b960-2364557bf4c8"
-    },
-    {
-     "id": "9b211cc2-dcb2-4902-b84f-a5a2d5d0705f",
-     "title": "Business Operations Analyst",
-     "url": "https://jobs.ashbyhq.com/replit/9b211cc2-dcb2-4902-b84f-a5a2d5d0705f"
-    },
-    {
      "id": "a8aa0921-38e1-4015-bb95-a08b090e218e",
      "title": "Chief of Staff, Office of the President",
      "url": "https://jobs.ashbyhq.com/replit/a8aa0921-38e1-4015-bb95-a08b090e218e"
+    },
+    {
+     "id": "a99c17cf-656d-4f5c-a60f-35865a9999f5",
+     "title": "Director of Strategic Finance",
+     "url": "https://jobs.ashbyhq.com/replit/a99c17cf-656d-4f5c-a60f-35865a9999f5"
     },
     {
      "id": "b7f12834-78d2-424d-bf83-0c942815fbf7",
@@ -8538,14 +9311,14 @@
      "url": "https://jobs.ashbyhq.com/replit/b7f12834-78d2-424d-bf83-0c942815fbf7"
     },
     {
+     "id": "c50edb81-0acd-40e1-85f5-2bc41fc99b26",
+     "title": "Managing Director, National Security (MDNS)",
+     "url": "https://jobs.ashbyhq.com/replit/c50edb81-0acd-40e1-85f5-2bc41fc99b26"
+    },
+    {
      "id": "de941de4-b0f2-4de8-a018-af667c67f33e",
      "title": "Security Engineer - Incident Response",
      "url": "https://jobs.ashbyhq.com/replit/de941de4-b0f2-4de8-a018-af667c67f33e"
-    },
-    {
-     "id": "df65b94a-2273-4e65-aead-fac409839e30",
-     "title": "Premium Support Engineer (London, Weekend)",
-     "url": "https://jobs.ashbyhq.com/replit/df65b94a-2273-4e65-aead-fac409839e30"
     },
     {
      "id": "df7b6d30-9da1-4ace-8121-17c2aa55aa6f",
@@ -8574,20 +9347,20 @@
     },
     {
      "id": "fa9ee306-7e2b-4d94-87d1-0db292102f03",
-     "title": "Senior / Staff Software Engineer, Connectors Platform",
+     "title": "Senior Staff Software Engineer, Connectors Platform",
      "url": "https://jobs.ashbyhq.com/replit/fa9ee306-7e2b-4d94-87d1-0db292102f03"
     }
    ],
-   "jobsHash": "6c3858399c9a287dc5e5877129baea7052f1423e065533657540730eab43364e",
+   "jobsHash": "5535d6738edd83d4ef143282b4103b2e7e311589cc367f05cfc7d6959ad2c5d5",
    "pages": {
-    "/": "69e06340927384e10286f796536531af8822187c32c7bd38530f5ec263108713",
-    "/blog": "3150308634676c81a82e08be7d803f4e4755583b145d05a7353dbf4a8969ff1b",
-    "/news": "4d08c8962e7a2271d46bca0f28b7ec3fd7a71645bc45a2c9400c97eb891c4a4e"
+    "/": "ab4e074146b2dc82014731c8086697d06dc73110bd83e0c6b8ff61a7feca035c",
+    "/blog": "228939dbaf9352a4b21cde7f956388f0c090054ecea46f69a3f4db9b252e4fd2",
+    "/news": "d1499191eede6f6ab18f343cf3134470c23fa04d03304d2393ca52dba688c26b"
    },
-   "siteHash": "297799f1934e2c299f477800bdf13e118b1aa05e725aaa1c8b70fa85e0be3515"
+   "siteHash": "f39d8c76db50cfc07e99437736d62637cc176e2531da22ec96918f17052c29cb"
   },
   "serval": {
-   "checkedAt": "2026-11-30T01:44:15+00:00",
+   "checkedAt": "2026-12-07T01:44:03+00:00",
    "jobs": [
     {
      "id": "049d164a-2eb0-4d60-8246-4734acdd63a4",
@@ -8675,6 +9448,11 @@
      "url": "https://jobs.ashbyhq.com/Serval/481f5e84-6746-4b0d-9a99-4029bd4c2433"
     },
     {
+     "id": "493b82f7-6800-4dc7-a76f-3e77f46dd2c2",
+     "title": "Technical Product Marketing Manager",
+     "url": "https://jobs.ashbyhq.com/Serval/493b82f7-6800-4dc7-a76f-3e77f46dd2c2"
+    },
+    {
      "id": "4b02e4b1-8d45-4c14-84b9-960f015ad26b",
      "title": "Head of Associate AE",
      "url": "https://jobs.ashbyhq.com/Serval/4b02e4b1-8d45-4c14-84b9-960f015ad26b"
@@ -8695,9 +9473,19 @@
      "url": "https://jobs.ashbyhq.com/Serval/5d3e213d-cdda-458e-a57f-b39ab1cb7456"
     },
     {
+     "id": "6f331c60-0783-4198-935f-6fd3412b4bee",
+     "title": "Senior Events Marketing Manager",
+     "url": "https://jobs.ashbyhq.com/Serval/6f331c60-0783-4198-935f-6fd3412b4bee"
+    },
+    {
      "id": "711af20c-774f-4443-9ab5-acfead236a57",
-     "title": "Head of Sales Enablement",
+     "title": "Head of GTM Enablement",
      "url": "https://jobs.ashbyhq.com/Serval/711af20c-774f-4443-9ab5-acfead236a57"
+    },
+    {
+     "id": "711eef74-d8ce-4984-80a3-3c46c4bd5879",
+     "title": "Founding Solutions Engineer, EMEA",
+     "url": "https://jobs.ashbyhq.com/Serval/711eef74-d8ce-4984-80a3-3c46c4bd5879"
     },
     {
      "id": "77514f30-6a54-4bb3-b9aa-28b86f6ce7c6",
@@ -8748,11 +9536,6 @@
      "id": "8944b337-5096-4688-a52b-31cd45b33973",
      "title": "Account Executive, Enterprise - West",
      "url": "https://jobs.ashbyhq.com/Serval/8944b337-5096-4688-a52b-31cd45b33973"
-    },
-    {
-     "id": "89c7520c-5979-4104-9024-f8c53a15ec1d",
-     "title": "Revenue and Technical Accounting Manager",
-     "url": "https://jobs.ashbyhq.com/Serval/89c7520c-5979-4104-9024-f8c53a15ec1d"
     },
     {
      "id": "8a678686-1369-4961-ae07-f20963cbec10",
@@ -8935,10 +9718,10 @@
      "url": "https://jobs.ashbyhq.com/Serval/f92f599e-cae0-49f9-aa03-5b2672e35134"
     }
    ],
-   "jobsHash": "8bc6e630bbca76a71e411ba2b5539321e3e8a0220af4b3abaa109a089371e5af"
+   "jobsHash": "65e8b93754dc6e1c5a03300d21d1eccf692fa80f957be8df24f53e7ad23aac93"
   },
   "temporal": {
-   "checkedAt": "2026-11-30T01:44:15+00:00",
+   "checkedAt": "2026-12-07T01:44:03+00:00",
    "jobs": [
     {
      "id": "011bf96a-0e14-4b61-9fb9-b19ef6705a71",
@@ -8949,6 +9732,11 @@
      "id": "01e59346-2cf2-4123-8df1-c8a486eced72",
      "title": "Staff Product Manager, Self-Hosted and Connected Temporal",
      "url": "https://jobs.ashbyhq.com/temporal/01e59346-2cf2-4123-8df1-c8a486eced72"
+    },
+    {
+     "id": "03123815-8acd-4d4c-9e4e-e3c82f977f1e",
+     "title": "Senior Account Executive, New Logo",
+     "url": "https://jobs.ashbyhq.com/temporal/03123815-8acd-4d4c-9e4e-e3c82f977f1e"
     },
     {
      "id": "05507d71-51c9-455c-80b4-2da9699a0e77",
@@ -8964,6 +9752,11 @@
      "id": "0b03268c-92ba-4092-9eec-05eb16e41b95",
      "title": "Staff Solutions Architect, Majors",
      "url": "https://jobs.ashbyhq.com/temporal/0b03268c-92ba-4092-9eec-05eb16e41b95"
+    },
+    {
+     "id": "0f368e95-bd64-45ab-b72d-2e77d469cc0e",
+     "title": "Staff Product Manager, Agent Actions & Policy",
+     "url": "https://jobs.ashbyhq.com/temporal/0f368e95-bd64-45ab-b72d-2e77d469cc0e"
     },
     {
      "id": "15bf95f9-4589-42cf-b853-1f624aef77f2",
@@ -9051,6 +9844,11 @@
      "url": "https://jobs.ashbyhq.com/temporal/41c539a1-6ba5-41ad-925d-f2f2579b2acf"
     },
     {
+     "id": "44c87933-77b8-4f8b-af31-85fadd2bd611",
+     "title": "Senior Recruiter, APJ",
+     "url": "https://jobs.ashbyhq.com/temporal/44c87933-77b8-4f8b-af31-85fadd2bd611"
+    },
+    {
      "id": "4ee99986-77ad-4113-8058-891d5cc7284a",
      "title": "Staff Software Engineer, AI Foundations (Agent Optimization)",
      "url": "https://jobs.ashbyhq.com/temporal/4ee99986-77ad-4113-8058-891d5cc7284a"
@@ -9061,9 +9859,19 @@
      "url": "https://jobs.ashbyhq.com/temporal/4fb93fe2-4784-4ef9-89bd-eee7d737b2dc"
     },
     {
+     "id": "524e7348-28bd-424e-910e-fa6bd2e6d34c",
+     "title": "Senior Platform Architect, US",
+     "url": "https://jobs.ashbyhq.com/temporal/524e7348-28bd-424e-910e-fa6bd2e6d34c"
+    },
+    {
      "id": "5858d6cf-1445-4a03-b057-a9c8526f6d48",
      "title": "Senior Account Executive, Majors",
      "url": "https://jobs.ashbyhq.com/temporal/5858d6cf-1445-4a03-b057-a9c8526f6d48"
+    },
+    {
+     "id": "58be355a-2a80-427f-9e70-e9233cabdc80",
+     "title": "Staff Product Manager, Model Routing & Inference",
+     "url": "https://jobs.ashbyhq.com/temporal/58be355a-2a80-427f-9e70-e9233cabdc80"
     },
     {
      "id": "59a58e6a-d082-4b85-98f6-8dd069e26ae4",
@@ -9072,7 +9880,7 @@
     },
     {
      "id": "5a07f642-b790-4511-b637-2e81e16399aa",
-     "title": "Account Executive, Commercial New Logo",
+     "title": "Account Executive, Commercial",
      "url": "https://jobs.ashbyhq.com/temporal/5a07f642-b790-4511-b637-2e81e16399aa"
     },
     {
@@ -9089,6 +9897,11 @@
      "id": "6b0416b1-50f7-45ad-af1b-5e49826bd446",
      "title": "Business Development Representative, APJ",
      "url": "https://jobs.ashbyhq.com/temporal/6b0416b1-50f7-45ad-af1b-5e49826bd446"
+    },
+    {
+     "id": "6b4e4186-d480-4e8d-8897-c068b7240d82",
+     "title": "Manager, Solutions Architecture",
+     "url": "https://jobs.ashbyhq.com/temporal/6b4e4186-d480-4e8d-8897-c068b7240d82"
     },
     {
      "id": "6fd7a6ed-c023-4620-9b37-76936178aab5",
@@ -9116,6 +9929,11 @@
      "url": "https://jobs.ashbyhq.com/temporal/7592248c-719a-485c-a1a9-9285f99ed56b"
     },
     {
+     "id": "797b2b7c-a7f6-4a9a-a092-232ed6dacc53",
+     "title": "Sales Director, CEMEA",
+     "url": "https://jobs.ashbyhq.com/temporal/797b2b7c-a7f6-4a9a-a092-232ed6dacc53"
+    },
+    {
      "id": "7a1e439c-c349-4cd4-8490-6e22a62005bf",
      "title": "Senior Professional Services Engineer",
      "url": "https://jobs.ashbyhq.com/temporal/7a1e439c-c349-4cd4-8490-6e22a62005bf"
@@ -9134,11 +9952,6 @@
      "id": "81cc8698-59f8-418a-85fd-1fc154b33ee4",
      "title": "Software Engineer II, Open Source Server",
      "url": "https://jobs.ashbyhq.com/temporal/81cc8698-59f8-418a-85fd-1fc154b33ee4"
-    },
-    {
-     "id": "823d280d-e52e-4671-9d34-14011ef7fe16",
-     "title": "Field Marketing Manager, ASEAN",
-     "url": "https://jobs.ashbyhq.com/temporal/823d280d-e52e-4671-9d34-14011ef7fe16"
     },
     {
      "id": "848e27dc-9f47-40ea-8608-172885a8a1d9",
@@ -9161,11 +9974,6 @@
      "url": "https://jobs.ashbyhq.com/temporal/8a65908d-4f38-4b19-a0ed-453904180469"
     },
     {
-     "id": "8d2a0d16-0610-4337-93d0-243adcc4e4be",
-     "title": "Senior Data Scientist",
-     "url": "https://jobs.ashbyhq.com/temporal/8d2a0d16-0610-4337-93d0-243adcc4e4be"
-    },
-    {
      "id": "8d36eacb-61cf-466d-ba9a-d5849d3312eb",
      "title": "Senior Account Executive, New Logo",
      "url": "https://jobs.ashbyhq.com/temporal/8d36eacb-61cf-466d-ba9a-d5849d3312eb"
@@ -9176,14 +9984,14 @@
      "url": "https://jobs.ashbyhq.com/temporal/90a1c1f4-9fc6-490c-95d4-08aa1c57178e"
     },
     {
-     "id": "915faccb-5bf1-4a1c-9a2d-ccad28fd48f7",
-     "title": "Senior Developer Success Engineer",
-     "url": "https://jobs.ashbyhq.com/temporal/915faccb-5bf1-4a1c-9a2d-ccad28fd48f7"
-    },
-    {
      "id": "99b2768c-0ce0-425b-84a4-de0fa400c18b",
      "title": "Business Development Representative, EMEA",
      "url": "https://jobs.ashbyhq.com/temporal/99b2768c-0ce0-425b-84a4-de0fa400c18b"
+    },
+    {
+     "id": "9f141e4a-ff92-4b3a-8cce-93520d2c4114",
+     "title": "Senior Account Executive, Growth - Australia",
+     "url": "https://jobs.ashbyhq.com/temporal/9f141e4a-ff92-4b3a-8cce-93520d2c4114"
     },
     {
      "id": "9fdeb012-fe33-4ef7-8ea3-6e76b0ebfdd4",
@@ -9231,6 +10039,11 @@
      "url": "https://jobs.ashbyhq.com/temporal/a6db83c0-46c3-415c-8161-621a77781d38"
     },
     {
+     "id": "ac5ef34f-98d9-4135-b1fd-697f8563a777",
+     "title": "Senior Manager, Enterprise Developer Advocacy",
+     "url": "https://jobs.ashbyhq.com/temporal/ac5ef34f-98d9-4135-b1fd-697f8563a777"
+    },
+    {
      "id": "af8d1e25-14b1-476d-a079-0d72cc5fdcd8",
      "title": "Senior Software Engineer, Reliability",
      "url": "https://jobs.ashbyhq.com/temporal/af8d1e25-14b1-476d-a079-0d72cc5fdcd8"
@@ -9249,11 +10062,6 @@
      "id": "b734b636-e3fc-45ac-8eb9-e34d7d4812ad",
      "title": "Executive Assistant, Marketing",
      "url": "https://jobs.ashbyhq.com/temporal/b734b636-e3fc-45ac-8eb9-e34d7d4812ad"
-    },
-    {
-     "id": "b8e8ea05-cb08-4d30-9c5e-63339611719c",
-     "title": "Director, EMEA Sales Operations",
-     "url": "https://jobs.ashbyhq.com/temporal/b8e8ea05-cb08-4d30-9c5e-63339611719c"
     },
     {
      "id": "c07bba44-5506-4b5b-a0e0-5367a18afe29",
@@ -9279,6 +10087,11 @@
      "id": "ccc3148c-fde1-4b22-bf5b-fd74a0f95c1d",
      "title": "Senior Engineering Manager, Observability Engineering",
      "url": "https://jobs.ashbyhq.com/temporal/ccc3148c-fde1-4b22-bf5b-fd74a0f95c1d"
+    },
+    {
+     "id": "ccdfac80-07eb-4796-8442-dd9639e3d415",
+     "title": "Staff Software Engineer, Benchmarking",
+     "url": "https://jobs.ashbyhq.com/temporal/ccdfac80-07eb-4796-8442-dd9639e3d415"
     },
     {
      "id": "ceb3ae3d-3a72-4067-b13d-44350a143195",
@@ -9381,9 +10194,9 @@
      "url": "https://jobs.ashbyhq.com/temporal/fc3931d3-b259-4a22-91f5-d5a16751ecbc"
     },
     {
-     "id": "fce51aaa-d5c9-4101-bc28-60bad04567fb",
-     "title": "Senior Manager, Partnerships EMEA",
-     "url": "https://jobs.ashbyhq.com/temporal/fce51aaa-d5c9-4101-bc28-60bad04567fb"
+     "id": "fe3c3ac8-fa60-421c-a58f-97337480605b",
+     "title": "Director, Solutions Architecture",
+     "url": "https://jobs.ashbyhq.com/temporal/fe3c3ac8-fa60-421c-a58f-97337480605b"
     },
     {
      "id": "ff415b01-7753-4d32-a0f8-2a530caf0151",
@@ -9391,15 +10204,20 @@
      "url": "https://jobs.ashbyhq.com/temporal/ff415b01-7753-4d32-a0f8-2a530caf0151"
     }
    ],
-   "jobsHash": "ba3e4e5b479017d7828e6aea4fad06d70fa2853b9e84f13a42b833c8aa6ac232"
+   "jobsHash": "cfa7a71879f60790acd7321cfa27cfa70e3dcad6d0da7ac44c0d52c72188a35f"
   },
   "vanta": {
-   "checkedAt": "2026-11-30T01:44:15+00:00",
+   "checkedAt": "2026-12-07T01:44:03+00:00",
    "jobs": [
     {
      "id": "00e1dec2-f1a9-40ca-88d2-ff175a63b54d",
      "title": "Customer Success Manager, Upmarket - EMEA",
      "url": "https://jobs.ashbyhq.com/vanta/00e1dec2-f1a9-40ca-88d2-ff175a63b54d"
+    },
+    {
+     "id": "034d22e8-523e-4bc8-b6b4-13df39e2ea54",
+     "title": "Product Marketing Manager, Technical",
+     "url": "https://jobs.ashbyhq.com/vanta/034d22e8-523e-4bc8-b6b4-13df39e2ea54"
     },
     {
      "id": "06fbe631-946a-4628-a3f8-9d5d523b9fb2",
@@ -9447,29 +10265,14 @@
      "url": "https://jobs.ashbyhq.com/vanta/19837d21-971e-4b9d-b078-320895fae28a"
     },
     {
-     "id": "1d927532-02f2-45dc-a0b8-3d4242dcc38b",
-     "title": "Account Executive, Growth - Benelux",
-     "url": "https://jobs.ashbyhq.com/vanta/1d927532-02f2-45dc-a0b8-3d4242dcc38b"
-    },
-    {
      "id": "1df5ae9f-4bd2-4f9c-a4e3-55c2970a6383",
      "title": "Account Executive, Early Stage - UK&I",
      "url": "https://jobs.ashbyhq.com/vanta/1df5ae9f-4bd2-4f9c-a4e3-55c2970a6383"
     },
     {
-     "id": "20d2c9aa-19da-4370-9378-491312f6f98a",
-     "title": "Director of Product, Governance & Compliance",
-     "url": "https://jobs.ashbyhq.com/vanta/20d2c9aa-19da-4370-9378-491312f6f98a"
-    },
-    {
      "id": "29e92503-fecf-4ac4-9de7-683390fb74c6",
      "title": "Program Manager, Digital Customer Success",
      "url": "https://jobs.ashbyhq.com/vanta/29e92503-fecf-4ac4-9de7-683390fb74c6"
-    },
-    {
-     "id": "31cdf07c-21ab-460c-912e-f288dc38090e",
-     "title": "Staff Software Engineer, AI and Data Risk",
-     "url": "https://jobs.ashbyhq.com/vanta/31cdf07c-21ab-460c-912e-f288dc38090e"
     },
     {
      "id": "362c9919-80c9-4c54-8f38-205b48000840",
@@ -9537,6 +10340,11 @@
      "url": "https://jobs.ashbyhq.com/vanta/7816b5fe-e916-43b8-9200-d0d45298ba9f"
     },
     {
+     "id": "7bdf410b-882e-4795-844b-44bc751a3ab2",
+     "title": "Account Executive, Early Stage - DACH",
+     "url": "https://jobs.ashbyhq.com/vanta/7bdf410b-882e-4795-844b-44bc751a3ab2"
+    },
+    {
      "id": "7d5ac715-c4ba-45d5-a390-665a93f618cd",
      "title": "Business Development Representative, DACH",
      "url": "https://jobs.ashbyhq.com/vanta/7d5ac715-c4ba-45d5-a390-665a93f618cd"
@@ -9602,16 +10410,6 @@
      "url": "https://jobs.ashbyhq.com/vanta/b6122b6f-1f9f-45d0-8665-b1a7e89637ef"
     },
     {
-     "id": "b64b6e72-7c71-446f-b6ce-662330b910e8",
-     "title": "GTM Program Manager, Revenue Onboarding",
-     "url": "https://jobs.ashbyhq.com/vanta/b64b6e72-7c71-446f-b6ce-662330b910e8"
-    },
-    {
-     "id": "bbaea4cf-1439-4996-b7b1-c10425413c3f",
-     "title": "Senior Fullstack Software Engineer, Risk",
-     "url": "https://jobs.ashbyhq.com/vanta/bbaea4cf-1439-4996-b7b1-c10425413c3f"
-    },
-    {
      "id": "bcdcc8fc-a277-43c3-98f5-2b0e536f28b2",
      "title": "Senior Software Engineer, AI Developer Experience",
      "url": "https://jobs.ashbyhq.com/vanta/bcdcc8fc-a277-43c3-98f5-2b0e536f28b2"
@@ -9657,11 +10455,6 @@
      "url": "https://jobs.ashbyhq.com/vanta/e4e1f472-5113-4cd0-b8f9-dd10af087f5d"
     },
     {
-     "id": "e7370d8b-259e-402b-b494-20a0f963b215",
-     "title": "Executive Creative Director",
-     "url": "https://jobs.ashbyhq.com/vanta/e7370d8b-259e-402b-b494-20a0f963b215"
-    },
-    {
      "id": "e8ed04e4-28ab-4108-95da-6282e9d6bf86",
      "title": "Staff Software Engineer, Program Structure & Trust",
      "url": "https://jobs.ashbyhq.com/vanta/e8ed04e4-28ab-4108-95da-6282e9d6bf86"
@@ -9677,19 +10470,9 @@
      "url": "https://jobs.ashbyhq.com/vanta/ecdf2c04-47a5-4360-a664-4341b9b355ce"
     },
     {
-     "id": "ee1f63bd-c72e-4e71-9011-b9b4560dbfe7",
-     "title": "Engineering Manager, Customer Trust - Canada",
-     "url": "https://jobs.ashbyhq.com/vanta/ee1f63bd-c72e-4e71-9011-b9b4560dbfe7"
-    },
-    {
      "id": "ef741fff-829e-4a9b-bca3-932f414db957",
      "title": "Account Executive, Enterprise",
      "url": "https://jobs.ashbyhq.com/vanta/ef741fff-829e-4a9b-bca3-932f414db957"
-    },
-    {
-     "id": "f19964fc-3df1-4ffd-bac2-0deedb1266a2",
-     "title": "Engineering Manager, Customer Trust",
-     "url": "https://jobs.ashbyhq.com/vanta/f19964fc-3df1-4ffd-bac2-0deedb1266a2"
     },
     {
      "id": "f4be1821-a392-47e3-8bfa-385712892f9c",
@@ -9697,20 +10480,25 @@
      "url": "https://jobs.ashbyhq.com/vanta/f4be1821-a392-47e3-8bfa-385712892f9c"
     },
     {
+     "id": "f838a661-b40f-4830-b063-5b54c7a1061b",
+     "title": "Group Product Marketing Manager, Enterprise",
+     "url": "https://jobs.ashbyhq.com/vanta/f838a661-b40f-4830-b063-5b54c7a1061b"
+    },
+    {
      "id": "ffc75064-fbdc-4cd1-bf0e-a4ace20dce81",
      "title": "Account Executive, Early Stage",
      "url": "https://jobs.ashbyhq.com/vanta/ffc75064-fbdc-4cd1-bf0e-a4ace20dce81"
     }
    ],
-   "jobsHash": "0dca9586950f55661b75d1f592e679149ac144cd035930138338587c3cdfd295",
+   "jobsHash": "13c536f27658878cd0d1ef271f4b57db7e680f348514a6beee24a740df9fe660",
    "pages": {
     "/": "809e5754ad305e7fd1f157cefa803bec53f3a0639dadb0ce291852b7baccc419",
-    "/blog": "13362e78eb188cd7057ebdd699b1775c5fb3f3dc9fb4a0bbdb5a262251c00768"
+    "/blog": "dfc0cf0f3b2ccc9818466a005390e594184f25baa51e0d17b45b2f3552e4837b"
    },
-   "siteHash": "315c81ac164c437578975b5c113fc9341c08141480798993ce156339b175ccb4"
+   "siteHash": "89fe620735471ab4cd3d9e970667664e2a400d5f4b28a9752b1431524b66a83a"
   },
   "vercel": {
-   "checkedAt": "2026-11-30T01:44:15+00:00",
+   "checkedAt": "2026-12-07T01:44:03+00:00",
    "jobs": [
     {
      "id": "5039945004",
@@ -9756,11 +10544,6 @@
      "id": "5686511004",
      "title": "Recruiting Coordinator (Contract)",
      "url": "https://job-boards.greenhouse.io/vercel/jobs/5686511004"
-    },
-    {
-     "id": "5691965004",
-     "title": "Senior Legal Counsel, Product",
-     "url": "https://job-boards.greenhouse.io/vercel/jobs/5691965004"
     },
     {
      "id": "5732855004",
@@ -9828,11 +10611,6 @@
      "url": "https://job-boards.greenhouse.io/vercel/jobs/6011904004"
     },
     {
-     "id": "6090854004",
-     "title": "Senior HR Business Partner, G&A",
-     "url": "https://job-boards.greenhouse.io/vercel/jobs/6090854004"
-    },
-    {
      "id": "6093255004",
      "title": "Security Software Engineer, IAM",
      "url": "https://job-boards.greenhouse.io/vercel/jobs/6093255004"
@@ -9868,11 +10646,6 @@
      "url": "https://job-boards.greenhouse.io/vercel/jobs/6111005004"
     },
     {
-     "id": "6111332004",
-     "title": "Security Software Engineer, Detection & Response",
-     "url": "https://job-boards.greenhouse.io/vercel/jobs/6111332004"
-    },
-    {
      "id": "6112845004",
      "title": "Senior Technical Account Manager",
      "url": "https://job-boards.greenhouse.io/vercel/jobs/6112845004"
@@ -9903,11 +10676,6 @@
      "url": "https://job-boards.greenhouse.io/vercel/jobs/6121381004"
     },
     {
-     "id": "6122437004",
-     "title": "DevRel Engineer, Agentic Infrastructure",
-     "url": "https://job-boards.greenhouse.io/vercel/jobs/6122437004"
-    },
-    {
      "id": "6122619004",
      "title": "Senior Integrated Campaigns Manager",
      "url": "https://job-boards.greenhouse.io/vercel/jobs/6122619004"
@@ -9933,11 +10701,6 @@
      "url": "https://job-boards.greenhouse.io/vercel/jobs/6137983004"
     },
     {
-     "id": "6142959004",
-     "title": "Senior Deal Desk Analyst",
-     "url": "https://job-boards.greenhouse.io/vercel/jobs/6142959004"
-    },
-    {
      "id": "6147956004",
      "title": "Product Manager, Observability",
      "url": "https://job-boards.greenhouse.io/vercel/jobs/6147956004"
@@ -9946,6 +10709,11 @@
      "id": "6150691004",
      "title": "Software Engineer, Runtimes",
      "url": "https://job-boards.greenhouse.io/vercel/jobs/6150691004"
+    },
+    {
+     "id": "6179794004",
+     "title": "IT Operations Engineer",
+     "url": "https://job-boards.greenhouse.io/vercel/jobs/6179794004"
     },
     {
      "id": "6188894004",
@@ -9994,18 +10762,13 @@
     },
     {
      "id": "6207796004",
-     "title": "Software Engineer, Scheduled Tasks",
+     "title": "Software Engineer, Tasks",
      "url": "https://job-boards.greenhouse.io/vercel/jobs/6207796004"
     },
     {
      "id": "6208037004",
      "title": "Machine Learning Engineer, Trust & Safety",
      "url": "https://job-boards.greenhouse.io/vercel/jobs/6208037004"
-    },
-    {
-     "id": "6209001004",
-     "title": "Product Manager, Compute",
-     "url": "https://job-boards.greenhouse.io/vercel/jobs/6209001004"
     },
     {
      "id": "6209044004",
@@ -10051,11 +10814,6 @@
      "id": "6231535004",
      "title": "Member of Technical Staff, Financial Data",
      "url": "https://job-boards.greenhouse.io/vercel/jobs/6231535004"
-    },
-    {
-     "id": "6231540004",
-     "title": "Community Manager, Experiential Marketing",
-     "url": "https://job-boards.greenhouse.io/vercel/jobs/6231540004"
     },
     {
      "id": "6231864004",
@@ -10136,18 +10894,28 @@
      "id": "6270483004",
      "title": "Developer Experiences Manager",
      "url": "https://job-boards.greenhouse.io/vercel/jobs/6270483004"
+    },
+    {
+     "id": "6273062004",
+     "title": "Security Software Engineer, Detection & Response",
+     "url": "https://job-boards.greenhouse.io/vercel/jobs/6273062004"
+    },
+    {
+     "id": "6280828004",
+     "title": "Marketing Operations Manager",
+     "url": "https://job-boards.greenhouse.io/vercel/jobs/6280828004"
     }
    ],
-   "jobsHash": "a2abb6127e0ee9740793164d79a1eefd8023aaf86d3ff55969d3444a6f860882",
+   "jobsHash": "f2766e20448d1c5cce246c59fc434e8fe3818b70d950076c8ed20fbcdd010cdf",
    "pages": {
     "/": "bdbd1f22e00f5bed4572d2a413e0c332c5147c649b059df1768a424f8c0643c6",
-    "/blog": "4e5751f5e198c6ec10cb3aa908c88eb808ba1608118aa75d50403c691692dfb2",
+    "/blog": "c13486a4197564a42f789c998c6ec8adec304f4b52766c9f95268d4eb852e806",
     "/news": "2b18449d81e8e7a400458b566fee20ce709804d91fac5e7707837feb6f5082ad"
    },
-   "siteHash": "e556794e65af1b1dfdbd72a0a3e50407874c51fcd98d7c1f164c10fbe70a4195"
+   "siteHash": "47e7082ad134ca1d7385f55f4531074591f83bee8fcaf8e7a6a0d535c83d8833"
   },
   "wiz-google-cloud": {
-   "checkedAt": "2026-11-30T01:44:15+00:00",
+   "checkedAt": "2026-12-07T01:44:03+00:00",
    "jobs": [
     {
      "id": "4004237006",
@@ -10205,6 +10973,11 @@
      "url": "https://www.wiz.io/careers/job/4615172006/:title?gh_jid=4615172006"
     },
     {
+     "id": "4615184006",
+     "title": "DevOps Engineer (NYC)",
+     "url": "https://www.wiz.io/careers/job/4615184006/:title?gh_jid=4615184006"
+    },
+    {
      "id": "4615211006",
      "title": "Expert Backend Engineer",
      "url": "https://www.wiz.io/careers/job/4615211006/:title?gh_jid=4615211006"
@@ -10251,8 +11024,13 @@
     },
     {
      "id": "4650548006",
-     "title": "Software Engineer \u2013 CTO Office",
+     "title": "Software Engineer - CTO Office",
      "url": "https://www.wiz.io/careers/job/4650548006/:title?gh_jid=4650548006"
+    },
+    {
+     "id": "4663668006",
+     "title": "Enterprise Account Executive",
+     "url": "https://www.wiz.io/careers/job/4663668006/:title?gh_jid=4663668006"
     },
     {
      "id": "4665302006",
@@ -10385,19 +11163,9 @@
      "url": "https://www.wiz.io/careers/job/4704415006/:title?gh_jid=4704415006"
     },
     {
-     "id": "4704419006",
-     "title": "Regional Partner Manager - Distribution Alliances",
-     "url": "https://www.wiz.io/careers/job/4704419006/:title?gh_jid=4704419006"
-    },
-    {
      "id": "4704730006",
      "title": "Security Engineer - Product",
      "url": "https://www.wiz.io/careers/job/4704730006/:title?gh_jid=4704730006"
-    },
-    {
-     "id": "4705999006",
-     "title": "Senior Technical Account Manager - Public Sector",
-     "url": "https://www.wiz.io/careers/job/4705999006/:title?gh_jid=4705999006"
     },
     {
      "id": "4707177006",
@@ -10423,11 +11191,6 @@
      "id": "4707600006",
      "title": "Threat Researcher",
      "url": "https://www.wiz.io/careers/job/4707600006/:title?gh_jid=4707600006"
-    },
-    {
-     "id": "4708704006",
-     "title": "Technical Product Expert - US Public Sector (East Coast)",
-     "url": "https://www.wiz.io/careers/job/4708704006/:title?gh_jid=4708704006"
     },
     {
      "id": "4709064006",
@@ -10485,11 +11248,6 @@
      "url": "https://www.wiz.io/careers/job/4715501006/:title?gh_jid=4715501006"
     },
     {
-     "id": "4717023006",
-     "title": "Partner Solutions Architect - MSP",
-     "url": "https://www.wiz.io/careers/job/4717023006/:title?gh_jid=4717023006"
-    },
-    {
      "id": "4717024006",
      "title": "Partner Solutions Architect - MSP",
      "url": "https://www.wiz.io/careers/job/4717024006/:title?gh_jid=4717024006"
@@ -10500,24 +11258,9 @@
      "url": "https://www.wiz.io/careers/job/4717735006/:title?gh_jid=4717735006"
     },
     {
-     "id": "4718507006",
-     "title": "Senior Business Value Consultant",
-     "url": "https://www.wiz.io/careers/job/4718507006/:title?gh_jid=4718507006"
-    },
-    {
-     "id": "4718528006",
-     "title": "Business Partner, Marketing Operations",
-     "url": "https://www.wiz.io/careers/job/4718528006/:title?gh_jid=4718528006"
-    },
-    {
      "id": "4718860006",
      "title": "Mid-Enterprise Account Executive, Brazil",
      "url": "https://www.wiz.io/careers/job/4718860006/:title?gh_jid=4718860006"
-    },
-    {
-     "id": "4719324006",
-     "title": "Senior Solutions Engineer, Sydney",
-     "url": "https://www.wiz.io/careers/job/4719324006/:title?gh_jid=4719324006"
     },
     {
      "id": "4719423006",
@@ -10525,9 +11268,9 @@
      "url": "https://www.wiz.io/careers/job/4719423006/:title?gh_jid=4719423006"
     },
     {
-     "id": "4720248006",
-     "title": "Head of Strategic Programs Operations",
-     "url": "https://www.wiz.io/careers/job/4720248006/:title?gh_jid=4720248006"
+     "id": "4719843006",
+     "title": "Manager of Applied AI, Solutions Support Engineering",
+     "url": "https://www.wiz.io/careers/job/4719843006/:title?gh_jid=4719843006"
     },
     {
      "id": "4720328006",
@@ -10536,13 +11279,8 @@
     },
     {
      "id": "4720621006",
-     "title": "Marketing Operations Specialist",
+     "title": "Marketing Operations Manager",
      "url": "https://www.wiz.io/careers/job/4720621006/:title?gh_jid=4720621006"
-    },
-    {
-     "id": "4721157006",
-     "title": "Global Head of Field Ops",
-     "url": "https://www.wiz.io/careers/job/4721157006/:title?gh_jid=4721157006"
     },
     {
      "id": "4721409006",
@@ -10555,24 +11293,9 @@
      "url": "https://www.wiz.io/careers/job/4721575006/:title?gh_jid=4721575006"
     },
     {
-     "id": "4722518006",
-     "title": "Senior Business Value Consultant",
-     "url": "https://www.wiz.io/careers/job/4722518006/:title?gh_jid=4722518006"
-    },
-    {
      "id": "4722520006",
      "title": "Sr. Partner Solutions Architect - CSP, APJ",
      "url": "https://www.wiz.io/careers/job/4722520006/:title?gh_jid=4722520006"
-    },
-    {
-     "id": "4723042006",
-     "title": "Technical Account Manager, Southeast",
-     "url": "https://www.wiz.io/careers/job/4723042006/:title?gh_jid=4723042006"
-    },
-    {
-     "id": "4723471006",
-     "title": "Head of Customer Operations",
-     "url": "https://www.wiz.io/careers/job/4723471006/:title?gh_jid=4723471006"
     },
     {
      "id": "4725388006",
@@ -10595,6 +11318,11 @@
      "url": "https://www.wiz.io/careers/job/4727893006/:title?gh_jid=4727893006"
     },
     {
+     "id": "4727949006",
+     "title": "Strategic Account Manager",
+     "url": "https://www.wiz.io/careers/job/4727949006/:title?gh_jid=4727949006"
+    },
+    {
      "id": "4728256006",
      "title": "Senior Solutions Engineer - South India",
      "url": "https://www.wiz.io/careers/job/4728256006/:title?gh_jid=4728256006"
@@ -10603,11 +11331,6 @@
      "id": "4728260006",
      "title": "Majors Account Executive - BFSI, West India",
      "url": "https://www.wiz.io/careers/job/4728260006/:title?gh_jid=4728260006"
-    },
-    {
-     "id": "4728279006",
-     "title": "Technical Account Manager (Central)",
-     "url": "https://www.wiz.io/careers/job/4728279006/:title?gh_jid=4728279006"
     },
     {
      "id": "4728309006",
@@ -10630,6 +11353,11 @@
      "url": "https://www.wiz.io/careers/job/4730442006/:title?gh_jid=4730442006"
     },
     {
+     "id": "4730516006",
+     "title": "Global Leader, Customer Engineering, Google Cloud Security",
+     "url": "https://www.wiz.io/careers/job/4730516006/:title?gh_jid=4730516006"
+    },
+    {
      "id": "4730882006",
      "title": "Product Enablement Program Manager",
      "url": "https://www.wiz.io/careers/job/4730882006/:title?gh_jid=4730882006"
@@ -10648,17 +11376,37 @@
      "id": "4732491006",
      "title": "Technical Account Manager",
      "url": "https://www.wiz.io/careers/job/4732491006/:title?gh_jid=4732491006"
+    },
+    {
+     "id": "4733538006",
+     "title": "Marketing Operations Manager",
+     "url": "https://www.wiz.io/careers/job/4733538006/:title?gh_jid=4733538006"
+    },
+    {
+     "id": "4733539006",
+     "title": "Marketing Operations Manager",
+     "url": "https://www.wiz.io/careers/job/4733539006/:title?gh_jid=4733539006"
+    },
+    {
+     "id": "4733586006",
+     "title": "Marketing Operations Manager",
+     "url": "https://www.wiz.io/careers/job/4733586006/:title?gh_jid=4733586006"
+    },
+    {
+     "id": "4733594006",
+     "title": "Regional Vice President, Sales, Nordics",
+     "url": "https://www.wiz.io/careers/job/4733594006/:title?gh_jid=4733594006"
     }
    ],
-   "jobsHash": "e86cd98d6b13cf3a58fbfbca152c8b3a298bd20712f5012d1d3bb401915ac2c7",
+   "jobsHash": "78a1fee8f98800dbd9daec297d946cc373e4678d686ad1c4a598eae5da158dcd",
    "pages": {
-    "/": "0455a2ebcb4d75557e97cae84a3d7bbb09b18696bd36dfd33f5ac3e0b4cb9284",
-    "/blog": "6b3f0c2893df3833201fd0ed5adf3eaa743b81acd6e4f44b6cae5df8f26e6382",
-    "/newsroom": "1ec1f22950d3f486a3404c0071a71b4f466973e1c1c5745223d17256597cc4d0"
+    "/": "f938944b027d1f4bec91234860bb5d0056e92b58864dbf4f139b5da48ca07871",
+    "/blog": "09a796e013f0fd5fb767ce5ffa9b68e42d94b360ab02c4e4f49a0cde147054d9",
+    "/newsroom": "30665f837ef9eb2fcc6918277d5822b5c1ddb1724beb01b996b78c63d49e5931"
    },
-   "siteHash": "ea17b3344943cf250c537facac7b9d75e9157decdaec618761b177e662abae1c"
+   "siteHash": "bcef9787b7cfd126dd8bb2eb68d795155130d0caf1354147538812aab379057f"
   }
  },
- "updatedAt": "2026-11-30T01:44:15+00:00",
+ "updatedAt": "2026-12-07T01:44:03+00:00",
  "version": 1
 }
