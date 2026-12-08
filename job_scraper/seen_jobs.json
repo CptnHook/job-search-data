@@ -76176,6 +76176,244 @@
       "portal": "greenhouse",
       "source": "websearch",
       "location": null
+    },
+    "aspire_general-manager-us-remote": {
+      "title": "General Manager (US -Remote)",
+      "company": "Aspire",
+      "url": "https://www.linkedin.com/jobs/view/general-manager-us-remote-at-aspire-4498478071",
+      "first_seen": "2026-12-08",
+      "posted_date": "2026-12-07",
+      "deadline": null,
+      "fit": "medium",
+      "status": "ranked",
+      "portal": "linkedin-search",
+      "source": "cli",
+      "rank_score": 39,
+      "rank_verdict": "Weak Fit",
+      "rank_date": "2026-12-08",
+      "location_verdict": "PASS",
+      "language_gate": "PASS",
+      "strengths": [
+        "Fintech company, a sector he likes",
+        "Remote US role with market-building scope"
+      ],
+      "gaps": [
+        "Market GM role centered on direct sales, channel partnerships and revenue targets: sales leadership is entry-level for him",
+        "Posted base $250,000-$300,000 tops out at his floor",
+        "Requires B2B SME market growth track record he does not have"
+      ]
+    },
+    "matter_chief-of-staff-to-the-ceo": {
+      "title": "Chief of Staff to the CEO",
+      "company": "Matter",
+      "url": "https://www.linkedin.com/jobs/view/chief-of-staff-to-the-ceo-at-matter-4496837841",
+      "first_seen": "2026-12-08",
+      "posted_date": "2026-12-08",
+      "deadline": null,
+      "fit": "medium",
+      "status": "ranked",
+      "portal": "linkedin-search",
+      "source": "cli",
+      "rank_score": 65,
+      "rank_verdict": "Good Fit",
+      "rank_date": "2026-12-08",
+      "location_verdict": "PASS",
+      "language_gate": "PASS",
+      "strengths": [
+        "Chief of Staff to the CEO is a target C-level chief of staff role with direct CEO access",
+        "Building the company operating system, planning and AI-driven workflow work matches his chief-of-staff and AI enablement record",
+        "Acquisition diligence matches his M&A technical due diligence"
+      ],
+      "gaps": [
+        "5-10 years experience band suggests a level and pay below his $300K base floor; pay not stated",
+        "No fundraising, board, investor-relations or government-affairs experience on his profile",
+        "Manufacturing and robotics is outside his target sectors; small startup"
+      ]
+    },
+    "jobot_business-operations-manager-mortgage-banking-start-up": {
+      "title": "Business Operations Manager (Mortgage Banking Start-up)",
+      "company": "Jobot",
+      "url": "https://www.adzuna.com/land/ad/5994425692?se=uqytYQLz8RGA0sJGngN7Rw&utm_medium=api&utm_source=aa2b179f&v=8133D0BB31C9411FFA6C442707DFF05F858CE28E",
+      "first_seen": "2026-12-08",
+      "posted_date": "2026-12-08",
+      "deadline": null,
+      "fit": "low",
+      "status": "skipped",
+      "portal": "freehire-search",
+      "source": "cli"
+    },
+    "sorenson-communications_business-operations-analyst-mileage": {
+      "title": "Business Operations Analyst-Mileage",
+      "company": "Sorenson Communications",
+      "url": "https://www.adzuna.com/details/5992272957?utm_medium=api&utm_source=aa2b179f",
+      "first_seen": "2026-12-08",
+      "posted_date": "2026-12-06",
+      "deadline": null,
+      "fit": "low",
+      "status": "skipped",
+      "portal": "freehire-search",
+      "source": "cli"
+    },
+    "ge-vernova_business-operations-transformation-leader-global-services": {
+      "title": "Business Operations Transformation Leader - Global Services",
+      "company": "GE Vernova",
+      "url": "https://www.adzuna.com/details/5992270532?utm_medium=api&utm_source=aa2b179f",
+      "first_seen": "2026-12-08",
+      "posted_date": "2026-12-06",
+      "deadline": null,
+      "fit": "low",
+      "status": "skipped",
+      "portal": "freehire-search",
+      "source": "cli"
+    },
+    "richemont_business-operations-coordinator-temp": {
+      "title": "Business Operations Coordinator - Temp",
+      "company": "Richemont",
+      "url": "https://www.adzuna.com/details/5990992180?utm_medium=api&utm_source=aa2b179f",
+      "first_seen": "2026-12-08",
+      "posted_date": "2026-12-05",
+      "deadline": null,
+      "fit": "low",
+      "status": "skipped",
+      "portal": "freehire-search",
+      "source": "cli"
+    },
+    "watney_business-operations-lead-supply-chain": {
+      "title": "Business Operations Lead - Supply Chain",
+      "company": "Watney",
+      "url": "https://www.adzuna.com/details/5990971730?utm_medium=api&utm_source=aa2b179f",
+      "first_seen": "2026-12-08",
+      "posted_date": "2026-12-05",
+      "deadline": null,
+      "fit": "low",
+      "status": "skipped",
+      "portal": "freehire-search",
+      "source": "cli"
+    },
+    "weekday-ai_revenue-operations-manager-ai-expert": {
+      "title": "Revenue Operations Manager, AI Expert",
+      "company": "Weekday AI",
+      "url": "https://www.adzuna.com/details/5993502692?utm_medium=api&utm_source=aa2b179f",
+      "first_seen": "2026-12-08",
+      "posted_date": "2026-12-07",
+      "deadline": null,
+      "fit": "low",
+      "status": "skipped",
+      "portal": "freehire-search",
+      "source": "cli"
+    },
+    "opentrain-ai_military-operations-ai-evaluation-expert-russian": {
+      "title": "Military Operations AI Evaluation Expert (Russian)",
+      "company": "OpenTrain AI",
+      "url": "https://www.adzuna.com/details/5990610159?utm_medium=api&utm_source=aa2b179f",
+      "first_seen": "2026-12-08",
+      "posted_date": "2026-12-05",
+      "deadline": null,
+      "fit": "low",
+      "status": "skipped",
+      "portal": "freehire-search",
+      "source": "cli"
+    },
+    "unknown_military-operations-professional-for-ai-training-and-evaluat-352d5c": {
+      "title": "Military Operations Professional for AI Training and Evaluation",
+      "company": null,
+      "url": "https://www.adzuna.com/details/5988184832?utm_medium=api&utm_source=aa2b179f",
+      "first_seen": "2026-12-08",
+      "posted_date": "2026-12-03",
+      "deadline": null,
+      "fit": "low",
+      "status": "skipped",
+      "portal": "freehire-search",
+      "source": "cli"
+    },
+    "salesforce_director-of-customer-operations": {
+      "title": "Director of Customer Operations",
+      "company": "Salesforce",
+      "url": "https://jobs.accel.com/companies/airkit-2/jobs/102235392-director-of-customer-operations",
+      "first_seen": "2026-12-08",
+      "posted_date": "2026-12-08",
+      "deadline": null,
+      "fit": "medium",
+      "status": "ranked",
+      "portal": "vc-boards-search",
+      "source": "cli",
+      "rank_score": 38,
+      "rank_verdict": "Weak Fit",
+      "rank_date": "2026-12-08",
+      "location_verdict": "PASS",
+      "language_gate": "PASS",
+      "strengths": [
+        "Customer success operations is adjacent to his customer success background",
+        "AI agent deployment aligns with his AI enablement interest"
+      ],
+      "gaps": [
+        "Hands-on builder role: Salesforce flows, Snowflake SQL and dashboards built personally",
+        "Senior Manager / Director scope with 5-8 years experience: well below his level",
+        "Post-sales ops for one product team, no organization to lead"
+      ]
+    },
+    "siphox_head-of-consumer-experience-and-retention-home-blood-testing": {
+      "title": "Head of Consumer Experience and Retention; Home blood testing",
+      "company": "SiPhox",
+      "url": "https://jobs.khoslaventures.com/companies/siphox/jobs/102241703-head-of-consumer-experience-and-retention-home-blood-testing",
+      "first_seen": "2026-12-08",
+      "posted_date": "2026-12-08",
+      "deadline": null,
+      "fit": "low",
+      "status": "skipped",
+      "portal": "vc-boards-search",
+      "source": "cli"
+    },
+    "salesforce_director-technical-program-management": {
+      "title": "Director - Technical Program Management",
+      "company": "Salesforce",
+      "url": "https://jobs.accel.com/companies/airkit-2/jobs/102235379-director-technical-program-management",
+      "first_seen": "2026-12-08",
+      "posted_date": "2026-12-08",
+      "deadline": null,
+      "fit": "high",
+      "status": "ranked",
+      "portal": "vc-boards-search",
+      "source": "cli",
+      "rank_score": 65,
+      "rank_verdict": "Good Fit",
+      "rank_date": "2026-12-08",
+      "location_verdict": "PASS",
+      "language_gate": "PASS",
+      "strengths": [
+        "Director TPM at a large public company qualifies under the large-company Director exception",
+        "Program ownership across a data platform portfolio maps to his SingleStore engineering operations and TPM leadership",
+        "AI-first program management and agentic analytics delivery match his GenAI adoption work"
+      ],
+      "gaps": [
+        "Asks for hands-on familiarity with Data 360, Snowflake, dbt, Airflow, Neo4j and prior hands-on engineering is preferred: deeper than his architecture-level technical fluency",
+        "Influence without authority over senior technical leaders; reporting line and pay not stated",
+        "Director level is below his VP target"
+      ]
+    },
+    "re-build-manufacturing_vp-operations": {
+      "title": "VP Operations",
+      "company": "Re:Build Manufacturing",
+      "url": "https://www.builtinsf.com/job/vp-operations/9354636",
+      "first_seen": "2026-12-08",
+      "posted_date": null,
+      "deadline": null,
+      "fit": "low",
+      "status": "skipped",
+      "portal": "builtinsf",
+      "source": "websearch"
+    },
+    "socket_vp-engineering": {
+      "title": "VP Engineering",
+      "company": "Socket",
+      "url": "https://www.builtinsf.com/job/vp-engineering/8818223",
+      "first_seen": "2026-12-08",
+      "posted_date": null,
+      "deadline": null,
+      "fit": "low",
+      "status": "skipped",
+      "portal": "builtinsf",
+      "source": "websearch"
     }
   }
 }
