@@ -75433,7 +75433,8 @@
         "Bottom of the posted range is under $300K; employer is unnamed behind Ladders",
         "Office days not stated for the Redwood City location; CEO CoS roles can be more advisory than authority-bearing"
       ],
-      "duplicate_of": "c3 ai|chief of staff to the ceo (dashboard job c3-ai-cos-ceo; same Redwood City location, $280K-$400K range and title; Ladders hides the employer)"
+      "duplicate_of": "c3 ai|chief of staff to the ceo",
+      "duplicate_note": "Likely Ladders repost of the C3 AI Chief of Staff to the CEO role (Redwood City, $280K-$400K); C3 AI application already at awaiting_approval (2026-12-11 finder run)"
     },
     "jpmorganchase_vice-president-lounge-program-management": {
       "title": "Vice President Lounge Program Management",
@@ -81240,6 +81241,76 @@
         "Deal-breaker: reports to the Vice President of Security Customer Engineering & Success, not the C-suite",
         "Requires 12 years leading enterprise cloud/cybersecurity post-sales architecture with deep CNAPP/SIEM/AppSec fluency; he lacks cybersecurity depth",
         "Location listed only as New York City (no Bay Area or remote option stated), plus travel up to 35% (FLAG)"
+      ]
+    },
+    "calptic_chief-executive-officer-ai-infrastructure-gpu-compute": {
+      "title": "Chief Executive Officer, AI Infrastructure & GPU Compute",
+      "company": "Calptic",
+      "url": "https://www.linkedin.com/jobs/view/chief-executive-officer-ai-infrastructure-gpu-compute-at-calptic-4499794807",
+      "posted_date": "2026-12-11",
+      "location": "San Francisco Bay Area",
+      "fit": "low",
+      "status": "skipped",
+      "portal": "linkedin-search",
+      "source": "cli",
+      "skip_reason": "CEO of an AI infrastructure/GPU compute company; not one of his functions",
+      "first_seen": "2026-12-11",
+      "deadline": null
+    },
+    "paretohealth_vice-president-data-science": {
+      "title": "Vice President, Data & Science",
+      "company": "ParetoHealth",
+      "url": "https://www.linkedin.com/jobs/view/vice-president-data-science-at-paretohealth-4500148547",
+      "posted_date": "2026-12-11",
+      "location": "San Francisco, CA",
+      "fit": "low",
+      "status": "skipped",
+      "portal": "linkedin-search",
+      "source": "cli",
+      "skip_reason": "VP Data & Science: hands-on data science leadership, outside his functions",
+      "first_seen": "2026-12-11",
+      "deadline": null
+    },
+    "openai_head-of-gtm-enablement-apj": {
+      "title": "Head of GTM Enablement, APJ",
+      "company": "OpenAI",
+      "url": "https://jobs.ashbyhq.com/openai/3ba1a42d-bad4-4809-979e-c7eb772f5998",
+      "posted_date": "2026-12-11",
+      "location": "Singapore",
+      "portal": "target-board",
+      "source": "ats-api",
+      "fit": "low",
+      "status": "skipped",
+      "skip_reason": "GTM enablement (sales/marketing), Singapore; outside his functions and location",
+      "first_seen": "2026-12-11",
+      "deadline": null
+    },
+    "temporal-technologies_director-professional-services": {
+      "title": "Director, Professional Services",
+      "company": "Temporal Technologies",
+      "url": "https://jobs.ashbyhq.com/temporal/fd1edd91-e067-4211-81cf-641972eb6cdc",
+      "posted_date": "2026-12-11",
+      "location": "United States (Remote)",
+      "portal": "target-board",
+      "source": "ats-api",
+      "fit": "medium",
+      "status": "ranked",
+      "first_seen": "2026-12-11",
+      "deadline": null,
+      "rank_score": 50,
+      "rank_verdict": "Moderate Fit",
+      "rank_date": "2026-12-11",
+      "location_verdict": "FLAG",
+      "language_gate": "PASS",
+      "strengths": [
+        "Builds and leads a Professional Services practice: offering catalog, SOWs, staffing, engagement operating system, which matches his Ripple global implementation build-out",
+        "Services economics (utilization, margin, bookings forecast) and partner/SI delivery overlap his delivery and vendor-management experience",
+        "Remote (US); Temporal is a developer-tooling company, one of his match signals"
+      ],
+      "gaps": [
+        "Director title at a private, non-large company: below the VP level gate; posted base $231,200-$303,450 tops out barely above the $300K floor",
+        "Asks for a hands-on foundation in building and operating production systems and reviewing designs and code quality, beyond his architecture-level technical depth",
+        "Travel approximately 25-50%, above his preferred under 25%; reporting line not stated"
       ]
     }
   }
